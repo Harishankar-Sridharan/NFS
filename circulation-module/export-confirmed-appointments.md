@@ -102,9 +102,9 @@ Each time an appointment becomes Confirmed or leaves that status, Nomadia Field 
 
 ## Reading the example
 
-* The filter `*:*:0,*:31:1,31:*:1` first rejects all changes, then allows those that lead to status 31 (Confirmed) and those that leave it (see Status transition filter<!-- TODO-LINK: module-circulation/reference/ecouteurs -->).
+* The filter `*:*:0,*:31:1,31:*:1` first rejects all changes, then allows those that lead to status 31 (Confirmed) and those that leave it (see [Status transition filter](listeners.md)).
 * `listField` lists the exchange model fields that are exported, in the order of the file columns.
-* The file name is built with the creation date and time (`{0}`); see Output media<!-- TODO-LINK: module-circulation/reference/mediums -->.
+* The file name is built with the creation date and time (`{0}`); see [Output media](mediums.md).
 
 ## Result
 

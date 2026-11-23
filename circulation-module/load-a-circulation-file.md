@@ -58,7 +58,7 @@ The import is a full replacement, not an addition: all flows must be present in 
 | DirectoryInputMedium … : trigger-files-list must also be present if message-selector is specified as "filesList" | Add `trigger-files-list` to the medium. |
 | DirectoryInputMedium … : scan-time-interval must be empty or 0 if a trigger is specified | Do not use `scan-time-interval` with a trigger. |
 | Unable to initialize the URLOutputMedium … with the path … | Incorrect output URL, or the remote server is unreachable at loading time. |
-| Unknown field worker type / Unknown selector '…' in the switch '…' | Incorrect `resource-type` or `selector` value (see Triggers and switches<!-- TODO-LINK: module-circulation/reference/declencheurs-interrupteurs -->). |
+| Unknown field worker type / Unknown selector '…' in the switch '…' | Incorrect `resource-type` or `selector` value (see [Triggers and switches](triggers-and-switches.md)). |
 
 <!-- REVIEW: the loading report messages are translated from the French application messages; check the exact English wording against the application. -->
 

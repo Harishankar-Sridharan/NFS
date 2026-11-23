@@ -186,6 +186,14 @@ The documentation follows the application's module structure:
 | Check the rights and screens needed to configure Circulation | [Prerequisites and access](circulation-module/prerequisites-and-access.md) |
 | Store credentials for Circulation in encrypted form | [Secure credentials with the vault](circulation-module/secure-credentials-with-the-vault.md) |
 | Look up the objects and parameters of the Circulation file | [Circulation file reference](circulation-module/circulation-file-reference.md) |
+| Configure the listeners that capture events and messages | [Listeners](circulation-module/listeners.md) |
+| Filter events with routers | [Filtering routers](circulation-module/filtering-routers.md) |
+| Choose the processors that import, export, optimize or notify | [Processors](circulation-module/processors.md) |
+| Configure the input and output mediums of Circulation | [Mediums](circulation-module/mediums.md) |
+| Configure transformers and connections | [Transformers and connections](circulation-module/transformers-and-connections.md) |
+| Configure triggers and switches | [Triggers and switches](circulation-module/triggers-and-switches.md) |
+| Read the result returned by Circulation | [Circulation result format](circulation-module/circulation-result-format.md) |
+| Compare the former and the current Circulation documentation | [Mapping to the former documentation](circulation-module/mapping-to-the-former-documentation.md) |
 | Understand how Circulation chains events, filters and processors | [How Circulation works](circulation-module/how-circulation-works.md) |
 | Load or replace the Circulation file | [Load a Circulation file](circulation-module/load-a-circulation-file.md) |
 | Check the current Circulation configuration, listeners and examples | [Monitor and control Circulation](circulation-module/monitor-and-control-circulation.md) |

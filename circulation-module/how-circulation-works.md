@@ -26,7 +26,7 @@ All of Circulation works on the same principle: a listener captures an event or 
 
 ## Processing result
 
-Each object tells its caller whether the message was processed correctly (TRUE) or not (FALSE). This result goes back up the chain in the opposite direction and lets the caller act. For example, a directory-type input medium keeps the file and retries its processing, then moves it to a rejection directory after the planned number of attempts (see Input mediums<!-- TODO-LINK: module-circulation/reference/mediums -->).
+Each object tells its caller whether the message was processed correctly (TRUE) or not (FALSE). This result goes back up the chain in the opposite direction and lets the caller act. For example, a directory-type input medium keeps the file and retries its processing, then moves it to a rejection directory after the planned number of attempts (see [Input mediums](mediums.md)).
 
 Some routers add extra data to this result (import report, generated file, and so on), which a result or report router can use.
 

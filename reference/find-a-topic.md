@@ -34,6 +34,7 @@ Select a letter to jump to it, then select a topic to open it. Each row shows th
 | ----- | ----------------- | -------------- |
 | [Circulation file reference](../circulation-module/circulation-file-reference.md) | Circulation module | All objects of the Circulation file and their parameters. |
 | [Circulation module](../circulation-module/circulation-module.md) | Circulation module | Overview of the Circulation module, which moves data between NFS and external systems. |
+| [Circulation result format](../circulation-module/circulation-result-format.md) | Circulation module | The result and error codes returned by Circulation. |
 | [Concepts and exchange model](../data-integration-guide/concepts-and-exchange-model.md) | Data integration guide | Entities, data types, import and export columns, and synonyms of the exchange model. |
 | [Configuration examples](../circulation-module/configuration-examples.md) | Circulation module | Three complete, commented Circulation use cases. |
 | [Configure a view with the wizard](../planning/manage-search-views/configure-a-view-with-the-wizard.md) | Planning | Configure the filters, columns, actions, and display options for a MySearch view. |
@@ -79,6 +80,7 @@ Select a letter to jump to it, then select a topic to open it. Each row shows th
 | Topic | Part of the guide | What it covers |
 | ----- | ----------------- | -------------- |
 | [FAQ overview](../faq/faq-overview.md) | FAQ | Find quick answers to frequently asked questions about the Nomadia Field Service back-office. |
+| [Filtering routers](../circulation-module/filtering-routers.md) | Circulation module | Routers that filter events in a Circulation chain. |
 | [Follow alerts and messages](../planning/follow-alerts-and-messages.md) | Planning | Follow appointment alerts, customers on alert, application alerts, and unread messages. |
 | [Fulfilment](../fulfilment/fulfilment.md) | Fulfilment | Compare a resource's planned and completed day. |
 
@@ -160,6 +162,7 @@ Select a letter to jump to it, then select a topic to open it. Each row shows th
 
 | Topic | Part of the guide | What it covers |
 | ----- | ----------------- | -------------- |
+| [Listeners](../circulation-module/listeners.md) | Circulation module | Inside, outside, and connection listeners of the Circulation file. |
 | [Load a Circulation file](../circulation-module/load-a-circulation-file.md) | Circulation module | Loading at startup, importing a new file, and report messages. |
 | [Logging and supervision](../data-integration-guide/logging-and-supervision.md) | Data integration guide | Application log, subscriptions, and supervision exports. |
 
@@ -182,7 +185,9 @@ Select a letter to jump to it, then select a topic to open it. Each row shows th
 | [Manage skills and authorizations](../administration/manage-skills-and-authorizations.md) | Administration | Create the skills and authorizations required to perform interventions. |
 | [Manage subcontractors, equipment and products](../administration/manage-subcontractors-equipment-and-products.md) | Administration | Manage subcontractors, equipment, product families and products. |
 | [Manage teams](../administration/manage-teams.md) | Administration | Create a team and view its members. |
+| [Mapping to the former documentation](../circulation-module/mapping-to-the-former-documentation.md) | Circulation module | Differences between the former and the current Circulation documentation. |
 | [Mapping to the former guide](../data-integration-guide/mapping-to-the-former-guide.md) | Data integration guide | Differences between the former and the current integration documentation. |
+| [Mediums](../circulation-module/mediums.md) | Circulation module | Input and output mediums of the Circulation file. |
 | [Monitor and control Circulation](../circulation-module/monitor-and-control-circulation.md) | Circulation module | Current configuration, listeners, delivered examples, HTTP listeners, and export links. |
 
 ## N
@@ -208,6 +213,7 @@ Select a letter to jump to it, then select a topic to open it. Each row shows th
 | [Prerequisites](../data-integration-guide/prerequisites.md) | Data integration guide | Data to prepare, external identifiers, and access needed before an integration. |
 | [Prerequisites and access](../circulation-module/prerequisites-and-access.md) | Circulation module | Rights and Administration screens needed to configure Circulation. |
 | [Process several appointments at once](../appointments/process-several-appointments-at-once.md) | Appointments | Swap two field workers' routes, reschedule a field worker's appointments, or schedule a selection of appointments. |
+| [Processors](../circulation-module/processors.md) | Circulation module | Processors that import, export, optimize, or notify. |
 
 ## Q
 
@@ -242,6 +248,8 @@ Select a letter to jump to it, then select a topic to open it. Each row shows th
 | Topic | Part of the guide | What it covers |
 | ----- | ----------------- | -------------- |
 | [Track past and upcoming appointments](../supervision/track-past-and-upcoming-appointments.md) | Supervision | Track the number of appointments and revenue by week. |
+| [Transformers and connections](../circulation-module/transformers-and-connections.md) | Circulation module | Transformers and connections of the Circulation file. |
+| [Triggers and switches](../circulation-module/triggers-and-switches.md) | Circulation module | Triggers and switches of the Circulation file. |
 
 ## U
 

@@ -19,10 +19,10 @@ The tables in this section present all the objects available in the documented v
 
 | Page | Objects described |
 | --- | --- |
-| Listeners<!-- TODO-LINK: module-circulation/reference/ecouteurs --> | Internal and external listeners, status filters, JMS connection listener |
-| Filtering routers<!-- TODO-LINK: module-circulation/reference/routeurs-filtrage --> | `filter-routers`, `forward-router`, `routers-distributor` |
-| Processors<!-- TODO-LINK: module-circulation/reference/processeurs --> | Internal and external processors, SQL parameters, CSV export options, notification recipients |
-| Media<!-- TODO-LINK: module-circulation/reference/mediums --> | Input and output media, names of the files produced |
-| Transformers and connections<!-- TODO-LINK: module-circulation/reference/transformateurs-connexions --> | `transformers`, `connections` |
-| Triggers and switches<!-- TODO-LINK: module-circulation/reference/declencheurs-interrupteurs --> | `triggers`, `interruptors` |
-| circulation-result return format<!-- TODO-LINK: module-circulation/reference/format-circulation-result --> | HTTP responses and XML diagnostic outputs |
+| [Listeners](listeners.md) | Internal and external listeners, status filters, JMS connection listener |
+| [Filtering routers](filtering-routers.md) | `filter-routers`, `forward-router`, `routers-distributor` |
+| [Processors](processors.md) | Internal and external processors, SQL parameters, CSV export options, notification recipients |
+| [Mediums](mediums.md) | Input and output media, names of the files produced |
+| [Transformers and connections](transformers-and-connections.md) | `transformers`, `connections` |
+| [Triggers and switches](triggers-and-switches.md) | `triggers`, `interruptors` |
+| [Circulation result format](circulation-result-format.md) | HTTP responses and XML diagnostic outputs |

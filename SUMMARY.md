@@ -154,9 +154,17 @@
   * [Export the appointments that become Confirmed](circulation-module/export-confirmed-appointments.md)
   * [Receive messages over HTTP](circulation-module/receive-http-messages.md)
 * [Circulation file reference](circulation-module/circulation-file-reference.md)
+  * [Listeners](circulation-module/listeners.md)
+  * [Filtering routers](circulation-module/filtering-routers.md)
+  * [Processors](circulation-module/processors.md)
+  * [Mediums](circulation-module/mediums.md)
+  * [Transformers and connections](circulation-module/transformers-and-connections.md)
+  * [Triggers and switches](circulation-module/triggers-and-switches.md)
+  * [Circulation result format](circulation-module/circulation-result-format.md)
 * [Appendices](circulation-module/appendices.md)
   * [Cron expressions](circulation-module/cron-expressions.md)
   * [Appointment statuses in Circulation](circulation-module/appointment-statuses.md)
+  * [Mapping to the former documentation](circulation-module/mapping-to-the-former-documentation.md)
 
 ## FAQ
 

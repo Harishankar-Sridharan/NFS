@@ -22,8 +22,8 @@ where `<application>` is the path of the Nomadia Field Service application (the 
 ## How it works
 
 * The message is sent in the body of a POST request. For a test, it can be passed in a GET request in the `message` parameter.
-* The other request parameters are passed to the processing chain. For example, they can feed an SQL query (see Dynamic parameters of SQL queries<!-- TODO-LINK: module-circulation/reference/processeurs -->).
-* The response is always an XML document in the `circulation-result` format (see circulation-result return format<!-- TODO-LINK: module-circulation/reference/format-circulation-result -->).
+* The other request parameters are passed to the processing chain. For example, they can feed an SQL query (see [Dynamic parameters of SQL queries](processors.md)).
+* The response is always an XML document in the `circulation-result` format (see [circulation-result return format](circulation-result-format.md)).
 * By default (`synch` absent or `true`), messages received on the same URL are processed one after the other, while different URLs are processed in parallel. With `synch` set to `false`, messages on the same URL can be processed in parallel: reserve this mode for processing without side effects (geocoding, lookups).
 
 To list and test the published URLs, see [Monitor and control Circulation](monitor-and-control-circulation.md).
