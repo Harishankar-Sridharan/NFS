@@ -14,10 +14,12 @@ Select a letter to jump to it, then select a topic to open it. Each row shows th
 
 | Topic | Part of the guide | What it covers |
 | ----- | ----------------- | -------------- |
+| [Activity and skills](../data-integration-guide/exchange-model-activity-and-skills.md) | Data integration guide | Fields of the activity and skills entities of the exchange model. |
 | [Additional modules](../additional-modules/additional-modules.md) | Additional modules | Discover the additional modules: Sectorization, Fulfilment, Tracking, Report, and custom modules. |
 | [Administration overview](../administration/administration-overview.md) | Administration | Discover the Administration module and shared data management. |
 | [Appendices](../data-integration-guide/appendices.md) | Data integration guide | Detailed integration order, mapping to the former guide, and integration glossary. |
 | [Appointment statuses in Circulation](../circulation-module/appointment-statuses.md) | Circulation module | Appointment status codes used in the Circulation file. |
+| [Appointments](../data-integration-guide/exchange-model-appointments.md) | Data integration guide | Fields of the appointment entities of the exchange model. |
 | [Appointments overview](../appointments/appointments-overview.md) | Appointments | Schedule, search for, view, and edit appointments. |
 | [Authentication and security](../data-integration-guide/authentication-and-security.md) | Data integration guide | Authentication modes of the web services and security best practices. |
 | [Availabilities](../availabilities/availability.md) | Availabilities | View resource availability schedules and add an unavailability. |
@@ -32,6 +34,7 @@ Select a letter to jump to it, then select a topic to open it. Each row shows th
 
 | Topic | Part of the guide | What it covers |
 | ----- | ----------------- | -------------- |
+| [Calendars, unavailabilities, and on-call duties](../data-integration-guide/exchange-model-calendars-unavailabilities-and-on-call.md) | Data integration guide | Fields of the calendar, unavailability, and on-call entities of the exchange model. |
 | [Circulation file reference](../circulation-module/circulation-file-reference.md) | Circulation module | All objects of the Circulation file and their parameters. |
 | [Circulation module](../circulation-module/circulation-module.md) | Circulation module | Overview of the Circulation module, which moves data between NFS and external systems. |
 | [Circulation result format](../circulation-module/circulation-result-format.md) | Circulation module | The result and error codes returned by Circulation. |
@@ -50,6 +53,7 @@ Select a letter to jump to it, then select a topic to open it. Each row shows th
 | [Create an unavailability](../unavailabilities/create-an-unavailability.md) | Unavailabilities | Declare a resource unavailability from the Planning module. |
 | [Cron expressions](../circulation-module/cron-expressions.md) | Circulation module | How to write the cron expressions used by Circulation triggers. |
 | [Custom fields](../data-integration-guide/custom-fields.md) | Data integration guide | Free fields, typologies, and labels in an integration. |
+| [Customers](../data-integration-guide/exchange-model-customers.md) | Data integration guide | Fields of the customer, contact, and project entities of the exchange model. |
 | [Customers overview](../customers/customers-overview.md) | Customers | Create, search for, and view customers. |
 | [Customize the application](../administration/customize-the-application.md) | Administration | Configure application settings, labels, themes, and colors. |
 
@@ -74,6 +78,7 @@ Select a letter to jump to it, then select a topic to open it. Each row shows th
 | [Export a CSV file](../imports-and-exports/export-a-csv-file.md) | Imports and exports | Export entity data in CSV format. |
 | [Export data](../data-integration-guide/export-data.md) | Data integration guide | Entry points, extraction types, formats, and global export. |
 | [Export the appointments that become Confirmed](../circulation-module/export-confirmed-appointments.md) | Circulation module | Export as CSV each appointment that changes to the Confirmed status. |
+| [Exports only](../data-integration-guide/exchange-model-export-only-entities.md) | Data integration guide | Entities of the exchange model that can only be exported. |
 
 ## F
 
@@ -201,6 +206,7 @@ Select a letter to jump to it, then select a topic to open it. Each row shows th
 
 | Topic | Part of the guide | What it covers |
 | ----- | ----------------- | -------------- |
+| [Organization](../data-integration-guide/exchange-model-organization.md) | Data integration guide | Fields of the organization entities of the exchange model. |
 | [Overview](../introduction/overview.md) | Introduction | An overview of Nomadia Field Service and its modules. |
 
 ## P
@@ -229,6 +235,7 @@ Select a letter to jump to it, then select a topic to open it. Each row shows th
 | [Reference data and integration order](../data-integration-guide/reference-data-and-integration-order.md) | Data integration guide | Recommended loading order of the reference data and of each domain. |
 | [Report module overview](../report/report-overview.md) | Report | View and create report and form templates. |
 | [Resource monitoring](../planning/resource-monitoring/README.md) | Planning | Track field-worker workload and activity from the schedule. |
+| [Resources](../data-integration-guide/exchange-model-resources.md) | Data integration guide | Fields of the resource entities of the exchange model. |
 
 ## S
 
@@ -240,6 +247,7 @@ Select a letter to jump to it, then select a topic to open it. Each row shows th
 | [Search for appointments](../appointments/search-for-appointments.md) | Appointments | Search for appointments by criteria and act on a selection. |
 | [Search for unavailabilities](../unavailabilities/search-for-unavailabilities.md) | Unavailabilities | Search for unavailabilities and change their status. |
 | [Secure credentials with the vault](../circulation-module/secure-credentials-with-the-vault.md) | Circulation module | Store the credentials used by Circulation in encrypted form and migrate to the vault. |
+| [Security and configuration](../data-integration-guide/exchange-model-security-and-configuration.md) | Data integration guide | Fields of the security and configuration entities of the exchange model. |
 | [Sign in](../introduction/sign-in.md) | Introduction | Sign in to and out of Nomadia Field Service. |
 | [Supervision overview](../supervision/supervision-overview.md) | Supervision | Monitor activity with the Supervision module. |
 
@@ -266,6 +274,7 @@ Select a letter to jump to it, then select a topic to open it. Each row shows th
 
 | Topic | Part of the guide | What it covers |
 | ----- | ----------------- | -------------- |
+| [Vehicles, equipment, materials, and stock](../data-integration-guide/exchange-model-vehicles-equipment-materials-and-stock.md) | Data integration guide | Fields of the vehicle, equipment, material, and stock entities of the exchange model. |
 | [View an appointment record](../appointments/view-an-appointment-record.md) | Appointments | Read appointment information and use actions from its record. |
 | [View and use a customer record](../customers/view-and-use-a-customer-record.md) | Customers | Use a customer record to schedule and view appointments. |
 | [View the log](../supervision/view-the-log.md) | Supervision | Find the history of actions performed on appointments and unavailabilities. |

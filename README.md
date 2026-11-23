@@ -181,6 +181,15 @@ The documentation follows the application's module structure:
 | Prepare, load and tune an integration | [Best practices](data-integration-guide/best-practices.md) |
 | Diagnose a failed import, export or web service call | [Diagnosis and troubleshooting](data-integration-guide/diagnosis-and-troubleshooting.md) |
 | Find all entities and fields of the exchange model, by domain | [Exchange model reference](data-integration-guide/exchange-model-reference.md) |
+| Look up the organization entities and fields: regions, work sites, teams, sectors | [Organization](data-integration-guide/exchange-model-organization.md) |
+| Look up the activity and skills entities and fields | [Activity and skills](data-integration-guide/exchange-model-activity-and-skills.md) |
+| Look up the resource entities and fields | [Resources](data-integration-guide/exchange-model-resources.md) |
+| Look up the calendar, unavailability and on-call entities and fields | [Calendars, unavailabilities, and on-call duties](data-integration-guide/exchange-model-calendars-unavailabilities-and-on-call.md) |
+| Look up the customer, contact and project entities and fields | [Customers](data-integration-guide/exchange-model-customers.md) |
+| Look up the appointment entities and fields | [Appointments](data-integration-guide/exchange-model-appointments.md) |
+| Look up the vehicle, equipment, material and stock entities and fields | [Vehicles, equipment, materials, and stock](data-integration-guide/exchange-model-vehicles-equipment-materials-and-stock.md) |
+| Look up the security and configuration entities and fields | [Security and configuration](data-integration-guide/exchange-model-security-and-configuration.md) |
+| Look up the entities that can only be exported | [Exports only](data-integration-guide/exchange-model-export-only-entities.md) |
 | Check the full integration order, the mapping to the former guide or the integration terms | [Appendices](data-integration-guide/appendices.md) |
 | Automate data flows between NFS and external systems | [Circulation module](circulation-module/circulation-module.md) |
 | Check the rights and screens needed to configure Circulation | [Prerequisites and access](circulation-module/prerequisites-and-access.md) |
