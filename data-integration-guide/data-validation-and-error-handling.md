@@ -37,6 +37,15 @@ Reminder: a rejected row is recorded and the import continues
 
 An import from the interface produces two text files, available from the administration: Result\_<file><timestamp>.txt (imported rows) and ErrResult\_<file><timestamp>.txt (rejected rows). Each row has the form number;true|false;message, and the header row is labeled Header. These files are purged after the delay set by import.setting.delayBeforeDeleteReports (1 day by default).
 
+Example of an import report (illustrative content)
+
+```
+Header;true;Import  : Customer
+CUSTOMERID;CUSTOMERNAME;WORKSITEID;ADDRESS;CODEZONE;CITY;XGEO;YGEO
+1;true; Customer Id: CLI_1001  successfully  updated
+2;false;Object not found for field WORKSITEID with value AG_LYON
+```
+
 Previous: [Custom fields](custom-fields.md)
 
 Next: [Logging and supervision](logging-and-supervision.md)

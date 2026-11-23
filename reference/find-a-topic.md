@@ -17,6 +17,7 @@ Select a letter to jump to it, then select a topic to open it. Each row shows th
 | [Additional modules](../additional-modules/additional-modules.md) | Additional modules | Discover the additional modules: Sectorization, Fulfilment, Tracking, Report, and custom modules. |
 | [Administration overview](../administration/administration-overview.md) | Administration | Discover the Administration module and shared data management. |
 | [Appendices](../data-integration-guide/appendices.md) | Data integration guide | Detailed integration order, mapping to the former guide, and integration glossary. |
+| [Appointment statuses in Circulation](../circulation-module/appointment-statuses.md) | Circulation module | Appointment status codes used in the Circulation file. |
 | [Appointments overview](../appointments/appointments-overview.md) | Appointments | Schedule, search for, view, and edit appointments. |
 | [Authentication and security](../data-integration-guide/authentication-and-security.md) | Data integration guide | Authentication modes of the web services and security best practices. |
 | [Availabilities](../availabilities/availability.md) | Availabilities | View resource availability schedules and add an unavailability. |
@@ -34,6 +35,7 @@ Select a letter to jump to it, then select a topic to open it. Each row shows th
 | [Circulation file reference](../circulation-module/circulation-file-reference.md) | Circulation module | All objects of the Circulation file and their parameters. |
 | [Circulation module](../circulation-module/circulation-module.md) | Circulation module | Overview of the Circulation module, which moves data between NFS and external systems. |
 | [Concepts and exchange model](../data-integration-guide/concepts-and-exchange-model.md) | Data integration guide | Entities, data types, import and export columns, and synonyms of the exchange model. |
+| [Configuration examples](../circulation-module/configuration-examples.md) | Circulation module | Three complete, commented Circulation use cases. |
 | [Configure a view with the wizard](../planning/manage-search-views/configure-a-view-with-the-wizard.md) | Planning | Configure the filters, columns, actions, and display options for a MySearch view. |
 | [Configure and view dashboards](../supervision/configure-and-view-dashboards.md) | Supervision | Configure dashboard criteria and view supervision tables and analyses. |
 | [Configure interventions](../administration/configure-interventions.md) | Administration | Define intervention groups and types. |
@@ -45,6 +47,7 @@ Select a letter to jump to it, then select a topic to open it. Each row shows th
 | [Create a user view](../planning/manage-search-views/create-a-user-view.md) | Planning | Create a personal appointment list that only you can see. |
 | [Create an administrator view](../planning/manage-search-views/create-an-administrator-view.md) | Planning | Configure a MySearch view shared by several users. |
 | [Create an unavailability](../unavailabilities/create-an-unavailability.md) | Unavailabilities | Declare a resource unavailability from the Planning module. |
+| [Cron expressions](../circulation-module/cron-expressions.md) | Circulation module | How to write the cron expressions used by Circulation triggers. |
 | [Custom fields](../data-integration-guide/custom-fields.md) | Data integration guide | Free fields, typologies, and labels in an integration. |
 | [Customers overview](../customers/customers-overview.md) | Customers | Create, search for, and view customers. |
 | [Customize the application](../administration/customize-the-application.md) | Administration | Configure application settings, labels, themes, and colors. |
@@ -69,6 +72,7 @@ Select a letter to jump to it, then select a topic to open it. Each row shows th
 | [Exchange model reference](../data-integration-guide/exchange-model-reference.md) | Data integration guide | All entities and all fields of the exchange model, by domain. |
 | [Export a CSV file](../imports-and-exports/export-a-csv-file.md) | Imports and exports | Export entity data in CSV format. |
 | [Export data](../data-integration-guide/export-data.md) | Data integration guide | Entry points, extraction types, formats, and global export. |
+| [Export the appointments that become Confirmed](../circulation-module/export-confirmed-appointments.md) | Circulation module | Export as CSV each appointment that changes to the Confirmed status. |
 
 ## F
 
@@ -92,6 +96,7 @@ Select a letter to jump to it, then select a topic to open it. Each row shows th
 | ----- | ----------------- | -------------- |
 | [How are domains, regions, work sites, and sectors organized?](../faq/how-are-domains-regions-work-sites-and-sectors-organized.md) | FAQ | Understand the geographic organization. |
 | [How are profiles and permissions organized?](../faq/how-are-profiles-and-permissions-organized.md) | FAQ | Understand profiles, permission collections, and access rights. |
+| [How Circulation works](../circulation-module/how-circulation-works.md) | Circulation module | Key concepts, processing chain, and structure of the Circulation file. |
 | [How do I add an unavailability from the Availabilities schedule?](../faq/how-do-i-add-an-unavailability-from-the-availabilities-schedule.md) | FAQ | Add an unavailability directly from a resource's time slot. |
 | [How do I add appointment data, photos, and signatures to a Word report template?](../faq/how-do-i-add-appointment-data-photos-and-signatures-to-a-word-report-template.md) | FAQ | Use merge fields in a Word report template. |
 | [How do I change an application setting?](../faq/how-do-i-change-an-application-setting.md) | FAQ | Edit the application configuration. |
@@ -137,6 +142,7 @@ Select a letter to jump to it, then select a topic to open it. Each row shows th
 | Topic | Part of the guide | What it covers |
 | ----- | ----------------- | -------------- |
 | [Import a CSV file](../imports-and-exports/import-a-csv-file.md) | Imports and exports | Import a CSV file to create or update data. |
+| [Import customer data every evening, then optimize](../circulation-module/import-nightly-then-optimize.md) | Circulation module | Import CSV files every evening, then run a batch optimization. |
 | [Import data](../data-integration-guide/import-data.md) | Data integration guide | Entry points, CSV format, creation, update, deletion, geocoding, and global import. |
 | [Imports and exports overview](../imports-and-exports/imports-and-exports-overview.md) | Imports and exports | Import and export data in CSV format. |
 | [Integrate appointments](../data-integration-guide/integrate-appointments.md) | Data integration guide | Appointment fields, statuses and lifecycle, actions, details, and completions. |
@@ -154,6 +160,7 @@ Select a letter to jump to it, then select a topic to open it. Each row shows th
 
 | Topic | Part of the guide | What it covers |
 | ----- | ----------------- | -------------- |
+| [Load a Circulation file](../circulation-module/load-a-circulation-file.md) | Circulation module | Loading at startup, importing a new file, and report messages. |
 | [Logging and supervision](../data-integration-guide/logging-and-supervision.md) | Data integration guide | Application log, subscriptions, and supervision exports. |
 
 ## M
@@ -176,6 +183,7 @@ Select a letter to jump to it, then select a topic to open it. Each row shows th
 | [Manage subcontractors, equipment and products](../administration/manage-subcontractors-equipment-and-products.md) | Administration | Manage subcontractors, equipment, product families and products. |
 | [Manage teams](../administration/manage-teams.md) | Administration | Create a team and view its members. |
 | [Mapping to the former guide](../data-integration-guide/mapping-to-the-former-guide.md) | Data integration guide | Differences between the former and the current integration documentation. |
+| [Monitor and control Circulation](../circulation-module/monitor-and-control-circulation.md) | Circulation module | Current configuration, listeners, delivered examples, HTTP listeners, and export links. |
 
 ## N
 
@@ -211,6 +219,7 @@ Select a letter to jump to it, then select a topic to open it. Each row shows th
 
 | Topic | Part of the guide | What it covers |
 | ----- | ----------------- | -------------- |
+| [Receive messages over HTTP](../circulation-module/receive-http-messages.md) | Circulation module | Receive messages over HTTP with a Circulation URL. |
 | [Reference data and integration order](../data-integration-guide/reference-data-and-integration-order.md) | Data integration guide | Recommended loading order of the reference data and of each domain. |
 | [Report module overview](../report/report-overview.md) | Report | View and create report and form templates. |
 | [Resource monitoring](../planning/resource-monitoring/README.md) | Planning | Track field-worker workload and activity from the schedule. |

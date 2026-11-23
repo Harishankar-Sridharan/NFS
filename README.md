@@ -186,6 +186,14 @@ The documentation follows the application's module structure:
 | Check the rights and screens needed to configure Circulation | [Prerequisites and access](circulation-module/prerequisites-and-access.md) |
 | Store credentials for Circulation in encrypted form | [Secure credentials with the vault](circulation-module/secure-credentials-with-the-vault.md) |
 | Look up the objects and parameters of the Circulation file | [Circulation file reference](circulation-module/circulation-file-reference.md) |
+| Understand how Circulation chains events, filters and processors | [How Circulation works](circulation-module/how-circulation-works.md) |
+| Load or replace the Circulation file | [Load a Circulation file](circulation-module/load-a-circulation-file.md) |
+| Check the current Circulation configuration, listeners and examples | [Monitor and control Circulation](circulation-module/monitor-and-control-circulation.md) |
+| See complete, commented Circulation use cases | [Configuration examples](circulation-module/configuration-examples.md) |
+| Import data every evening, then run an optimization | [Import customer data every evening, then optimize](circulation-module/import-nightly-then-optimize.md) |
+| Export the appointments that become Confirmed | [Export the appointments that become Confirmed](circulation-module/export-confirmed-appointments.md) |
+| Receive messages over HTTP in Circulation | [Receive messages over HTTP](circulation-module/receive-http-messages.md) |
+| Write a cron expression or look up appointment status codes for Circulation | [Appendices](circulation-module/appendices.md) |
 
 ### Find an answer
 

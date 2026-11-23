@@ -44,11 +44,11 @@ The configuration is done in an XML file, so you need a basic knowledge of this 
 
 | Page | Content |
 | --- | --- |
-| Understand how Circulation works<!-- TODO-LINK: module-circulation/principe-fonctionnement --> | Key concepts, processing chain, file structure |
+| [How Circulation works](how-circulation-works.md) | Key concepts, processing chain, file structure |
 | [Prerequisites and access](prerequisites-and-access.md) | Required rights and Administration screens |
-| Load a Circulation file<!-- TODO-LINK: module-circulation/charger-fichier-circulation --> | Loading at startup, importing a new file, report messages |
-| Monitor and manage Circulation<!-- TODO-LINK: module-circulation/suivre-piloter-circulation --> | Current configuration, listeners, delivered examples, HTTP listeners, export links |
+| [Load a Circulation file](load-a-circulation-file.md) | Loading at startup, importing a new file, report messages |
+| [Monitor and control Circulation](monitor-and-control-circulation.md) | Current configuration, listeners, delivered examples, HTTP listeners, export links |
 | [Secure credentials with the vault](secure-credentials-with-the-vault.md) | Vault, references, and migration |
-| Configuration examples<!-- TODO-LINK: module-circulation/exemples --> | Three complete, commented use cases |
+| [Configuration examples](configuration-examples.md) | Three complete, commented use cases |
 | [Circulation file reference](circulation-file-reference.md) | All objects and their parameters |
-| Appendices<!-- TODO-LINK: module-circulation/annexes --> | Cron expressions, appointment statuses, mapping to the former documentation |
+| [Appendices](appendices.md) | Cron expressions, appointment statuses, mapping to the former documentation |

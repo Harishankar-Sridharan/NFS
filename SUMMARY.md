@@ -144,9 +144,19 @@
 ## Circulation module
 
 * [Circulation module](circulation-module/circulation-module.md)
+* [How Circulation works](circulation-module/how-circulation-works.md)
 * [Prerequisites and access](circulation-module/prerequisites-and-access.md)
+* [Load a Circulation file](circulation-module/load-a-circulation-file.md)
+* [Monitor and control Circulation](circulation-module/monitor-and-control-circulation.md)
 * [Secure credentials with the vault](circulation-module/secure-credentials-with-the-vault.md)
+* [Configuration examples](circulation-module/configuration-examples.md)
+  * [Import customer data every evening, then optimize](circulation-module/import-nightly-then-optimize.md)
+  * [Export the appointments that become Confirmed](circulation-module/export-confirmed-appointments.md)
+  * [Receive messages over HTTP](circulation-module/receive-http-messages.md)
 * [Circulation file reference](circulation-module/circulation-file-reference.md)
+* [Appendices](circulation-module/appendices.md)
+  * [Cron expressions](circulation-module/cron-expressions.md)
+  * [Appointment statuses in Circulation](circulation-module/appointment-statuses.md)
 
 ## FAQ
 

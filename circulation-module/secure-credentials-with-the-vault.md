@@ -38,7 +38,9 @@ The screen displays:
 
 In the Circulation file, a sensitive value is replaced by a reference of the form:
 
-<!-- REVIEW: the French page announces a reference of this form but the example is missing from the source; the guide elsewhere uses the `${vault:…}` form. -->
+```
+${vault:<identifiant>/<propriété>}
+```
 
 * The credentials used by Circulation are stored in the `circulation` domain of the vault.
 * By convention, the identifier is the `id` of the object that uses the value (connection, medium, and so on). The property is the name of the tag (`password`, `user`, `location`, and so on).
@@ -47,7 +49,21 @@ In the Circulation file, a sensitive value is replaced by a reference of the for
 
 Example: an SFTP medium whose account and password are in the vault (identifier `sftp-client`, properties `user` and `password`).
 
-<!-- REVIEW: the XML example is missing from the French source. -->
+```
+<output-mediums>
+
+  <url-output-medium>
+
+    <id>sftp-client</id>
+
+    <location>sftp://${vault:sftp-client/user}:${vault:sftp-client/password}@sftp.client.fr:22/depot/nfs</location>
+
+    <filename-pattern>interventions-{0}.csv</filename-pattern>
+
+  </url-output-medium>
+
+</output-mediums>
+```
 
 ## Create or modify a credential
 
