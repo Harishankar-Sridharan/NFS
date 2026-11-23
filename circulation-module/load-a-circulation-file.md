@@ -30,7 +30,7 @@ The import replaces the current configuration with a new file.
 4. Select **Update**.
 5. Read the loading report displayed below the form.
 
-<!-- SCREENSHOT: en_circulation_update_file.png | Administration > XML Files > Circulation file, Update tab, with the report "The configuration is valid" -->
+![Circulation file screen, Update tab, with the file selector, the Update button, and the report "The configuration is valid"](../.gitbook/assets/en_circulation_update_file.png)
 
 ### Result
 

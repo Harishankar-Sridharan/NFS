@@ -12,7 +12,7 @@ The **Current configuration** view presents the loaded Circulation in a readable
 
 The **Download circulation_config.xml** button retrieves the file in service.
 
-<!-- SCREENSHOT: en_circulation_view_configuration.png | Administration > XML Files > Circulation file, View tab: current configuration with a listener and its Stop button -->
+![Circulation file screen, View tab, showing the current configuration with a listener and its Stop button](../.gitbook/assets/en_circulation_view_configuration.png)
 
 {% hint style="warning" %}
 A stopped listener processes no message until it is restarted. Note any listener you stop so that you do not forget to restart it.
@@ -24,7 +24,7 @@ A stopped listener processes no message until it is restarted. Note any listener
 
 The screen lists the example files delivered with the application (CSV import, SQL export, notifications, web service calls, and so on). You can display or download each example to use as a starting point.
 
-<!-- SCREENSHOT: en_circulation_examples_list.png | Administration > XML Files > Circulation examples: list of Circulation configuration file examples delivered with the application -->
+![Circulation examples screen with the list of example configuration files delivered with the application](../.gitbook/assets/en_circulation_examples_list.png)
 
 {% hint style="warning" %}
 Some delivered examples no longer comply with the current schema. Always validate an example against the schema before adapting it (see [Circulation file reference](circulation-file-reference.md)).
@@ -34,9 +34,9 @@ Some delivered examples no longer comply with the current schema. Always validat
 
 **Navigation:** `Administration > CSV Files > Circulation Listeners`
 
-The screen lists the HTTP URLs that Circulation currently listens to (`http-input-medium` mediums). You can also send them a test message, entered in **Message to send** (**Post message** and **Send params** buttons).
+The screen lists the HTTP URLs that Circulation currently listens to (`http-input-medium` mediums). You can also send them a test message, entered in **Message to post** (**Post message** and **Send params** buttons).
 
-<!-- SCREENSHOT: en_circulation_http_listeners.png | Administration > CSV Files > Circulation Listeners: HTTP listeners of Circulation with the Post message and Send params buttons -->
+![Circulation HTTP listeners screen with the Post message and Send params buttons and the Message to post box](../.gitbook/assets/en_circulation_http_listeners.png)
 
 To publish a URL of this type, see [Receive HTTP messages](receive-http-messages.md).
 
@@ -46,6 +46,6 @@ To publish a URL of this type, see [Receive HTTP messages](receive-http-messages
 
 The screen offers links that call Circulation URLs, for example "Export appointments from the next four weeks for all regions". A link works only if Circulation declares the matching URL.
 
-<!-- REVIEW: the labels "Message to send" and the example link text are translated from French; check them against the English UI. -->
+<!-- REVIEW: the Message to post label, the screen titles and the buttons were verified in the application. The example link text is translated from French; check it against the English UI. -->
 
 [Previous: Load a Circulation file](load-a-circulation-file.md) | [Next: Secure credentials with the vault](secure-credentials-with-the-vault.md)
