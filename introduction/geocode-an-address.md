@@ -28,10 +28,9 @@ Customers, appointments, resources, work sites, unavailabilities, and other loca
 1. Enter the **Address**, **Postcode**, **City**, and **Country**.
 2. Select **Validate address**.
 3. In the **Address search** window, select the matching address under **Choose an address**.
+4. Check the **X, Y coordinates**, then save the record.
 
 ![Address search window with proposed addresses](../.gitbook/assets/en_address_search.png)
-
-4. Check the **X, Y coordinates**, then save the record.
 
 ## Result
 

@@ -27,10 +27,9 @@ The **Edit customer > New customer** screen opens on the **Details** tab.
 1. Select the **Address** tab.
 2. Enter the **Address**, **Postcode**, **City**, and **Country**. Postcode and city are required.
 3. Select **Validate address**.
+4. In the **Address search** window, select the matching address under **Choose an address**.
 
 ![Address tab for creating a customer](../.gitbook/assets/en_create_customer_address.png)
-
-4. In the **Address search** window, select the matching address under **Choose an address**.
 
 ![Address search window with proposed addresses](../.gitbook/assets/en_address_search.png)
 

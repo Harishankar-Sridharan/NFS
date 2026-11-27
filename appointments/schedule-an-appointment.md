@@ -27,9 +27,6 @@ The **Service type to perform** screen appears.
 3. Select one or more service types to perform. They are grouped by service group.
 4. Check the **Duration**. It is prefilled from the selected service type.
 5. If needed, complete **Required skill(s)**, **Required field worker(s)**, and **Priority**.
-
-![Service type to perform screen with service types and duration](../.gitbook/assets/en_service_type.png)
-
 6. Choose the scheduling mode:
 
 | Button                     | Use                                                            |
@@ -39,6 +36,8 @@ The **Service type to perform** screen appears.
 | **Request an appointment** | Enter the appointment request. Optimize the appointment later. |
 
 The rest of this page describes **Optimized scheduling**. For manual scheduling, see [Schedule an appointment manually](schedule-an-appointment-manually.md).
+
+![Service type to perform screen with service types and duration](../.gitbook/assets/en_service_type.png)
 
 ## Configure optimization
 

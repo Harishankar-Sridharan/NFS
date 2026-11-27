@@ -62,20 +62,20 @@ The sources are not combined: as soon as the appointment has its own slots, the 
 4. Select a day's marker (M, T, W, T, F, S, S) to open or close that day.
 5. Enter the start time and the end time. If you enter only the start time, the end time is suggested automatically 2 hours later.
 
+6. To repeat a day's slot, select the **Copy to other days** icon at the right of the row, choose the days (shortcuts **Mon-Fri**, **All**, **None**), then select **Apply** in the bubble.
+
+7. Select **Apply**. The summary of the **Customer availability** field is updated.
+8. Select **Save** to keep the slots on the appointment.
+
 ![Opening hours by day window in continuous day mode, with Monday from 08:00 to 12:00 and Thursday from 14:00 to 17:00 (French interface)](../.gitbook/assets/fr_creneaux-passage-saisie-journee-01.png)
 
 *Note: This screenshot shows the French interface and will be replaced with an English capture.*
 <!-- SCREENSHOT-TODO: capture in English | fr_creneaux-passage-saisie-journee-01.png | Opening hours by day window, continuous day mode, Monday 08:00-12:00 and Thursday 14:00-17:00 -->
 
-6. To repeat a day's slot, select the **Copy to other days** icon at the right of the row, choose the days (shortcuts **Mon-Fri**, **All**, **None**), then select **Apply** in the bubble.
-
 ![Copy Monday to bubble with the day markers and the Mon-Fri, All and None shortcuts (French interface)](../.gitbook/assets/fr_creneaux-passage-copier-01.png)
 
 *Note: This screenshot shows the French interface and will be replaced with an English capture.*
 <!-- SCREENSHOT-TODO: capture in English | fr_creneaux-passage-copier-01.png | Copy to other days bubble with day markers and Mon-Fri, All, None shortcuts -->
-
-7. Select **Apply**. The summary of the **Customer availability** field is updated.
-8. Select **Save** to keep the slots on the appointment.
 
 In **Morning / afternoon** mode, empty break fields display **no break**.
 

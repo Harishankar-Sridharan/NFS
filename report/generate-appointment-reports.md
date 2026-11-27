@@ -34,10 +34,10 @@ Nomadia Field Service can automatically produce an appointment report in PDF for
 | `REPORTMANAGEMENT_UPDATE` | Ability to update a report template |
 | `REPORTMANAGEMENT_DELETE` | Ability to delete a report template |
 
-![Reports tab of a permission collection with report management permissions](../.gitbook/assets/en_reports_permissions.png)
-
 4. For profiles that publish reports, open the **Scheduling** tab, then the **Appointments** section. Select `CALLCENTER_PUBLISH_REPORT` (**Allow report publication**).
 5. Select **Save**.
+
+![Reports tab of a permission collection with report management permissions](../.gitbook/assets/en_reports_permissions.png)
 
 ## Step 2: Upload the report template
 
