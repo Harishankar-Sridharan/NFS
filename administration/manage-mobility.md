@@ -52,6 +52,6 @@ The list displays the **Field worker**, **Vehicle**, **Tracking equipment**, and
 
 * In **Tracking utilities**, select **Allow daily tracking**, then select **Save**.
 * In **Settings**, enter the **Position server** and three thresholds, then select **Save**:
-  * **Radius within which moving field workers are considered to be on their ideal route** (in metres);
-  * **Radius within which stationary field workers are considered to have reached their destination** (in metres);
+  * **Radius within which moving field workers are considered to be on their ideal route** (in meters);
+  * **Radius within which stationary field workers are considered to have reached their destination** (in meters);
   * **Time limit before a position is considered stale** (in minutes).

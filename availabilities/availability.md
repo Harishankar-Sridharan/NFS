@@ -35,11 +35,11 @@ The Availabilities module displays resource work schedules: day templates, break
 
 ### Schedule
 
-Each row represents a resource. The grey bar displays the applied day template, such as **Standard work day**. The cutlery icon indicates the lunch break.
+Each row represents a resource. The gray bar displays the applied day template, such as **Standard work day**. The cutlery icon indicates the lunch break.
 
 ## Use a resource menu
 
-Select the **⋮** icon to the right of a resource name. The menu provides **Weekly schedule** and **Resource mini card**.
+Select the **⋮** icon to the right of a resource name. The menu provides **Schedule of the week** and **Resource info**.
 
 ![Resource menu in the Availabilities module with the Schedule of the week and Resource info entries](../.gitbook/assets/en_attendance_resource_menu.png)
 

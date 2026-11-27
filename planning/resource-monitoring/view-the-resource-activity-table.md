@@ -4,7 +4,7 @@ description: Compare statistics for field workers displayed in the schedule in o
 
 # View the resource activity table
 
-The activity table brings together statistics for field workers displayed in the schedule: visit count and duration, kilometres, travel time, fill rate, route ratio, and quotas. Schedulers can compare several field workers’ workloads without opening each mini-card.
+The activity table brings together statistics for field workers displayed in the schedule: visit count and duration, kilometers, travel time, fill rate, route ratio, and quotas. Schedulers can compare several field workers’ workloads without opening each mini-card.
 
 ## Before you start
 
@@ -44,7 +44,7 @@ Each row represents a day in the displayed period, shown in the **Date** column.
 | -------------------- | ---------------------------------------------- |
 | **Number of visits** | Number of appointments in the period.          |
 | **Visit duration**   | Cumulative appointment duration.               |
-| **Kilometres**       | Distance travelled.                            |
+| **Kilometres**       | Distance traveled.                            |
 | **Travel duration**  | Cumulative travel time.                        |
 | **Fill rate**        | (service time + travel time) / available time. |
 | **Route ratio**      | travel time / (service time + travel time).    |

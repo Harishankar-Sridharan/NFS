@@ -25,7 +25,7 @@ The table has two parts.
 * The left part describes the plan: **No.**, **Stage**, **Address**, **Scheduled on**, **from**, **to**, **Duration**, and **Driving duration**.
 * The right part describes completion: **No.**, **Completed**, **Start time**, **End time**, **Duration**, **Driving duration**, and **Status**.
 
-Stages include **Start of day**, **Break**, numbered appointments, and **End of day**. The **Status** column displays a coloured label, such as **Received** or **Sent**.
+Stages include **Start of day**, **Break**, numbered appointments, and **End of day**. The **Status** column displays a colored label, such as **Received** or **Sent**.
 
 ## Notes
 

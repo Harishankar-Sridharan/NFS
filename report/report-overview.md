@@ -28,7 +28,7 @@ The form editor appears in English. It includes:
 
 * **Designer**, **Preview**, **Themes**, **Logic**, **JSON Editor**, and **Translations** tabs;
 * an element list on the left for multiple choices, lists, scales, input fields, panels, and more;
-* the build area in the centre, with **Add Question**;
+* the build area in the center, with **Add Question**;
 * the form properties panel on the right.
 
 ## In this section

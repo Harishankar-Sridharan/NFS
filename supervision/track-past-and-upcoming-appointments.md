@@ -21,4 +21,4 @@ The **Cumulative** column totals the values in each row. The **Total** row total
 
 ![Track past and upcoming appointments page](../.gitbook/assets/en_supervisor_home.png)
 
-Each number colour corresponds to a category shown in the legend below the table.
+Each number color corresponds to a category shown in the legend below the table.

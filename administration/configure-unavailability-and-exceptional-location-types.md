@@ -49,7 +49,7 @@ The **Default location** values are explained by tooltips:
 | **At the route start/end location** | By default, the unavailability is located at the resource's route start, or at their arrival location when it ends in the evening. |
 
 {% hint style="info" %}
-According to the **Color** tooltip, colour applies correctly only to items with an external reference.
+According to the **Color** tooltip, color applies correctly only to items with an external reference.
 {% endhint %}
 
 ## Configure an exceptional location type
