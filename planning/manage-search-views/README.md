@@ -6,48 +6,54 @@ description: >-
 
 # Manage search views
 
-The view manager lets you create custom lists, called **MySearch**. Each list can display appointments that meet your chosen criteria.
+The view manager lets you create custom lists, called **MySearch** (**MaRecherche** in the French interface). Each list can display appointments that meet your chosen criteria.
 
 For each view, you can define:
 
 * The filters used to select appointments.
 * The columns and their order.
-* Available row and bulk actions.
+* Available row actions (map, agenda, scheduling, and so on) and bulk actions.
 * Options such as the list name, maximum results, and the home-screen counter.
+
+Once saved, the view appears in the **Appointments** menu and opens in one click, without re-entering the search criteria.
+<!-- REVIEW: menu label **Appointments** translated from FR **Rendez-vous** -->
 
 ### The two view types
 
 |                         | Administrator view (general MySearch) | User view                        |
 | ----------------------- | ------------------------------------- | -------------------------------- |
-| **Who it is for**       | Shared by all users                   | Personal                         |
+| **Who it is for**       | Shared by all users who have the access right to the relevant MySearch | Personal: visible only to the user who created it |
 | **Tab**                 | **General searches**                  | **User**                         |
-| **Creation**            | 15 fixed slots                        | **Add a search** in MySearch     |
+| **Creation**            | 15 fixed slots (MySearch 1 to 15) that you configure | Free, with **Add a search** in MySearch     |
 | **Copy or delete**      | No. Reconfigure the slot.             | Yes. Use **Copy** or **Delete**. |
-| **Name**                | Optional                              | Required                         |
+| **Name**                | Optional (otherwise "Appointment list of MySearch N")                              | Required                         |
+<!-- REVIEW: default name translated from FR "Liste des rendez-vous de MySearch N" -->
 | **Required permission** | `1445`                                | `1446`                           |
 
 ### Prerequisites
 
-The following permissions control access to view management:
+The following permissions control access to view management. They are in the **Callcenter** family and are assigned to users by the application administrator.
 
 | Permission       | Description                                                     | Access                                                                             |
 | ---------------- | --------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
 | `1445`           | Allows editing application view customizations.                 | **General searches**, **Unavailabilities**, and **Projects**. Administrator views. |
 | `1446`           | Allows creating, editing, and viewing user view customizations. | **User** tab. Personal views.                                                      |
 | `1433`           | Allows editing view customizations.                             | Displays **Edit MySearch**.                                                        |
-| `1330` to `1344` | Access to appointment MySearch lists.                           | Appointment MySearch lists.                                                        |
-| `1352` to `1356` | Access to unavailability MySearch lists.                        | Unavailability MySearch lists.                                                     |
+| `1330` to `1344` | Access to appointment MySearch lists.                           | Appointment MySearch lists. View MySearch N (1 to 15) in the menu. One permission per MySearch. |
+| `1352` to `1356` | Access to unavailability MySearch lists.                        | Unavailability MySearch lists (1 to 5). Same principle, one permission per MySearch. |
 
 {% hint style="info" %}
-The **View managers** menu appears only with permission `1445` or `1446`. Only users with permission `1446` can access the **User** tab.
+The **View managers** menu appears only with permission `1445` or `1446`. Only users with permission `1446` can access the **User** tab. A user who has only permission `1446` sees only the **User** tab.
 {% endhint %}
 
 ### Access the view manager
 
 1. Go to **Planning**.
 2. Open the **Planning** menu.
-3. Select **View managers**.
+3. Scroll to the bottom of the menu and select **View managers**.
 4. Choose the relevant module and entry.
+
+The page opens on the tab that matches your permissions.
 
 ### Available tabs
 
@@ -58,15 +64,20 @@ The **View managers** menu appears only with permission `1445` or `1446`. Only u
 | **Unavailabilities** | Unavailability MySearch lists.                       | `1445`     | MySearch 1 to 5  |
 | **Projects**         | Project views.                                       | `1445`     | —                |
 
+The **General searches** tab is the one that opens by default (permission `1445`). Below the 15 MySearch lists, it also lists **Appointment alerts** and the status searches (**Requested appointments**, **Search scheduled appointments**, **Accepted appointments**, and so on). You can edit these searches with the pencil icon, but their **Home page** checkbox cannot be changed.
+<!-- REVIEW: labels **Appointment alerts**, **Requested appointments**, **Search scheduled appointments**, **Accepted appointments** translated from FR -->
+
 ### Edit a view directly from a results list
 
-The **Edit MySearch** action opens the configuration wizard. It is available with permission `1433`.
+On the results page of a MySearch, a status search, or the alerts, the **Edit MySearch** action opens the configuration wizard directly for the displayed view. It is available with permission `1433`. This is the quickest way to adjust an existing view.
 
 ### Choose views for the home screen
 
+Each view selected in the **Home page** column appears as a card with a counter on the home screen of the **Planning** module.
+
 1. Select the relevant tab.
 2. Select or clear the **Home page** column for each view.
-3. Select **Save changes**.
+3. Select **Save changes**, at the top right of the page.
 
 ### Related pages
 

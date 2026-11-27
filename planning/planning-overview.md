@@ -25,6 +25,16 @@ When opened, the workspace displays:
 * the **BOOK A NEW APPOINTMENT**, **SEARCH FOR APPOINTMENTS**, and **SEARCH FOR CUSTOMERS** shortcuts;
 * counter cards showing the number of appointments in MySearch views with **Home page** selected: **NUMBER OF MYSEARCH N APPOINTMENTS** for administrator views, or the selected counter name for personal views.
 
+## Module banner
+
+In addition to the elements common to all modules, the **Planning** module banner can display, depending on your rights and the configuration:
+
+* the **Enable favorites** / **Disable favorites** filter icon, which restricts the lists of resources, teams, and worksites to the favorites chosen in the user menu (**Region favorites**);
+* the unread message counter;
+* the counter of customers with alerts.
+
+For more information, see [Follow alerts and messages](follow-alerts-and-messages.md).
+
 ## Module menu
 
 Select **Planning**, next to the logo, to open the module menu.

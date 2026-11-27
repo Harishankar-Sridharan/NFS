@@ -23,6 +23,35 @@ All Nomadia Field Service modules share a top bar and a bottom status bar.
 
 The bottom bar displays today's date and language on the left. It shows the active region on the right (**Region:**).
 
+* Select the language to open **User settings**.
+* Select the active region on the right to change the region, if your profile allows it.
+
+## Change the region
+
+The region determines the scope of the data displayed: field workers, customers, and appointments.
+
+1. In the bottom bar, select the active region.
+2. In the window that opens, select the region in **Choose an area**.
+3. Select **OK**.
+
+<!-- SCREENSHOT: en_change_region.png | the region change window opened from the bottom bar (Choose an area list) -->
+
+### Find the region of a customer, an appointment, or a field worker
+
+1. In the region change window, select **Advanced settings**.
+2. Enter one of the fields offered:
+
+   * **Enter customer reference**;
+   * **Enter customer name**;
+   * **Enter appointment identifier**;
+   * **Enter appointment reference**;
+   * **Enter resource reference**.
+3. Select **OK**.
+
+<!-- SCREENSHOT: en_change_region_advanced.png | the region change window with Advanced settings turned on and the five search fields -->
+
+<!-- REVIEW: the labels Choose an area, Advanced settings and the five Enter ... fields come from the application's English strings. The application names the region "Area" (status bar "Area:", list "Choose an area"), whereas this guide says "region" elsewhere: confirm the terminology. -->
+
 ## Change modules
 
 1. Select the application launcher at the top left.

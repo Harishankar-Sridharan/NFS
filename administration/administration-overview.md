@@ -60,6 +60,21 @@ After saving, the **Record saved** notification displays and additional tabs may
 
 The **Return to list** button returns to the item list. The **Deactivate** and **Duplicate** buttons are available in a saved item record.
 
+### Duplicate an item
+
+1. Open the record to copy.
+2. Select **Duplicate**. A new, prefilled record opens.
+3. Change at least the name and the **External reference**.
+4. Select **Save**.
+
+Always give the copy a different external reference. During data exchanges, two items with the same external reference can overwrite each other.
+
+### Deactivate an item
+
+Most data is not deleted but deactivated: it no longer appears in selection lists, but it stays linked to the history. To deactivate an item, open its record and select **Deactivate**.
+
+A human resource cannot be deactivated: enter an end date for its period of activity in its record instead.
+
 For a complete example, see [Manage teams](manage-teams.md).
 
 ## In this section

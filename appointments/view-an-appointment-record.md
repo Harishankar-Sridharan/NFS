@@ -55,6 +55,20 @@ The following buttons are available at the bottom of a scheduled appointment rec
 
 For status changes, see [Understand appointment statuses](../introduction/appointment-statuses.md).
 
+## Use confirmed-appointment actions
+
+The record of a confirmed appointment offers **Unconfirm**, among other buttons. It returns the appointment to the **Planned** status. The **Reserve**, **Accept**, and **Confirm** buttons are no longer offered.
+
+## Delete an appointment
+
+1. Select **Delete**.
+2. If the window offers it, indicate whether the customer or the company requests the deletion, then choose or enter a reason.
+3. Confirm.
+
+The appointment is cancelled: it becomes **Abandoned** if it was not scheduled, or **Unscheduled** if it was.
+
+<!-- REVIEW: the Unconfirm label and the deletion window options are translated from the French topic and were not verified in the application. -->
+
 ## Points to note
 
 * Available buttons vary by appointment status. For example, a completed appointment record provides **Save**, **Unschedule**, **Cancel completion**, and **Copy**.

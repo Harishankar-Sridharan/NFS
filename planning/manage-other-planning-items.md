@@ -17,6 +17,7 @@ Each page has filters, usually **Mobile resource** and a period (**from**, **to*
 | Entry                        | Use it to                                                |
 | ---------------------------- | -------------------------------------------------------- |
 | **Temporary jobs**           | Temporarily replace a field worker's main job            |
+| **View customers**           | List the customers assigned to a field worker            |
 | **Assignment of worksites**  | Temporarily assign a sector to a field worker            |
 | **Agenda marker**            | Place timestamped markers in the planning                |
 | **Exceptional locations**    | Define a temporary start or end location for a route     |
@@ -24,6 +25,8 @@ Each page has filters, usually **Mobile resource** and a period (**from**, **to*
 | **Locked day**               | Protect a day against optimization                       |
 | **Equipment assignments**    | Assign equipment to a resource                           |
 | **Sector management**        | Open or close a sector, day by day                       |
+
+<!-- REVIEW: "View customers" is a new UI label translated from "Visualiser les clients" -->
 
 ## Assign a temporary job
 
@@ -87,7 +90,8 @@ A locked day protects a field worker's day against optimization.
 | **Sealed** | No appointment can be added to the day or removed from it.                |
 | **Forced** | The day is locked.                                                        |
 
-To unlock days, select them in the list, then use the unlock action.
+To unlock days, select them in the list, then use the unlock action (**Unlock selected days**).
+<!-- REVIEW: button label translated from "Déverrouiller les journées sélectionnés" -->
 
 In the schedule, the **⋮** menu of a field worker offers **Display locked days**.
 
@@ -104,7 +108,8 @@ In the schedule, the **⋮** menu of a field worker offers **Display locked days
 The **Sectors management** page displays, for each sector and each day of the period, the sector's status and the number of appointments.
 
 1. Filter the period (**from**, **to**) and, if needed, the **Sector**, then select **Search**.
-2. Select a day's cell to change the sector's status.
+2. Select a day's cell to change the sector's status (tooltips **Sector open** / **Click to close this sector**).
+<!-- REVIEW: tooltip labels translated from "Secteur ouvert" / "Cliquez pour fermer ce secteur" -->
 
 ![Sectors management page with the sector grid and the number of appointments by status](../.gitbook/assets/en_planning_sector_management.png)
 
