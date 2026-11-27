@@ -65,6 +65,8 @@ The **Optimization results** screen lists **Found slots**. Each slot shows the *
 1. Select the required slot row.
 2. Select **OK** on that row.
 
+![Optimization results with the list of proposed time slots](../.gitbook/assets/en_optim_results.png)
+
 If no slot is suitable, **Other actions** offers **Set status to Suspended**, **Set status to Requested**, and **Subcontract**. **Manual scheduling** is also available.
 
 ![Other actions menu in optimization results](../.gitbook/assets/en_optim_other_actions.png)
@@ -81,9 +83,13 @@ The appointment record appears with the **Scheduling in progress** status. The f
 | **Confirm**          | Confirms the appointment.                                      |
 | **Confirm and send** | Confirms and sends the appointment.                            |
 
+![Appointment record with the Scheduling in progress status](../.gitbook/assets/en_appointment_scheduling_in_progress.png)
+
 1. Select the required button, such as **Schedule**.
 2. Select **OK** in the confirmation message.
 
 ## Result
 
 The **Appointment is scheduled.** message appears and the appointment status becomes **Scheduled**. The appointment appears in the field worker’s schedule, and the customer record’s **Next visit date** is updated.
+
+![Appointment record after scheduling](../.gitbook/assets/en_appointment_planned.png)
