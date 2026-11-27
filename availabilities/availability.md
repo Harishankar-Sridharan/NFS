@@ -41,6 +41,8 @@ Each row represents a resource. The grey bar displays the applied day template, 
 
 Select the **⋮** icon to the right of a resource name. The menu provides **Weekly schedule** and **Resource mini card**.
 
+![Resource menu in the Availabilities module with the Schedule of the week and Resource info entries](../.gitbook/assets/en_attendance_resource_menu.png)
+
 ## Add an unavailability from the schedule
 
 1. Hover over a resource time slot. A window displays the **Available working hours** and day template.
