@@ -22,7 +22,7 @@ The schedule's top bar contains three lists.
 | ------------- | ------------------------------------------------------------------------------------- |
 | Calendar type | **Interventions**, **Workload**, **Position**, **Intervention type**                  |
 | Period        | **Day**, **Week**                                                                     |
-| Level         | **Worksite**, **Sector**, **Team**, **Field worker**, **Region**, **Multi-resources** |
+| Level         | **Worksite**, **Sector**, **Team**, **Field worker**, **Area**, **Multi-resources** |
 
 ![Calendar type list](../.gitbook/assets/en_schedule_calendar_type.png)
 
@@ -51,20 +51,23 @@ In **Day** view, a time scale appears at the top of the schedule. Each row repre
 
 Select the **⋮** icon to the right of a field worker's name. The menu offers:
 
-* **Add to basket**;
+* **Add to panel**;
 * **Add to selection**;
-* **Reoptimize the week**;
-* **Weekly schedule**;
-* **Route sheet**;
-* **Display locked days**;
-* **Resource mini-card**.
+* **Optimize the day**;
+* **Schedule of the week**;
+* **Waybill**;
+* **Resource info**;
+* **Change the color of resource**.
+
+Some entries depend on your rights and configuration, for example **Display locked days**.
+<!-- REVIEW: the menu entries were verified in the application (Planning schedule, Planning module). Display locked days comes from the French topic and was not displayed for the test profile. The entry names differ from the previous version of this page (Add to basket, Reoptimize the week, Weekly schedule, Route sheet, Resource mini-card). -->
 
 ![Field worker menu in the schedule](../.gitbook/assets/en_schedule_worker_menu.png)
 
 ## View a field worker's mini-card
 
 1. Open the field worker's **⋮** menu.
-2. Select **Resource mini-card**.
+2. Select **Resource info**.
 
 The mini-card displays the field worker's name and employee number. It includes the **CONTACT**, **TASKS**, **EQUIPMENT**, **ASSIGNMENT**, **INFO**, **HOURS**, **ROUTES**, **ECOLOGY**, **SKILLS**, and **VEHICLE** tabs. The **CONTACT** tab displays the mobile number, work email, address, and field-worker color.
 

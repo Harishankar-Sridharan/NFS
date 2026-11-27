@@ -102,7 +102,7 @@ Application events. This export-only table contains the event log for a given pe
 | APPLICATIONEVENTENTITYKEY | String |  | E |  | Internal identifier of the entity involved in the alert | 41235 |
 | APPLICATIONEVENTENTITYCLASSNAME | String |  | E |  | Event class name: string indicating the class of the entity involved in the alert (appointment, unavailability) or the class of the calling process |  |
 | APPLICATIONEVENTSOURCE | String |  | E |  | Source name: describes the source of the event |  |
-| APPLICATIONEVENTAREAID | String |  | E |  | Region identifier, if applicable |  |
+| APPLICATIONEVENTAREAID | String |  | E |  | Area identifier, if applicable |  |
 | APPLICATIONEVENTOPERATORLOGIN | String |  | E |  | *Description not provided in the model.* |  |
 | APPLICATIONEVENTDURATIONMILLIS | Integer |  | E |  | *Description not provided in the model.* |  |
 

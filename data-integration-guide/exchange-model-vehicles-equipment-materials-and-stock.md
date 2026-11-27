@@ -17,7 +17,7 @@ Definition of vehicles.
 | FLEETNAME | String |  | I/E |  | Name of the fleet this vehicle belongs to |  |
 | VEHICLETYPE | Integer |  | I/E |  | Vehicle type |  |
 | DESCRIPTION | String |  | I/E |  | Comment describing this vehicle |  |
-| AREAID | Ref. |  | I/E | Region | Region this vehicle belongs to | REG\_001 |
+| AREAID | Ref. |  | I/E | Area | Area this vehicle belongs to | REG\_001 |
 | WORKSITEID | Ref. |  | I/E | Work site | Agency this vehicle belongs to | WKS\_001 |
 | QUANTITY1\_MAX … QUANTITY5\_MAX | Integer |  | I/E |  | Maximum weight carried by the vehicle (series of 5 fields) |  |
 | QUANTITY1\_BEGIN … QUANTITY5\_BEGIN (synonym: QUANTITY1\_START) | Integer |  | I/E |  | Quota1 at departure supported by the vehicle (series of 5 fields) |  |
@@ -57,7 +57,7 @@ Definition of GPS tracking equipment (Tracking).
 | EQUIPMENTNAME | String | Yes | I/E |  | Name of the geolocation equipment as it appears to the user |  |
 | EQUIPMENTTYPE | String |  | I/E |  | Geolocation equipment type |  |
 | DESCRIPTION | String |  | I/E |  | Comment describing this geolocation equipment |  |
-| AREAID | Ref. |  | I/E | Region | Region this geolocation equipment belongs to | REG\_001 |
+| AREAID | Ref. |  | I/E | Area | Area this geolocation equipment belongs to | REG\_001 |
 | ACTIVE | Boolean |  | I/E |  | Activation (1,"O",true) / Deactivation of the site/customer (0,"N",false) | 1 · default 1 |
 | ABBREVIATION | String |  | I/E |  | Abbreviation |  |
 
@@ -74,7 +74,7 @@ Position of the equipment monitored by GPS (tracking).
 | RESOURCEID | Ref. |  | E | Human resource | Identifier of the field worker assigned to the equipment |  |
 | VEHICLEID | Ref. |  | E | Vehicle | Identifier of the vehicle assigned to the equipment |  |
 | XGEO | Longitude |  | I/E |  | Comment describing this geolocation equipment |  |
-| YGEO | Latitude |  | I/E |  | Region this geolocation equipment belongs to |  |
+| YGEO | Latitude |  | I/E |  | Area this geolocation equipment belongs to |  |
 | SPEED | Integer |  | I/E |  | Speed of the mobile equipment |  |
 | BEARING | Integer |  | I/E |  | Bearing of the mobile equipment |  |
 | STATUS | Integer |  | I/E |  | Status of the mobile equipment |  |
@@ -114,7 +114,7 @@ Definition of the materials entity.
 | SUPPLYID | String | Yes | I/E |  | Materials identifier | SC001 |
 | SUPPLYNAME | String | Yes | I/E |  | Materials name |  |
 | DESCRIPTION | String |  | I/E |  | Description |  |
-| AREAID | Ref. |  | I/E | Region | Region these materials belong to | REG\_001 |
+| AREAID | Ref. |  | I/E | Area | Area these materials belong to | REG\_001 |
 | STOCK | Real |  | I/E |  | Stock | 10 |
 | LOADING | Real |  | I/E |  | Loading (e.g. weight) | 10 |
 | STOCK2 | Real |  | I/E |  | Stock2 | 10 |
@@ -159,7 +159,7 @@ Definition of the product entity.
 | PRODUCTID | String | Yes | I/E |  | Product identifier | PRD001 |
 | PRODUCTNAME | String | Yes | I/E |  | Product name |  |
 | PRODUCTFAMILYID | Ref. | Yes | I/E | Product family | Product family identifier | PRDFAM001 |
-| AREAID | Ref. |  | I/E | Region | Region this product belongs to | REG\_001 |
+| AREAID | Ref. |  | I/E | Area | Area this product belongs to | REG\_001 |
 | STOCK | Real |  | I/E |  | Stock | 10 |
 | LOADING | Real |  | I/E |  | Loading (e.g. weight) | 10 |
 | STOCK2 | Real |  | I/E |  | Stock2 | 10 |
@@ -190,7 +190,7 @@ Definition of the product family entity.
 | PRODUCTFAMILYNAME | String | Yes | I/E |  | Product family name |  |
 | DESCRIPTION | String |  | I/E |  | Description |  |
 | ABBREVIATION | String |  | I/E |  | Abbreviation |  |
-| AREAID | Ref. |  | I/E | Region | Region this product family belongs to | REG\_001 |
+| AREAID | Ref. |  | I/E | Area | Area this product family belongs to | REG\_001 |
 | ACTIVE | Boolean |  | I/E |  | Activation (1,"O",true) / Deactivation of the site/customer (0,"N",false) | 1 · default 1 |
 
 ## Stock (Stock)
@@ -246,7 +246,7 @@ Definition of the Supplier entity.
 | ABBREVIATION | String |  | I/E |  | Supplier abbreviation |  |
 | DESCRIPTION | String |  | I/E |  | Description |  |
 | ACTIVE | Boolean |  | I/E |  | Active |  |
-| AREAID | Ref. |  | I/E | Region | Region identifier (refers to area.areaid) | REG01 |
+| AREAID | Ref. |  | I/E | Area | Area identifier (refers to area.areaid) | REG01 |
 | WORKSITEID | Ref. |  | I/E | Work site | Work site identifier (refers to worksite.worksiteid) | WS01 |
 
 Previous: [Appointments](exchange-model-appointments.md)

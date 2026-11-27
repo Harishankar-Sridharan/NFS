@@ -4,7 +4,7 @@ description: Use the Planning map to display appointments and sectors.
 
 # Use the map
 
-The map, at the top right of the Planning module, displays the appointments, work sites, and positions that are useful for planning. It takes your scope into account: region and rights.
+The map, at the top right of the Planning module, displays the appointments, work sites, and positions that are useful for planning. It takes your scope into account: area and rights.
 
 ![Planning module home screen with the map at the top right](../.gitbook/assets/en_planning_home_screen.png)
 

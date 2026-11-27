@@ -25,7 +25,7 @@ The extraction type (ExtractionKind) selects the records; its parameter (Extract
 | LASTUPDATED | Recently modified records. | 1: since yesterday 0:00; 2: since 7 days; n > 2: since n minutes. |
 | DATEINTERVAL | Absolute period. | yyyy/MM/dd;yyyy/MM/dd |
 | DATEDIFFINTERVAL | Period relative to today. | a;b: from D+a to D+a+b days. |
-| AREA, WORKSITE, TEAM, RESOURCE | Filter on a region, a site, a team, a resource. | External identifier. |
+| AREA, WORKSITE, TEAM, RESOURCE | Filter on an area, a site, a team, a resource. | External identifier. |
 | Entity-specific types | For example, for the customer: CUSTOMERPHONE, CONTACTWORKPHONE, PARENTWORKSITE, CUSTOMERTYPE, CUSTOMERKIND, DUTYCONTRACT. | Depends on the type. |
 
 ## Linked fields

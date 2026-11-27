@@ -15,7 +15,7 @@ Definition of the right collection.
 | RIGHTCOLLECTIONNAME | ID | Yes | I/E |  | Name of the right collection | Accès administrateur |
 | RIGHTNAMES | String | Yes | I/E |  | Names of the rights | ADMIN\_GUEST,ADMIN\_UPDATE |
 | DESCRIPTION | String |  | I/E |  | Comment describing this right collection |  |
-| AREAID | Ref. |  | I/E | Area | Region this right collection belongs to | REG\_001 |
+| AREAID | Ref. |  | I/E | Area | Area this right collection belongs to | REG\_001 |
 | RIGHTCOLLECTIONID | String |  | I/E |  | Identifier of the right collection (optional) |  |
 | ABBREVIATION | String |  | I/E |  | Abbreviation |  |
 | ACTION | String |  | I/E |  | Action verb that triggers some specific import behaviors (DELETE) to remove rights from the collection |  |
@@ -31,7 +31,7 @@ Definition of the right collection.
 | RIGHTCOLLECTIONNAME | String | Yes | I/E |  | Name of the right collection | Accès administrateur |
 | RIGHTNAME | String | Yes | I/E |  | Name of the right | ADMIN\_GUEST |
 | DESCRIPTION | String |  | I/E |  | Comment describing this right collection |  |
-| AREAID | Ref. |  | I/E | Area | Region this right collection belongs to | REG\_001 |
+| AREAID | Ref. |  | I/E | Area | Area this right collection belongs to | REG\_001 |
 | RIGHTCOLLECTIONID | String |  | I/E |  | Identifier of the right collection (optional) |  |
 | ABBREVIATION | String |  | I/E |  | Abbreviation |  |
 | ACTION | String |  | I/E |  | Action verb that triggers some specific import behaviors (DELETE) to remove a right from a collection |  |
@@ -47,7 +47,7 @@ Definition of the user profile.
 | GROUPNAME (synonym: USERGROUPNAME) | String | Yes | I/E |  | Name of the profile | Administrateur |
 | COLLECTIONNAMES (synonym: RIGHTCOLLECTIONNAMES) | Ref. list | Yes | I/E | RightCollection | Names of the right collections | Accès administrateur, Accès Centre d'appels |
 | DESCRIPTION | String |  | I/E |  | Comment describing this user profile |  |
-| AREAID | Ref. |  | I/E | Area | Region this group belongs to | REG\_001 |
+| AREAID | Ref. |  | I/E | Area | Area this group belongs to | REG\_001 |
 | USERGROUPID | String |  | I/E |  | Identifier of the group |  |
 | ABBREVIATION | String |  | I/E |  | Abbreviation |  |
 | ACTION | String |  | I/E |  | Action verb that triggers some specific import behaviors (DELETE) to remove a right collection from a profile |  |
@@ -85,7 +85,7 @@ Definition of the custom configuration properties.
 | PROPERTYVALUE | String |  | I/E |  | Value of the property |  |
 | DEFAULTVALUE | String |  | E |  | Default value |  |
 | ISOVERRIDDEN | Boolean |  | I/E |  | Indicates whether the default value was overridden by configuration (XML or database) |  |
-| AREAID | String |  | I/E |  | Region this configuration belongs to | REG\_001 |
+| AREAID | String |  | I/E |  | Area this configuration belongs to | REG\_001 |
 
 ## Appearance (Appearance)
 
@@ -100,7 +100,7 @@ Definition of the appearance.
 | DESCRIPTION | String |  | I/E |  | Description |  |
 | CSSCLASS | String |  | I/E |  | CSS class | gssevt.app.ttgAUTRE |
 | HTMLCOLOR | String |  | I/E |  | HTML color | #ffd640 |
-| AREAID | Ref. |  | I/E | Area | Region this appearance belongs to | REG\_001 |
+| AREAID | Ref. |  | I/E | Area | Area this appearance belongs to | REG\_001 |
 | ABBREVIATION | String |  | I/E |  | Abbreviation |  |
 | OPACITY | Integer |  | I/E |  | Degree of transparency of the appearance |  |
 | THICKNESS | Integer |  | I/E |  | Thickness of the style |  |
@@ -120,7 +120,7 @@ Typology.
 | TYPOLOGYID | ID | Yes | I/E |  | Identifier of the typology | TYP01 |
 | TYPOLOGYNAME | String | Yes | I/E |  | Name of the typology |  |
 | DESCRIPTION | String |  | I/E |  | Description |  |
-| AREAID | Ref. |  | I/E | Area | Region this typology belongs to | REG\_001 |
+| AREAID | Ref. |  | I/E | Area | Area this typology belongs to | REG\_001 |
 | ENTITY | String | Yes | I/E |  | *Description not provided in the model.* |  |
 | FIELDNAME | String | Yes | I/E |  | Name of the field\r put("GROUP\_NAME","FILLER\_1") | GROUP NAME |
 | GLOSSARYITEMID | ID | Yes | I/E |  | Identifier of the glossary item | G01 |

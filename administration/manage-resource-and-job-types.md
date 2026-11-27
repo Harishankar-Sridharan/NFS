@@ -12,12 +12,12 @@ A resource type and a job type describe a human resource's role. They provide de
 
 **Navigation:** `Administration > Company data > Job type`
 
-Each list displays the **Name**, **Region**, and **Description** columns. Use the **Region** filter to restrict the list.
+Each list displays the **Name**, **Area**, and **Description** columns. Use the **Area** filter to restrict the list.
 
 ## Configure a resource type
 
 1. Select **Create a resource type**.
-2. On the **Information** tab, enter the **Name** and **Region**. Add the **Abbreviation**, **Group name**, **Color**, and **Description** if needed.
+2. On the **Information** tab, enter the **Name** and **Area**. Add the **Abbreviation**, **Group name**, **Color**, and **Description** if needed.
 3. Select **Next page** to open the **Work week**, **Limits**, and **Priorities** tabs.
 4. Select **Save**.
 
@@ -29,7 +29,7 @@ The record contains these tabs:
 
 | Tab             | Content                                                                                                                                        |
 | --------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Information** | Name\*, Abbreviation, Group name, Color, Region\*, Description                                                                                 |
+| **Information** | Name\*, Abbreviation, Group name, Color, area\*, Description                                                                                 |
 | **Work week**   | **Week template** list and daily table: Working hours, Lunch break, Break duration, Working day, Lunch break location, Overnight stay possible |
 | **Limits**      | Overall time limit and working-time constraints                                                                                                |
 | **Priorities**  | Scheduling permission and optimization priority by intervention type                                                                           |
@@ -62,7 +62,7 @@ Column filters restrict the list. **Reset** clears the filters.
 Creating a job type uses several pages.
 
 1. Select **Create a job type**.
-2. On the **Information** tab, enter the **Name** and **Region**. Add the **Abbreviation**, **Group name**, **Color**, **Description**, and **Default location** if needed.
+2. On the **Information** tab, enter the **Name** and **Area**. Add the **Abbreviation**, **Group name**, **Color**, **Description**, and **Default location** if needed.
 3. Select **Next page** to open the **Work week** tab, then the **Priorities** tab. Select **Previous page** to return.
 4. Select **Save**.
 
@@ -74,6 +74,6 @@ The **Work week** and **Priorities** tabs work like those of a resource type.
 
 ## Notes
 
-* **Name** and **Region** are required.
+* **Name** and **Area** are required.
 * After saving, **Deactivate** and **Duplicate** are available.
 * To assign a type to a resource, see [Manage human resources](manage-human-resources.md).

@@ -35,7 +35,7 @@ Definition of a resource (field worker, user, etc.)
 | XGEO2 | Longitude |  | I/E |  | Geographic longitude of the return point of the resource (GPS position) | 2.32168 |
 | YGEO2 | Latitude |  | I/E |  | Geographic latitude of the return point of the resource (GPS position) | 48.83928 |
 | OPTIMIZABLE | Boolean |  | I/E |  | Defines whether the resource is optimizable / works in the field | 1 (optimizable), 0 (not optimizable) |
-| AREAID | Ref. |  | I/E | Area | Region this resource belongs to | REG\_001 |
+| AREAID | Ref. |  | I/E | Area | Area this resource belongs to | REG\_001 |
 | WORKSITEID | Ref. |  | I/E | Worksite | Identifier of the main agency this resource is attached to | WKS\_001 |
 | TEAMID | Ref. |  | I/E | Team | Identifier of the team this resource is attached to |  |
 | SECTORID | Ref. list |  | I/E | Sector | Identifier of the sector this resource is attached to |  |
@@ -124,7 +124,7 @@ Definition of a resource (field worker, user, etc.)
 | ABBREVIATION | String |  | I/E |  | Abbreviation |  |
 | PERMANENTEQUIPMENTID | Ref. |  | E | Equipment | ID of the permanently assigned equipment (assigned to a resource with no time limit) |  |
 | PHOTO | String |  | E |  | HTTP URL of the field worker's profile photo |  |
-| PERIMETERAREAS (synonym: PERIMETERAREAIDS) | Ref. list |  | I/E | Area | Regions of the perimeter | REG001;REG002 |
+| PERIMETERAREAS (synonym: PERIMETERAREAIDS) | Ref. list |  | I/E | Area | Areas of the perimeter | REG001;REG002 |
 | PERIMETERWORKSITES (synonym: PERIMETERWORKSITEIDS) | Ref. list |  | I/E | Worksite | Work sites of the perimeter | WS001;WS002 |
 | PERIMETERTEAMS (synonym: PERIMETERTEAMIDS) | Ref. list |  | I/E | Team | Teams of the perimeter | TEAM01;TEAM02 |
 | TRAVELFIRSTLASTCOSTFACTOR | Real |  | I/E |  | Index used to differentiate resources according to their sensitivity to the first and last trip of a route. This factor is applied to the optimization parameter "Extra cost per kilometer for the first or last trip". When the extra cost is 0, this sensitivity has no effect. | 1.0 (standard) ; default: 1.0 |
@@ -187,7 +187,7 @@ Definition of the supplier entity
 | SUBCONTRACTORID | String | Yes | I/E |  | Supplier identifier | SC001 |
 | SUBCONTRACTORNAME | String | Yes | I/E |  | Name of the subcontractor |  |
 | DESCRIPTION | String |  | I/E |  | Description |  |
-| AREAID | Ref. |  | I/E | Area | Region the supplier belongs to | REG\_001 |
+| AREAID | Ref. |  | I/E | Area | Area the supplier belongs to | REG\_001 |
 | WORKSITEID | Ref. |  | I/E | Worksite | Agency the supplier belongs to | WKS\_001 |
 | ACTIVE | Boolean |  | I/E |  | Activation (1,"O",true) / Deactivation of the subcontractor (0,"N",false) | 1 ; default: 1 |
 | ABBREVIATION | String |  | I/E |  | Abbreviation |  |
@@ -253,7 +253,7 @@ Definition of a resource type, used to group field workers in the schedules
 | CUTOFFDELAYTODAYMINUTE | Time |  | I/E |  | Cutoff delay (minutes) |  |
 | WORKWEEKTYPEID | Ref. |  | I/E | WorkWeekType | External identifier for work week types | SPECIAL\_WEEK01 |
 | DEFAULT\_LOCATION | String |  | I/E |  | Default location of this resource type (0: at a given address, 1: at home, 2: at the agency, 3: no location needed) |  |
-| AREAID | Ref. |  | I/E | Area | Region this resource type belongs to | REG\_001 |
+| AREAID | Ref. |  | I/E | Area | Area this resource type belongs to | REG\_001 |
 | ACTIVE | Boolean |  | I/E |  | Activation (1,"O",true) / Deactivation of the site/customer (0,"N",false) | 1 ; default: 1 |
 | ABBREVIATION | String |  | I/E |  | Abbreviation |  |
 | TRAVELFIRSTLASTCOSTFACTOR | Real |  | I/E |  | Index used to differentiate resources according to their sensitivity to the first and last trip of a route. This factor is applied to the optimization parameter "Extra cost per kilometer for the first or last trip". When the extra cost is 0, this sensitivity has no effect. | 1.0 (standard) ; default: 1.0 |
@@ -299,7 +299,7 @@ Definition of a function, used to group resources in the schedules
 | CUTOFFDELAYTODAYMINUTE | Time |  | I/E |  | Cutoff delay (minutes) |  |
 | WORKWEEKTYPEID | Ref. |  | I/E | WorkWeekType | External identifier for work week types | SPECIAL\_WEEK01 |
 | DEFAULT\_LOCATION | String |  | I/E |  | Default location for this function (0: at the given address, 1: at home, 2: at the agency, 3: not required) |  |
-| AREAID | Ref. |  | I/E | Area | Region this function belongs to | REG\_001 |
+| AREAID | Ref. |  | I/E | Area | Area this function belongs to | REG\_001 |
 | ACTIVE | Boolean |  | I/E |  | Activation (1,"O",true) / Deactivation of the site/customer (0,"N",false) | 1 ; default: 1 |
 | ABBREVIATION | String |  | I/E |  | Abbreviation |  |
 | TRAVELFIRSTLASTCOSTFACTOR | Real |  | I/E |  | Index used to differentiate resources according to their sensitivity to the first and last trip of a route. This factor is applied to the optimization parameter "Extra cost per kilometer for the first or last trip". When the extra cost is 0, this sensitivity has no effect. | 1.0 (standard) ; default: 1.0 |
@@ -355,7 +355,7 @@ Definition of a job type, used to group them in the schedules
 | PRIORITYBATCHOPTIM | String |  | I/E |  | List of the intervention types allowed (value 100) for this job type in automatic placement | TT\_001;TT\_002 |
 | WORKWEEKTYPEID | Ref. |  | I/E | WorkWeekType | External identifier for work week types | SPECIAL\_WEEK01 |
 | DEFAULT\_LOCATION | String |  | I/E |  | Default location for this job type (0: at the given address, 1: at home, 2: at the agency, 3: not required) |  |
-| AREAID | Ref. |  | I/E | Area | Region this job type belongs to | REG\_001 |
+| AREAID | Ref. |  | I/E | Area | Area this job type belongs to | REG\_001 |
 | ACTIVE | String |  | I/E |  | Activation (1,"O",true) / Deactivation of the site/customer (0,"N",false) | 1 ; default: 1 |
 | ABBREVIATION | String |  | I/E |  | Abbreviation |  |
 | GROUPNAME | String |  | I/E |  | Group name |  |
@@ -607,7 +607,7 @@ User perimeter
 | PERIMETER\_USERID | Ref. | Yes | I/E | HumanResource | Resource identifier |  |
 | PERIMETER\_WORKSITEID | Ref. |  | I/E | Worksite | Perimeter for a work site | WS001 |
 | PERIMETER\_TEAMID | Ref. |  | I/E | Team | Perimeter for a team |  |
-| PERIMETER\_AREAID | Ref. |  | I/E | Area | Perimeter for a region | REG01 |
+| PERIMETER\_AREAID | Ref. |  | I/E | Area | Perimeter for an area | REG01 |
 | PERIMETER\_DUTYSECTORID | Ref. |  | I/E | DutySector | Perimeter of the dutysector |  |
 | ACTION | String |  | I/E |  | Action verb to delete the record (DELETE) |  |
 
@@ -622,7 +622,7 @@ Definition of the user preference entity
 | USERID | Ref. |  | I/E |  | User identifier | user\_01 |
 | WORKSITEID | Ref. |  | I/E |  | User preference for a work site | W001 |
 | TEAMID | Ref. |  | I/E |  | User preference for a team | T\_01 |
-| AREAID | Ref. |  | I/E |  | User preference for a region | AREA\_01 |
+| AREAID | Ref. |  | I/E |  | User preference for an area | AREA\_01 |
 | ABBREVIATION | String |  | I/E |  | Abbreviation |  |
 | PREFERENCENAME | String | Yes | I/E |  | Name of the preference |  |
 | PREFERENCEVALUE | String | Yes | I/E |  | Value of the preference |  |

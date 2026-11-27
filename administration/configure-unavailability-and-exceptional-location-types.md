@@ -14,12 +14,12 @@ description: Configure unavailability types and exceptional location types.
 
 **Navigation:** `Administration > Company data > Exceptional location type`
 
-The unavailability-type list displays **Name**, **Region**, **Group name** and **Description**. Filter it by **Region** and **Group name**.
+The unavailability-type list displays **Name**, **Area**, **Group name** and **Description**. Filter it by **Area** and **Group name**.
 
 ## Configure an unavailability type
 
 1. Select **Create an unavailability type**, or select a list row.
-2. Enter **Name** and **Region**. Optionally enter **Abbreviation**, **Group name**, **Color** and **Description**.
+2. Enter **Name** and **Area**. Optionally enter **Abbreviation**, **Group name**, **Color** and **Description**.
 3. Configure the options below.
 4. Select **Save**.
 
@@ -55,7 +55,7 @@ According to the **Color** tooltip, color applies correctly only to items with a
 ## Configure an exceptional location type
 
 1. Select **Create an exceptional location type**.
-2. Enter **Name** and **Region**. Optionally enter **Abbreviation** and **Description**.
+2. Enter **Name** and **Area**. Optionally enter **Abbreviation** and **Description**.
 3. Configure the hours:
    * **Allow overruns**;
    * **Work start time** and **Work end time**;

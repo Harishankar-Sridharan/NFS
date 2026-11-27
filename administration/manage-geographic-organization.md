@@ -1,13 +1,13 @@
 ---
-description: Manage domains, regions, work sites, sectors and on-call sectors.
+description: Manage domains, areas, work sites, sectors and on-call sectors.
 ---
 
 # Manage geographic organization
 
 Geographic organization structures application data:
 
-* a **domain** groups regions;
-* a **region** is the assignment area for resources, teams and configuration data;
+* a **domain** groups areas;
+* a **Area** is the assignment area for resources, teams and configuration data;
 * a **work site** is a shared workplace for several resources, such as an agency, depot or store;
 * a **sector** and an **on-call sector** divide activity, for example by city.
 
@@ -16,45 +16,45 @@ Geographic organization structures application data:
 | Entry          | Navigation                                       | List filters        |
 | -------------- | ------------------------------------------------ | ------------------- |
 | Domain         | `Administration > Company data > Domain`         | —                   |
-| Region         | `Administration > Company data > Region`         | Domain              |
-| Work site      | `Administration > Company data > Work site`      | Region, Use, Active |
-| Sector         | `Administration > Company data > Sector`         | Region, Work site   |
-| On-call sector | `Administration > Company data > On-call sector` | Region, Work site   |
+| Area         | `Administration > Company data > Area`         | Domain              |
+| Work site      | `Administration > Company data > Work site`      | Area, Use, Active |
+| Sector         | `Administration > Company data > Sector`         | Area, Work site   |
+| On-call sector | `Administration > Company data > On-call sector` | Area, Work site   |
 
 ## Domain
 
 A domain record contains **Name**\* and two lists:
 
-* **Other regions (Ctrl+ multi-select)**: available regions;
-* on the right, the domain's regions.
+* **Other areas (Ctrl+ multi-select)**: available areas;
+* on the right, the domain's areas.
 
-Select one or more regions. Use **>** and **<** to move the selection, or **>>** and **<<** to move every region. Then select **Save**.
+Select one or more areas. Use **>** and **<** to move the selection, or **>>** and **<<** to move every area. Then select **Save**.
 
 ![Domain record](../.gitbook/assets/en_domain.png)
 
-## Region
+## area
 
-The list displays each region's **Name**, **Domain** and **Description**. The record contains these tabs:
+The list displays each area's **Name**, **Domain** and **Description**. The record contains these tabs:
 
 | Tab             | Content                                                                                                                      |
 | --------------- | ---------------------------------------------------------------------------------------------------------------------------- |
 | **Information** | Name\*, Abbreviation, Description, Domain, Time zone and **Address** section                                                 |
 | **Contact**     | Contact 1 and Contact 2: Title, First name, Last name, Job title, Mobile phone, Office phone, Business email and Description |
-| **Teams**       | Teams assigned to the region                                                                                                 |
-| **Departments** | Region departments                                                                                                           |
-| **Cities**      | Region cities                                                                                                                |
-| **Work sites**  | Region work sites                                                                                                            |
-| **Resources**   | Region resources                                                                                                             |
+| **Teams**       | Teams assigned to the area                                                                                                 |
+| **Departments** | Area departments                                                                                                           |
+| **Cities**      | Area cities                                                                                                                |
+| **Work sites**  | Area work sites                                                                                                            |
+| **Resources**   | Area resources                                                                                                             |
 
-![Region Information tab](../.gitbook/assets/en_region_info.png)
+![area Information tab](../.gitbook/assets/en_region_info.png)
 
 In the **Teams** tab, select **Add** to assign a team. Select a team in the **Delete** column to remove it.
 
-![Region Teams tab](../.gitbook/assets/en_region_teams.png)
+![area Teams tab](../.gitbook/assets/en_region_teams.png)
 
 ## Work site
 
-The list displays **Name**, **Region**, **Work site type** and **Description**. By default, the **Active** filter is set to `Yes`.
+The list displays **Name**, **Area**, **Work site type** and **Description**. By default, the **Active** filter is set to `Yes`.
 
 ![Work sites list](../.gitbook/assets/en_worksites.png)
 
@@ -62,7 +62,7 @@ The record has **Information**, **Contact**, **Resources**, **Sectors**, **On-ca
 
 The **Information** tab contains:
 
-* **Name**\*, **Abbreviation**, **Type**\* such as `Standard`, **Description**, **Region**\*, **Parent work site** and **Time zone**;
+* **Name**\*, **Abbreviation**, **Type**\* such as `Standard`, **Description**, **Area**\*, **Parent work site** and **Time zone**;
 * the **Address** section, with **Validate address**, **Map** and **Street View** buttons.
 
 ![Work site Information tab](../.gitbook/assets/en_worksite_info.png)
@@ -78,7 +78,7 @@ The **Customers** tab lists customers assigned to the work site. The **Stock** t
 ## Sector
 
 1. Select **Create a sector**.
-2. Enter the **Name** and **Region**.
+2. Enter the **Name** and **Area**.
 3. Optionally complete **Abbreviation**, **Color**, **Parent work site**, **Resource type**, **Week template** and **Description**.
 4. Select **Save**.
 
@@ -88,7 +88,7 @@ In the **Cities** tab, enter **City**, **Government code**, **Postcode** and **C
 
 ## On-call sector
 
-An on-call sector record has **Information**, **Contact**, **Address**, **Cities** and **Customers** tabs. The **Information** tab contains **Name**\*, **Abbreviation**, **Color**, **Region**\*, **Work site** and **Description**.
+An on-call sector record has **Information**, **Contact**, **Address**, **Cities** and **Customers** tabs. The **Information** tab contains **Name**\*, **Abbreviation**, **Color**, **Area**\*, **Work site** and **Description**.
 
 ## Things to note
 

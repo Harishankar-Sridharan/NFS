@@ -11,7 +11,7 @@ The customer (Customer) represents the place where the appointment takes place: 
 | CUSTOMERID | ID | Yes |  | Identifier of the site/customer in the company's information system | e.g. CLI\_001 |
 | CUSTOMERNAME | String | Yes |  | Name of the site/customer |  |
 | CUSTOMERTYPEID | Ref. | No | Customer type | Site/customer type. Refers to customertype.customer\_type\_id | e.g. Boulangerie, Restaurant, Hôtel, Usine, etc |
-| AREAID | Ref. | No | Region | Region the site/customer belongs to | e.g. REG\_001 |
+| AREAID | Ref. | No | Area | Area the site/customer belongs to | e.g. REG\_001 |
 | WORKSITEID | Ref. | No | Work site | Agency the site/customer belongs to. Can be used as an alternative to the sector, because the sector is a subclass of the work site. However, if the customer is linked to a sector whose parent work site is the imported work site, the current assignment to the child of the work site remains unchanged | e.g. WKS\_001 |
 | ORDERERID | Ref. | No | Requester | Requester managing this site/customer |  |
 | ADDRESS | Address | No |  | Postal address of the site/customer (street + street number) | e.g. 66 avenue du Maine |

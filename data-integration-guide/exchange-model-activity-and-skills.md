@@ -15,7 +15,7 @@ Definition of an intervention group that gathers several intervention types.
 | TASKTYPEGROUPID (synonym: TASK\_TYPE\_GROUPID, TASK\_TYPE\_GROUP\_ID) | ID | Yes | I/E |  | Intervention type group identifier | TTG\_001 |
 | TASKTYPEGROUPNAME (synonym: TASK\_TYPE\_GROUPNAME, TASK\_TYPE\_GROUP\_NAME) | String | Yes | I/E |  | Name of the intervention type group as it appears to the user | Maintenance |
 | DESCRIPTION (synonym: TASK\_TYPE\_GROUP\_DESCRIPTION) | String |  | I/E |  | Comment describing this intervention type group | Maintenance de matériel à forte valeur ajoutée |
-| AREAID (synonym: TASK\_TYPE\_GROUP\_AREAID) | Ref. |  | I/E | Area | Region the intervention type group belongs to. This group is visible in all regions if this field is empty. | REG\_001 |
+| AREAID (synonym: TASK\_TYPE\_GROUP\_AREAID) | Ref. |  | I/E | Area | Area the intervention type group belongs to. This group is visible in all areas if this field is empty. | REG\_001 |
 | ACTIVE | Boolean |  | I/E |  | Activation (1,"O",true) / Deactivation of the site/customer (0,"N",false) | 1 ; default: 1 |
 | ABBREVIATION | String |  | I/E |  | Abbreviation |  |
 | DEPRECATEDID | Ref. |  | I | TaskTypeGroup | Used to replace one agency reference with another (when a key changes in the external reference data) | TTG001 |
@@ -34,7 +34,7 @@ Definition of an intervention type.
 | QUALIFICATIONS | Ref. list |  | I/E |  | List of the skills required to carry out this intervention type | QUA\_001;QUA\_002 |
 | TASKTYPENAME (synonym: TASK\_TYPENAME, TASK\_TYPE\_NAME) | String | Yes | I/E |  | Name of the intervention type as it appears to the user |  |
 | DESCRIPTION (synonym: TASK\_TYPE\_DESCRIPTION) | String |  | I/E |  | Comment describing this intervention type |  |
-| AREAID (synonym: TASK\_TYPE\_AREAID) | Ref. |  | I/E | Area | Region the intervention type belongs to. This intervention type is visible in all regions if this field is empty. | REG\_001 |
+| AREAID (synonym: TASK\_TYPE\_AREAID) | Ref. |  | I/E | Area | Area the intervention type belongs to. This intervention type is visible in all areas if this field is empty. | REG\_001 |
 | DEFAULT\_MANPOWER | Integer |  | I/E |  | Default number of resources required to carry out this intervention type | 1 ; default: 1 |
 | MIN\_MANPOWER | Integer |  | I/E |  | Minimum number of resources required to carry out this intervention type (min 1) | 1 ; default: 1 |
 | MAX\_MANPOWER | Integer |  | I/E |  | Maximum number of resources required to carry out this intervention type (max 10) | 1 ; default: 1 |
@@ -86,7 +86,7 @@ Definition of a skill.
 | DESCRIPTION (synonym: QUALIFICATION\_DESCRIPTION) | String |  | I/E |  | Comment describing this skill |  |
 | ALWAYSMANDATORY | Boolean |  | I/E |  | The skill is mandatory to be assigned to this appointment. The appointment cannot be forced onto a technician who does not have this skill (for hazardous jobs, for example) |  |
 | ACTIVE | Boolean |  | I/E |  | Activation (1,"O",true) / Deactivation of the site/customer (0,"N",false) | 1 ; default: 1 |
-| AREAID | Ref. |  | I/E | Area | Region this authorization belongs to | REG\_001 |
+| AREAID | Ref. |  | I/E | Area | Area this authorization belongs to | REG\_001 |
 | ABBREVIATION | String |  | I/E |  | Abbreviation |  |
 | DEPRECATEDID | Ref. |  | I | Qualification | Used to replace one qualification reference with another (when a key changes in the external reference data) | SK\_001 |
 | QUALIFICATIONTYPE | String |  | I/E |  | Qualification type | 0 or 1 0: Skill [at least one must have it],1: Capability [all must… |
@@ -106,7 +106,7 @@ Definition of an authorization.
 | DESCRIPTION | String |  | I/E |  | Comment describing this authorization |  |
 | ALWAYSMANDATORY | Boolean |  | I/E |  | The authorization is mandatory to be assigned to this appointment. |  |
 | ACTIVE | Boolean |  | I/E |  | Activation (1,"O",true) / Deactivation of the site/customer (0,"N",false) | 1 ; default: 1 |
-| AREAID | Ref. |  | I/E | Area | Region this authorization belongs to | REG\_001 |
+| AREAID | Ref. |  | I/E | Area | Area this authorization belongs to | REG\_001 |
 | ABBREVIATION | String |  | I/E |  | Abbreviation |  |
 | DEPRECATEDID | Ref. |  | I | Authorization | Used to replace one authorization reference with another (when a key changes in the external reference data) | SKA\_001 |
 
@@ -121,7 +121,7 @@ Definition of the completion types given to the appointment.
 | COMPLETIONTYPEID (synonym: COMPLETION\_TYPE\_ID) | ID | Yes | I/E |  | Identifier of the appointment completion message |  |
 | COMPLETIONTYPENAME (synonym: COMPLETION\_TYPE\_NAME) | String | Yes | I/E |  | Text of the appointment completion message as it appears to the user |  |
 | DESCRIPTION (synonym: COMPLETION\_TYPE\_DESCRIPTION) | String |  | I/E |  | Comment describing this appointment completion message |  |
-| AREAID (synonym: AREA\_ID) | Ref. |  | I/E | Area | Region this appointment completion message type belongs to | REG\_001 |
+| AREAID (synonym: AREA\_ID) | Ref. |  | I/E | Area | Area this appointment completion message type belongs to | REG\_001 |
 | ABBREVIATION | String |  | I/E |  | Abbreviation |  |
 | ACTIVE | Boolean |  | I/E |  | Activation (1,"O",true) / Deactivation of the site/customer (0,"N",false) | 1 ; default: 1 |
 | DEPRECATEDID | Ref. |  | I | CompletionType | Used to replace one agency reference with another (when a key changes in the external reference data) | CT001 |
@@ -137,7 +137,7 @@ Definition of the follow-up types to apply to the appointment.
 | TODONEXTTYPEID (synonym: TODONEXT\_TYPEID, TODONEXT\_TYPE\_ID) | ID | Yes | I/E |  | Identifier of the next-action message for the appointment |  |
 | TODONEXTTYPENAME (synonym: TODONEXT\_TYPENAME, TODONEXT\_TYPE\_NAME) | String | Yes | I/E |  | Text of the next-action message for the appointment as it appears to the user |  |
 | DESCRIPTION (synonym: TODONEXT\_TYPE\_DESCRIPTION) | String |  | I/E |  | Comment describing this next-action message for the appointment |  |
-| AREAID (synonym: AREA\_ID) | Ref. |  | I/E | Area | Region this next-action message type for the appointment belongs to | REG\_001 |
+| AREAID (synonym: AREA\_ID) | Ref. |  | I/E | Area | Area this next-action message type for the appointment belongs to | REG\_001 |
 | ABBREVIATION | String |  | I/E |  | Abbreviation |  |
 | ACTIVE | Boolean |  | I/E |  | Activation (1,"O",true) / Deactivation of the site/customer (0,"N",false) | 1 ; default: 1 |
 | DEPRECATEDID | Ref. |  | I | ToDoNextType | Used to replace one follow-up reference with another (when a key changes in the external reference data) | TN\_001 |
@@ -175,7 +175,7 @@ Definition of a selling period (a non-rolling optimization period, usually one m
 | ENDDATE (synonym: END\_DATE) | Date (end) | Yes | I/E |  | Date this selling period stops applying | 31/01/2012 |
 | SELLING\_PERIOD\_NAME (synonym: SELLING\_PERIODNAME) | String |  | I/E |  | Name of the selling period as it appears to the user |  |
 | DESCRIPTION | String |  | I/E |  | Comment describing this selling period |  |
-| AREAID (synonym: AREA\_ID) | Ref. |  | I/E | Area | Region this selling period belongs to | REG\_001 |
+| AREAID (synonym: AREA\_ID) | Ref. |  | I/E | Area | Area this selling period belongs to | REG\_001 |
 | ACTION | String |  | I/E |  | Action verb to delete the record (DELETE) |  |
 | ABBREVIATION | String |  | I/E |  | Abbreviation |  |
 

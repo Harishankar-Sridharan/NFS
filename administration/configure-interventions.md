@@ -12,13 +12,13 @@ An **intervention type** corresponds to the task completed during an appointment
 
 **Navigation:** `Administration > Company data > Intervention > Intervention type`
 
-* Filter the group list by **Region**.
+* Filter the group list by **Area**.
 * Filter the type list by **Intervention group**. Select a group to display its types.
 
 ## Create an intervention group
 
 1. Select **Create an intervention group**.
-2. Enter **Name** and **Region**.
+2. Enter **Name** and **Area**.
 3. If needed, complete **Abbreviation**, **Color**, and **Description**.
 4. Select **Save**.
 
@@ -28,7 +28,7 @@ An **intervention type** corresponds to the task completed during an appointment
 
 1. In the type list, select the relevant **Intervention group**.
 2. Select **Create an intervention type**.
-3. Enter **Name**, then, if needed, **Abbreviation**, **Intervention region**, and **Description**.
+3. Enter **Name**, then, if needed, **Abbreviation**, **Intervention area**, and **Description**.
 4. Enter the **Average intervention duration** in `HH:mm` format and, if needed, the **Delay** value in days.
 5. Set the scheduling fields described below.
 6. Select the required **Skills**.
@@ -45,7 +45,7 @@ An **intervention type** corresponds to the task completed during an appointment
 | **Favorite days**               | One value per day, from **Mon** to **Sun**                                                                                                                      |
 | **Required skills**             | List of skills to select                                                                                                                                        |
 
-The **Resources** tab lists resources assigned to the type. It includes their **Region**, **Worksite**, and **Type**.
+The **Resources** tab lists resources assigned to the type. It includes their **Area**, **Worksite**, and **Type**.
 
 ## Things to note
 

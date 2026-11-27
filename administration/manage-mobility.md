@@ -18,12 +18,12 @@ The **Mobility** group describes vehicles and tracking equipment, such as GPS un
 
 ## Manage vehicles
 
-The list can be filtered by **Region**, **Work site**, **Fleet**, and **Type**. It displays each vehicle's **Name**, **Region**, **Work site**, **Fleet**, **Type**, and **Description**.
+The list can be filtered by **Area**, **Work site**, **Fleet**, and **Type**. It displays each vehicle's **Name**, **Area**, **Work site**, **Fleet**, **Type**, and **Description**.
 
 ![Vehicle list](../.gitbook/assets/en_vehicles.png)
 
 1. Select **Create a vehicle**, or select a vehicle from the list.
-2. On the **Information** tab, enter the **Name** and **Region**.
+2. On the **Information** tab, enter the **Name** and **Area**.
 3. Complete other useful fields:
    * **Abbreviation**, **Vehicle profile**, **License**, **Group name**, **Work site**, **Fleet**, **Type**, and **Powertrain**;
    * for an electric vehicle: **Charging-station compatibility**, **Power per distance**, **Battery capacity**, **Distance range**, and **Battery commissioning date**;
@@ -35,13 +35,13 @@ The list can be filtered by **Region**, **Work site**, **Fleet**, and **Type**. 
 
 ## Manage tracking equipment
 
-The list displays each equipment item's **Name**, **Region**, and **Description**. To create equipment, select **Create tracking equipment**, enter the **Name** and **Region**, then add the **Abbreviation** and **Description** if needed, and select **Save**.
+The list displays each equipment item's **Name**, **Area**, and **Description**. To create equipment, select **Create tracking equipment**, enter the **Name** and **Area**, then add the **Abbreviation** and **Description** if needed, and select **Save**.
 
 ## Assign a vehicle or tracking equipment to a field worker
 
 The **Assign a field worker to tracking equipment or a vehicle** page lists existing assignments.
 
-1. Filter by **Region**, **Field worker**, **Vehicles**, or **Tracking equipment** if needed, then select **Search**.
+1. Filter by **Area**, **Field worker**, **Vehicles**, or **Tracking equipment** if needed, then select **Search**.
 2. To create an assignment, select **New assignment**.
 
 The list displays the **Field worker**, **Vehicle**, **Tracking equipment**, and assignment period (**Start date**, **Start time**, **End date**, **End time**). Each column has a **Search** field.

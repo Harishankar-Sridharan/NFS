@@ -39,7 +39,7 @@ The queries of `sql-importer-processor` and `sql-script-processor` can contain p
 
 | Parameter | Value | Provided by |
 | --- | --- | --- |
-| `:AREAID` | External reference of the region. | Optimization event, or region parameter passed |
+| `:AREAID` | External reference of the area. | Optimization event, or area parameter passed |
 | `:OPTIMIZATIONSTARTDATE` / `:OPTIMIZATIONENDDATE` | Start / end of the optimized period (YYYY-MM-DD). | Optimization event |
 | `:WORKSITEID` / `:WorkSites.ids` | External reference of the site, or list of sites (list between parentheses). | Optimization event or parameter passed |
 | `:Resources.ids` | External references of the optimized resources (list between parentheses). | Optimization event |

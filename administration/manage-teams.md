@@ -10,19 +10,19 @@ A team groups human resources. Teams are used, in particular, to display the sch
 
 **Navigation:** `Administration > Company data > Team`
 
-The teams list displays the **Name**, **Region** and **Description** columns. Use the **Region** filter to narrow the list.
+The teams list displays the **Name**, **Area** and **Description** columns. Use the **Area** filter to narrow the list.
 
 ## Create a team
 
 1. Select **Create a team**.
 2. In the **Information** tab, enter the **Name**.
-3. Select the **Service region**.
+3. Select the **Service area**.
 4. Optionally complete **Abbreviation**, **Description** and **Time zone**.
 5. Select **Save**.
 
 ![Create a new team, Information tab](../.gitbook/assets/en_create_team.png)
 
-**Name** and **Service region** are required.
+**Name** and **Service area** are required.
 
 ## Result
 

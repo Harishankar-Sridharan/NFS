@@ -16,7 +16,7 @@ A filtering router filters, directs, or completes the message, then passes it to
 | `check-progression-step-appointment-router` ◆ | Filters appointments by progression step. | `include-progression-step`/`progression-step-id` |
 | `check-task-type-appointment-router` ◆ | Filters appointments by task type. | `include-entities` (`entity-id` or `entity-extref`) |
 | `check-task-type-group-appointment-router` ◆ | Filters by task type group. | `task-type-group-id`, `task-type-group-extref` |
-| `by-region-appointment-router` | Directs by the region of the appointment. | `region-router` (`region-id`, `router`), `default-router` |
+| `by-region-appointment-router` | Directs by the area of the appointment. | `region-router` (`region-id`, `router`), `default-router` |
 | `by-extapp-appointment-router` | Directs by the external application that issued the appointment. | `extapp-router` (`extapp-name`, `router`), `default-router` |
 | `by-extref-appointment-router` | Separates appointments with and without an external reference. | `router-if-extref`, `router-if-no-extref` |
 | `by-entity-kind-router` | Directs by the entity type of the exchange model. | `entity-kind-router` (`entity-name`, `router`), `default-router` |

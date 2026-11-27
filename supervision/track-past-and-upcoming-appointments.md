@@ -12,7 +12,7 @@ The **Supervisor home** page presents the number of appointments and related rev
 
 ## Read the page
 
-The **Track past and upcoming appointments** page is followed by the region name. It contains two tables:
+The **Track past and upcoming appointments** page is followed by the area name. It contains two tables:
 
 * **Number of appointments**: for each week, the number of **Candidates**, **Scheduled**, **Completed**, and **Cancelled** appointments, by group or intervention type;
 * **Revenue in k€**: for each week, **Requested**, **Confirmed**, **Completed**, and **Cancelled** amounts.

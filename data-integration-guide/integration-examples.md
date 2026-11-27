@@ -4,7 +4,7 @@ description: "Complete fictitious data set: CSV files, updates, deletion, and we
 
 # Integration examples
 
-The following examples form a single fictitious data set: the maintenance company "Démo Services" integrates a region, an agency, a team, an intervention type, two technicians, a customer, and an appointment. The files use the default parameters of the import from the interface: separator `;`, list separator `,`, dates dd/MM/yyyy.
+The following examples form a single fictitious data set: the maintenance company "Démo Services" integrates an area, an agency, a team, an intervention type, two technicians, a customer, and an appointment. The files use the default parameters of the import from the interface: separator `;`, list separator `,`, dates dd/MM/yyyy.
 
 ## 1. Organization
 

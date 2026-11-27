@@ -24,7 +24,7 @@ Definition of day templates. WARNING: the default template "STDWORKDAY" is the t
 | DAYISLUNCHLOCATED | Boolean |  | I/E |  | Defines whether the lunch break is located at a known address (1: yes, 0: no) | 0 |
 | WORKDAYINDEX | Integer |  | I/E |  | Index of the day in the week | 0: all, 1: Monday, 2: Tuesday, etc.; default: 0 |
 | WEEKNUMBER | Integer |  | I/E |  | Index of the week in the year |  |
-| AREAID | Ref. |  | I/E | Area | Region this day belongs to | REG\_001 |
+| AREAID | Ref. |  | I/E | Area | Area this day belongs to | REG\_001 |
 | ACTIVE | Boolean |  | I/E |  | Activation (1,"O",true) / Deactivation of the site/customer (0,"N",false) | 1; default: 1 |
 | ABBREVIATION | String |  | I/E |  | Abbreviation |  |
 | DESCRIPTION | String |  | I/E |  | Description of the workday type |  |
@@ -50,7 +50,7 @@ Definition of the workweek type entity.
 | WORKWEEKTYPEID | ID | Yes | I/E |  | Identifier of the workweek type | SPECIAL\_WEEK01 |
 | WORKWEEKTYPENAME | String | Yes | I/E |  | Name of the workweek type |  |
 | WORKDAYTYPES (synonym: WORKDAYTYPEIDS) | Ref. list | Yes | I/E | WorkdayType | External identifier of the day types | MY\_MONDAY\_TEMPLATE,MY\_TUESDAY\_TEMPLATE,etc. |
-| AREAID | Ref. |  | I/E | Area | Region the workweek belongs to | REG\_001 |
+| AREAID | Ref. |  | I/E | Area | Area the workweek belongs to | REG\_001 |
 | ACTIVE | Boolean |  | I/E |  | Activation (1,"O",true) / Deactivation of the site/customer (0,"N",false) | 1; default: 1 |
 | ABBREVIATION | String |  | I/E |  | Abbreviation |  |
 | STARTDAY | Integer |  | I/E |  | Start day of the week | 0=ANY DAY,1=MONDAY,2=TUESDAY,3=WEDNESDAY,4=THURSDAY,5=FRIDAY,6=SATURDAY,… |
@@ -120,7 +120,7 @@ Use a template for a specific workweek of a field worker.
 
 ## Public holiday (PublicHoliday)
 
-Public holiday (valid for all regions).
+Public holiday (valid for all areas).
 
 **Identifier:** HOLIDAYID · **Required:** HOLIDAYDATE, HOLIDAYNAME
 
@@ -131,7 +131,7 @@ Public holiday (valid for all regions).
 | HOLIDAYNAME | String | Yes | I/E |  | Name of the public holiday as it appears to the user | Jour de l'an 2012 |
 | ACTION | String |  | I/E |  | Action verb to delete the record (DELETE) |  |
 | DESCRIPTION | String |  | I/E |  | Description of the public holiday |  |
-| AREAID | Ref. |  | I/E | Area | Region this public holiday belongs to | REG\_001 |
+| AREAID | Ref. |  | I/E | Area | Area this public holiday belongs to | REG\_001 |
 | ABBREVIATION | String |  | I/E |  | Abbreviation |  |
 | WORKSITEID | Ref. |  | I/E | Worksite | Work site this day belongs to | WS001 |
 
@@ -152,7 +152,7 @@ Definition of unavailability types.
 | DEFAULT\_DURATION | Duration |  | I/E |  | Default duration of the unavailability (in minutes) |  |
 | MIN\_DURATION | Duration |  | I/E |  | Maximum duration of the unavailability (in minutes) |  |
 | MAX\_DURATION | Duration |  | I/E |  | Maximum duration of the unavailability (in minutes) |  |
-| AREAID | Ref. |  | I/E | Area | Region this vehicle belongs to | REG\_001 |
+| AREAID | Ref. |  | I/E | Area | Area this vehicle belongs to | REG\_001 |
 | ACTIVE | Boolean |  | I/E |  | Activation (1,"O",true) / Deactivation of the unavailability type (0,"N",false) | 1; default: 1 |
 | ABBREVIATION | String |  | I/E |  | Abbreviation |  |
 | ISREQUIREDVALIDATION | Boolean |  | I/E |  | Does this unavailability require validation? | 0; default: 0 |
@@ -167,7 +167,7 @@ Definition of unavailability types.
 | ISLUNCHBREAKOVERLAPDETECTED | Boolean |  | I/E |  | *Description not provided in the model.* |  |
 | ISIGNOREDBYOPTIMIZATIONBEFOREVALIDATION | Boolean |  | I/E |  | *Description not provided in the model.* |  |
 
-<!-- REVIEW: the source describes MIN_DURATION as "Durée maximale" (maximum duration), the same as MAX_DURATION; kept as is. AREAID is described as "Région d'appartenance de ce véhicule" (region this vehicle belongs to); kept as is. -->
+<!-- REVIEW: the source describes MIN_DURATION as "Durée maximale" (maximum duration), the same as MAX_DURATION; kept as is. AREAID is described as "Région d'appartenance de ce véhicule" (area this vehicle belongs to); kept as is. -->
 
 ## Unavailability (Unavailability)
 
@@ -271,7 +271,7 @@ Definition of the exceptlocation-type entity.
 | BUILDING | String |  | I/E |  | Building name | Bat. A |
 | INITIALINPUT | String |  | I/E |  | Initial address (address + postcode + city) | 66 avenue du Maine 75014 PARIS |
 | DISTRICT | String |  | I/E |  | Department |  |
-| AREAID | Ref. |  | I/E | Area | Region the exceptlocation type belongs to | REG\_001 |
+| AREAID | Ref. |  | I/E | Area | Area the exceptlocation type belongs to | REG\_001 |
 | ACTIVE | String |  | I/E |  | Activation (1,"O",true) / Deactivation of the site/customer (0,"N",false) | 1; default: 1 |
 | PERIODICITYTYPEID | Ref. |  | I/E | PeriodicityType | Identifier of the periodicity type |  |
 | BUSINESSLOCATIONID | Ref. |  | I/E | BusinessLocation | Identifier of the establishment location |  |
@@ -362,7 +362,7 @@ Definition of the on-call duty type.
 | DUTYTYPENAME | String | Yes | I/E |  | Name of the type |  |
 | FUNCTIONID (synonym: RESOURCETYPEID) | Ref. |  | I/E | ResourceType | Identifier of the job type | RES001 |
 | WORKSITEID | Ref. |  | I/E | Worksite | Work site identifier | WS001 |
-| AREAID | Ref. |  | I/E | Area | Region identifier | REG\_001 |
+| AREAID | Ref. |  | I/E | Area | Area identifier | REG\_001 |
 | LEVEL | String |  | I/E |  | Level |  |
 | DESCRIPTION | String |  | I/E |  | Description |  |
 | APPLYMORNING | Boolean |  | I/E |  | Works in the morning | 1/0 or O/N or true/false |
@@ -391,7 +391,7 @@ Definition of the on-call week type.
 | DUTYWEEKTYPEID | ID | Yes | I/E |  | Identifier of the on-call week type | DWT001 |
 | DUTYWEEKTYPENAME | String | Yes | I/E |  | Name of the type |  |
 | DUTYDAYTYPES (synonym: DUTYDAYTYPEIDS) | Ref. list | Yes | I/E | DutyType | List of on-call duty type IDs |  |
-| AREAID | Ref. |  | I/E | Area | Region identifier | REG\_001 |
+| AREAID | Ref. |  | I/E | Area | Area identifier | REG\_001 |
 | ACTIVE | Boolean |  | I/E |  | Activation (1,"O",true) / Deactivation of the site/customer (0,"N",false) | 1; default: 1 |
 | WORKSITEID | Ref. |  | I/E | Worksite | Work site identifier | WS001 |
 | DESCRIPTION | String |  | I/E |  | Description |  |

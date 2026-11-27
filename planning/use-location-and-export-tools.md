@@ -56,7 +56,7 @@ The **List predefined exports** entry appears only if your administrator has con
 
 1. Open `Planning > Exports menu > List predefined exports`.
 2. Choose the export.
-3. Filter the data: region, work site, resources, team, and intervention type.
+3. Filter the data: area, work site, resources, team, and intervention type.
 4. Run the export.
 
 ## Edit a route sheet
@@ -70,4 +70,4 @@ The **List predefined exports** entry appears only if your administrator has con
 
 The route sheet is also available from the **⋮** menu of a field worker in the schedule.
 
-<!-- REVIEW: the Search around, Compute a route, Convert, Vehicles tracking, and Route sheet labels were verified in the application. The predefined exports page is not displayed in the test environment (no export configured), so its fields (region, work site, resources, team, intervention type) are translated from the French topic and were not verified. The address validation could not be run in the test environment. -->
+<!-- REVIEW: the Search around, Compute a route, Convert, Vehicles tracking, and Route sheet labels were verified in the application. The predefined exports page is not displayed in the test environment (no export configured), so its fields (area, work site, resources, team, intervention type) are translated from the French topic and were not verified. The address validation could not be run in the test environment. -->

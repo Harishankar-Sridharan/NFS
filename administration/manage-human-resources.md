@@ -12,14 +12,14 @@ A human resource represents a person in the organization: a field worker, planne
 
 ## Search for a human resource
 
-The **Search for a human resource** page provides the following criteria: **Last name**, **First name**, **External reference**, **Badge number**, **From** / **To**, **Mobile resource**, **Active resource**, **Profile**, **Region**, **Team**, **Job position**, **Temporary position**, and **Agency**.
+The **Search for a human resource** page provides the following criteria: **Last name**, **First name**, **External reference**, **Badge number**, **From** / **To**, **Mobile resource**, **Active resource**, **Profile**, **Area**, **Team**, **Job position**, **Temporary position**, and **Agency**.
 
 1. Enter the desired criteria.
 2. Select **Search**.
 
 ![Human resources search page](../.gitbook/assets/en_hr_search.png)
 
-The list displays **Last name**, **First name**, **User**, **Profile**, **Region**, **Workplace**, and **Badge number**.
+The list displays **Last name**, **First name**, **User**, **Profile**, **Area**, **Workplace**, and **Badge number**.
 
 ![Human resources list](../.gitbook/assets/en_hr_list.png)
 
@@ -36,7 +36,7 @@ The record contains these tabs: **Information**, **Assignment**, **Address**, **
 | Tab              | Main fields                                                                                                                                                                   |
 | ---------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Information**  | Title, Last name\*, First name, Job position\*, Badge number, Mobile resource, Description, Color, Company period, Activity period, Employee count, emails, and phone numbers |
-| **Assignment**   | Assigned region, Team, Main workplace, Secondary workplaces, On-call sectors                                                                                                  |
+| **Assignment**   | Assigned area, Team, Main workplace, Secondary workplaces, On-call sectors                                                                                                  |
 | **User**         | Profile, Identification mode: local account, LDAP directory, or SSO authentication; User\*, require password change on next login, Application landing page                   |
 | **Typical week** | Time zone, daily working hours and lunch break, working days, week template, exceptional working days                                                                         |
 | **Limits**       | Working-time definition, cumulative intervention time per day, week, and month, plus other constraints                                                                        |

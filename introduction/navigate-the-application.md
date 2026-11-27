@@ -21,24 +21,24 @@ All Nomadia Field Service modules share a top bar and a bottom status bar.
 
 ## Status bar
 
-The bottom bar displays today's date and language on the left. It shows the active region on the right (**Region:**).
+The bottom bar displays today's date and language on the left. It shows the active area on the right (**Area:**).
 
 * Select the language to open **User settings**.
-* Select the active region on the right to change the region, if your profile allows it.
+* Select the active area on the right to change the area, if your profile allows it.
 
-## Change the region
+## Change the area
 
-The region determines the scope of the data displayed: field workers, customers, and appointments.
+The area determines the scope of the data displayed: field workers, customers, and appointments.
 
-1. In the bottom bar, select the active region.
-2. In the window that opens, select the region in **Choose an area**.
+1. In the bottom bar, select the active area.
+2. In the window that opens, select the area in **Choose an area**.
 3. Select **OK**.
 
 ![Change area window opened from the status bar, with the Choose a domain and Choose an area lists](../.gitbook/assets/en_change_region.png)
 
-### Find the region of a customer, an appointment, or a field worker
+### Find the area of a customer, an appointment, or a field worker
 
-1. In the region change window, select **Advanced settings**.
+1. In the area change window, select **Advanced settings**.
 2. Enter one of the fields offered:
 
    * **Enter customer reference**;
@@ -49,8 +49,6 @@ The region determines the scope of the data displayed: field workers, customers,
 3. Select **OK**.
 
 ![Change area window with Advanced settings turned on and the five search fields](../.gitbook/assets/en_change_region_advanced.png)
-
-<!-- REVIEW: the labels Choose an area, Advanced settings and the five Enter ... fields come from the application's English strings. The application names the region "Area" (status bar "Area:", list "Choose an area"), whereas this guide says "region" elsewhere: confirm the terminology. -->
 
 ## Change modules
 
@@ -71,7 +69,7 @@ The region determines the scope of the data displayed: field workers, customers,
 Select the user icon at the top right. The menu displays your username and these entries:
 
 * **User settings**;
-* **Region favorites**;
+* **Area favorites**;
 * **Sign out**.
 
 ![Open user menu](../.gitbook/assets/en_user_menu.png)

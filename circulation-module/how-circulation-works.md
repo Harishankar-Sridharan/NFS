@@ -15,7 +15,7 @@ description: Key concepts, processing chain, and structure of the Circulation fi
 | Transformer | Converts data to text (or the reverse), splits a message, translates field names. | `transformers` |
 | Connection | Shared parameters: JMS, mail server, SQL database, root path, HTTP connection. | `connections` |
 | Trigger | Schedules a directory scan or a periodic processing. | `triggers` |
-| Switch | Suspends a listener while a region is locked. | `interruptors` |
+| Switch | Suspends a listener while an area is locked. | `interruptors` |
 | Vault | Stores, in encrypted form, the credentials and access points referenced by the file. | **Vault** screen |
 
 ## Processing chain

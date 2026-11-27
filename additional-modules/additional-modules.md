@@ -22,8 +22,8 @@ Depending on your contract and your profile's rights, other modules are added to
 
 The Sectorization module lets you distribute customers into sectors and save these divisions as projects.
 
-1. Open **Sectorization**. If the **Change region** window appears, choose the region, then select **OK**.
-2. Define the scope of the sectorization: region, customer type, indicators, and data to display on the map.
+1. Open **Sectorization**. If the **Change area** window appears, choose the area, then select **OK**.
+2. Define the scope of the sectorization: area, customer type, indicators, and data to display on the map.
 3. In the sectorization project, create, edit, transfer, or delete sectors. Customers without a sector are flagged as unassigned.
 4. Save the project, then validate it to apply it.
 
@@ -49,4 +49,4 @@ The Report module lets you create form templates and generate intervention repor
 
 Your organization can have custom modules, for example a page of useful links. Their name in the application launcher and their content depend on your environment's setup. For any question, contact your administrator.
 
-<!-- REVIEW: no screenshots. The Sectorization steps, the Change region window, and the module names are translated from the French topic and were not verified in the application; the application launcher of the test environment shows Sectorisation, Fulfilment, and Tracking, but no Report module. Add a screenshot of the Sectorization module after the region choice, and of the application launcher. -->
+<!-- REVIEW: no screenshots. The Sectorization steps, the Change area window, and the module names are translated from the French topic and were not verified in the application; the application launcher of the test environment shows Sectorisation, Fulfilment, and Tracking, but no Report module. Add a screenshot of the Sectorization module after the area choice, and of the application launcher. -->

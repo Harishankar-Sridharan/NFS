@@ -15,12 +15,12 @@ An on-call duty reserves time slots for certain activities, such as a morning de
 
 **Navigation:** `Administration > Company data > On-call duties > Week template`
 
-Filter both lists by **Region** and **Work site**.
+Filter both lists by **Area** and **Work site**.
 
 ## Create an on-call day template
 
 1. Select **Create an on-call day template**.
-2. Enter **Name** and **Region**.
+2. Enter **Name** and **Area**.
 3. Optionally complete **Abbreviation**, **Group name**, **Color**, **Work site**, **Resource type** and **Description**.
 4. Select the **Level**.
 5. Define the slot using **Start time** and **End time**.
@@ -32,7 +32,7 @@ Filter both lists by **Region** and **Work site**.
 ## Create an on-call week template
 
 1. Select **Create an on-call week template**.
-2. Enter **Name** and **Region**. Optionally complete **Abbreviation**, **Group name**, **Color**, **Work site** and **Description**.
+2. Enter **Name** and **Area**. Optionally complete **Abbreviation**, **Group name**, **Color**, **Work site** and **Description**.
 3. Select the **Start day**: `Any day` or a specific day.
 4. Select the **Transfer time**: **Undefined**, **At the start of the day**, **After lunch** or **Until the end of the evening**.
 5. If needed, enter the **Transfer schedule**.
@@ -48,4 +48,4 @@ The **Transfer schedule** tooltip states that it specifies an exact time. It is 
 ## Things to note
 
 * Create day templates before creating a week template. A week uses existing day templates.
-* **Name** and **Region** are required.
+* **Name** and **Area** are required.

@@ -101,7 +101,7 @@ Select a letter to jump to it, then select a topic to open it. Each row shows th
 
 | Topic | Part of the guide | What it covers |
 | ----- | ----------------- | -------------- |
-| [How are domains, regions, work sites, and sectors organized?](../faq/how-are-domains-regions-work-sites-and-sectors-organized.md) | FAQ | Understand the geographic organization. |
+| [How are domains, areas, work sites, and sectors organized?](../faq/how-are-domains-regions-work-sites-and-sectors-organized.md) | FAQ | Understand the geographic organization. |
 | [How are profiles and permissions organized?](../faq/how-are-profiles-and-permissions-organized.md) | FAQ | Understand profiles, permission collections, and access rights. |
 | [How Circulation works](../circulation-module/how-circulation-works.md) | Circulation module | Key concepts, processing chain, and structure of the Circulation file. |
 | [How do I add an unavailability from the Availabilities schedule?](../faq/how-do-i-add-an-unavailability-from-the-availabilities-schedule.md) | FAQ | Add an unavailability directly from a resource's time slot. |
@@ -157,7 +157,7 @@ Select a letter to jump to it, then select a topic to open it. Each row shows th
 | [Integrate customers and sites](../data-integration-guide/integrate-customers-and-sites.md) | Data integration guide | Customers, contacts, projects, and geolocation. |
 | [Integrate resources](../data-integration-guide/integrate-resources.md) | Data integration guide | Integrate human resources and their attributes. |
 | [Integrate skills, authorizations, and assignment rules](../data-integration-guide/integrate-skills-authorizations-and-assignment-rules.md) | Data integration guide | Integrate skills, authorizations, and the rules that assign resources. |
-| [Integrate the organization and activity](../data-integration-guide/integrate-organization-and-activity.md) | Data integration guide | Integrate regions, work sites, teams, intervention groups, and intervention types. |
+| [Integrate the organization and activity](../data-integration-guide/integrate-organization-and-activity.md) | Data integration guide | Integrate areas, work sites, teams, intervention groups, and intervention types. |
 | [Integration APIs and web services](../data-integration-guide/integration-apis-and-web-services.md) | Data integration guide | Data exchange services, business services, and error codes. |
 | [Integration examples](../data-integration-guide/integration-examples.md) | Data integration guide | A complete fictitious data set and web service calls. |
 | [Integration glossary](../data-integration-guide/integration-glossary.md) | Data integration guide | Definitions of the terms used in the Data integration guide. |
@@ -179,7 +179,7 @@ Select a letter to jump to it, then select a topic to open it. Each row shows th
 | [Manage calendars](../administration/manage-calendars.md) | Administration | Configure public holidays, templates, and sales periods for planning. |
 | [Manage exceptional locations](../unavailabilities/manage-exceptional-locations.md) | Unavailabilities | Define a temporary start or end location for a route, for example for an overnight stay. |
 | [Manage exchange files](../administration/manage-exchange-files.md) | Administration | Use semi-automatic import, global import/export, CSV exchange templates, and specific and XML files. |
-| [Manage geographic organization](../administration/manage-geographic-organization.md) | Administration | Manage domains, regions, work sites, sectors and on-call sectors. |
+| [Manage geographic organization](../administration/manage-geographic-organization.md) | Administration | Manage domains, areas, work sites, sectors and on-call sectors. |
 | [Manage human resources](../administration/manage-human-resources.md) | Administration | Search for and view human resources and their work settings. |
 | [Manage mobility](../administration/manage-mobility.md) | Administration | Configure vehicles, tracking, equipment assignments, and mobility settings. |
 | [Manage objectives, activity monitoring, and typologies](../administration/manage-objectives-activity-monitoring-and-typologies.md) | Administration | Configure objectives, completion statuses, follow-up, and typologies. |

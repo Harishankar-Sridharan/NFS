@@ -15,7 +15,7 @@ description: Definitions of the terms used in the data integration guide.
 | Text delimiter | Character that surrounds a value (usually "). |
 | BOM | Byte order mark placed at the start of some UTF-8 files. |
 | Geocoding | Calculation of geographic coordinates from an address. |
-| Region | Area entity: scope of data planned together (territory or activity). |
+| Area | Area entity: scope of data planned together (territory or activity). |
 | Work site / branch | Worksite entity: place to which resources and customers are attached. |
 | Appointment | Appointment entity: work to perform at a customer's site. The mobile app calls it an intervention. |
 | Macro-status | Grouping of appointment statuses: Candidate, Scheduled, Achieved, Cancelled, Aside. |

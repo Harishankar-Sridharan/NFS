@@ -56,7 +56,7 @@ Definition of the customer type.
 | CUSTOMERTYPEID (synonym: CUSTOMER\_TYPE\_ID) | ID | Yes | I/E |  | Identifier of the site/customer type | TC001, TC002, TC\_ENTREPRISE, TC\_PARTICULIER, STANDARD, VIP etc |
 | CUSTOMERTYPENAME (synonym: CUSTOMER\_TYPE\_NAME) | String | Yes | I/E |  | Name of the site/customer type as it appears to the user | BOULANGERIE, RESTAURANT, ENTREPRISE, PARTICULIER, STANDARD, VIP etc |
 | DESCRIPTION (synonym: CUSTOMER\_TYPE\_DESCRIPTION) | String |  | I/E |  | Comment describing this site/customer type | TC001:Boulangerie, TC002:Restaurant, TC\_ENTREPRISE:ENTREPRISE etc |
-| AREAID | Ref. |  | I/E | Region | Region for which this customer type is exclusively defined (if filled in) | REG\_001 |
+| AREAID | Ref. |  | I/E | Area | Area for which this customer type is exclusively defined (if filled in) | REG\_001 |
 | ACTIVE | Boolean |  | I/E |  | Activation (1,"O",true) / Deactivation of the site/customer type (0,"N",false) | 1 · default 1 |
 | ABBREVIATION | String |  | I/E |  | Abbreviation |  |
 | DEPRECATEDID | Ref. |  | I | Customer type | Used to replace one customer type reference with another (when a key changes in the external reference data) | CT\_001 |
@@ -72,7 +72,7 @@ Definition of the customer kind.
 | CUSTOMERKINDID | ID | Yes | I/E |  | Identifier of the site/customer kind | CK001, CK002 |
 | CUSTOMERKINDNAME | String | Yes | I/E |  | Name of the site/customer kind as it appears to the user | GOLD, SILVER, BRONZE etc. |
 | DESCRIPTION | String |  | I/E |  | Comment describing this site/customer kind |  |
-| AREAID | Ref. |  | I/E | Region | Region for which this customer kind is exclusively defined (if filled in) | REG\_001 |
+| AREAID | Ref. |  | I/E | Area | Area for which this customer kind is exclusively defined (if filled in) | REG\_001 |
 | ACTIVE | Boolean |  | I/E |  | Activation (1,"O",true) / Deactivation of the site/customer kind (0,"N",false) | 1 · default 1 |
 | ABBREVIATION | String |  | I/E |  | Abbreviation |  |
 | DEPRECATEDID | Ref. |  | I | Customer kind | Used to replace one customer type reference with another (when a key changes in the external reference data) | CKT\_001 |
@@ -107,7 +107,7 @@ Definition of customers or sites.
 | TIMEBETWEENVISIT | Integer |  | I/E |  | Interval between 2 recurring visits | 1 |
 | TIMEBETWEENVISITUNIT | Integer |  | I/E |  | Unit of the interval between 2 recurring visits (1: day, 2: week, 3: month) | 2 |
 | FILLER1 … FILLER5 | Text |  | I/E |  | Free text data field (alphanumeric) (series of 5 fields) |  |
-| AREAID | Ref. |  | I/E | Region | Region the site/customer belongs to | REG\_001 |
+| AREAID | Ref. |  | I/E | Area | Area the site/customer belongs to | REG\_001 |
 | CONTACTLASTNAME | String |  | I/E |  | Name of the main contact managing this site/customer |  |
 | CONTACTFIRSTNAME | String |  | I/E |  | Name of the main contact managing this site/customer |  |
 | CONTACTWORKPHONE | String |  | I/E |  | Landline number to reach the main contact of this site/customer at the site |  |
@@ -347,7 +347,7 @@ Set of tour templates.
 | TOURSPLANID | ID | Yes | I/E |  | Identifier of the tour template set | TSP01 |
 | TOURSPLANNAME | String | Yes | I/E |  | Identifier of the tour template set | MaSemaineHabituelle |
 | DESCRIPTION | String |  | I/E |  | Description |  |
-| AREAID | Ref. |  | I/E | Region | Region this tour template set belongs to (refers to area.areaid) | REG\_001 |
+| AREAID | Ref. |  | I/E | Area | Area this tour template set belongs to (refers to area.areaid) | REG\_001 |
 | WORKSITEID | Ref. |  | I/E | Work site | Work site this tour template set belongs to | WS\_001 |
 | HUMANRESOURCEID | Ref. |  | I/E | Human resource | Identifier of the resource that planned | HR\_001 |
 | TOURPLANID | ID | Yes | I/E |  | Identifier of the tour template | TSP01 |

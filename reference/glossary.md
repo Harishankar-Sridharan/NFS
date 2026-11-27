@@ -21,6 +21,7 @@ The terms are in alphabetical order. Each definition has a link to the topic tha
 | **Appointment** | A visit to a customer that you schedule and assign to a field worker. It has a status. The mobile app calls it an intervention. See [Appointments overview](../appointments/appointments-overview.md). |
 | **Appointment record** | The page that shows the information of an appointment, in the sections General, Customer, Communication, Completion status, Additional data, Comments, Messages and History. See [View an appointment record](../appointments/view-an-appointment-record.md). |
 | **Appointment status** | The state of an appointment, for example Requested, Planned, Confirmed or Completed. Statuses are grouped in families. See [Understand appointment statuses](../introduction/appointment-statuses.md). |
+| **Area** | The assignment area for resources, teams and configuration data. See [Manage geographic organization](../administration/manage-geographic-organization.md). |
 | **Attendance** | On the Portal, the daily number of field workers who are present, partially absent or absent. See [Portal](../portal/portal.md). |
 | **Authorization** | A requirement for performing interventions, created in the same way as a skill. See [Manage skills and authorizations](../administration/manage-skills-and-authorizations.md). |
 | **Availability** | The work schedule of a resource: its day templates, its breaks and its unavailabilities. See [Availabilities](../availabilities/availability.md). |
@@ -32,7 +33,7 @@ The terms are in alphabetical order. Each definition has a link to the topic tha
 | **Customer** | The record of a company that you serve. You use it to schedule and review appointments. See [Customers overview](../customers/customers-overview.md). |
 | **Dashboard** | A set of supervision tables and analyses that you configure with criteria such as human resources, period and activities. The Portal is the home dashboard. See [Configure and view dashboards](../supervision/configure-and-view-dashboards.md). |
 | **Day template** | The working hours of a day, with a lunch break and a break duration. You create day templates before week templates. See [Manage calendars](../administration/manage-calendars.md). |
-| **Domain** | A group of regions. See [Manage geographic organization](../administration/manage-geographic-organization.md). |
+| **Domain** | A group of areas. See [Manage geographic organization](../administration/manage-geographic-organization.md). |
 | **Equipment** | An item that the company manages, like a subcontractor or a product. A product record uses the equipment fields. See [Manage subcontractors, equipment and products](../administration/manage-subcontractors-equipment-and-products.md). |
 | **Exceptional location** | A location that replaces the usual one. Its type defines the hours and the address. See [Configure unavailability and exceptional location types](../administration/configure-unavailability-and-exceptional-location-types.md). |
 | **Exchange files** | The tools that import and export data in files: CSV files, specific files and XML files. See [Manage exchange files](../administration/manage-exchange-files.md). |
@@ -66,8 +67,7 @@ The terms are in alphabetical order. Each definition has a link to the topic tha
 | **Product family** | A family of products. You create it before the products. See [Manage subcontractors, equipment and products](../administration/manage-subcontractors-equipment-and-products.md). |
 | **Profile** | A combination of permission collections. You assign it to a user in the human resource record. See [Manage profiles and permissions](../administration/manage-profiles-and-permissions.md). |
 | **Reactivate** | An action that sets an appointment to Requested, so that batch optimization can schedule it. See [Understand appointment statuses](../introduction/appointment-statuses.md). |
-| **Reference data** | The data that other data refer to, such as regions, work sites, intervention types, and skills. It must be loaded before the data that uses it. See [Reference data and integration order](../data-integration-guide/reference-data-and-integration-order.md). |
-| **Region** | The assignment area for resources, teams and configuration data. See [Manage geographic organization](../administration/manage-geographic-organization.md). |
+| **Reference data** | The data that other data refer to, such as areas, work sites, intervention types, and skills. It must be loaded before the data that uses it. See [Reference data and integration order](../data-integration-guide/reference-data-and-integration-order.md). |
 | **Report template** | A Word template that generates PDF appointment reports automatically. See [Generate appointment reports](../report/generate-appointment-reports.md) and [Prepare a report Word template](../report/prepare-a-report-word-template.md). |
 | **Resource type** | A type of resource that is used for human resources. See [Manage resource and job types](../administration/manage-resource-and-job-types.md). |
 | **Sector** | A division of the activity, for example by city. See [Manage geographic organization](../administration/manage-geographic-organization.md). |
@@ -78,11 +78,11 @@ The terms are in alphabetical order. Each definition has a link to the topic tha
 | **Subcontractor** | A company that you manage in the Administration module, and to which an appointment can be subcontracted. See [Manage subcontractors, equipment and products](../administration/manage-subcontractors-equipment-and-products.md). |
 | **Supervision** | The module for monitoring appointments, the log, dashboards and analyses. See [Supervision overview](../supervision/supervision-overview.md). |
 | **Suspend** | An action to call the customer back and reschedule in real time. No batch optimization applies. See [Understand appointment statuses](../introduction/appointment-statuses.md). |
-| **Team** | A group of field workers, with a name, a service region and members. See [Manage teams](../administration/manage-teams.md). |
+| **Team** | A group of field workers, with a name, a service area and members. See [Manage teams](../administration/manage-teams.md). |
 | **Temporary job** | A job that temporarily replaces a field worker's main job for a period. See [Manage other planning items](../planning/manage-other-planning-items.md). |
 | **Tracking** | The module for monitoring location equipment. See [Overview](../introduction/overview.md). |
 | **Unavailability** | A period when a resource is not available. You can declare a one-off or a repeating unavailability, and search for unavailabilities. See [Unavailabilities overview](../unavailabilities/unavailabilities-overview.md). |
-| **Unavailability type** | The configuration of an unavailability: name, region, working time, multi-resource, default location and duration limits. See [Configure unavailability and exceptional location types](../administration/configure-unavailability-and-exceptional-location-types.md). |
+| **Unavailability type** | The configuration of an unavailability: name, Area, working time, multi-resource, default location and duration limits. See [Configure unavailability and exceptional location types](../administration/configure-unavailability-and-exceptional-location-types.md). |
 | **User view** | A personal MySearch view that only you can see. The number of user views is not limited. See [Create a user view](../planning/manage-search-views/create-a-user-view.md). |
 | **Vault** | The encrypted store for the credentials and access points that Circulation uses. The Circulation file only references them. See [Secure credentials with the vault](../circulation-module/secure-credentials-with-the-vault.md). |
 | **Visit slot** | A time range, on an appointment, during which the intervention is possible. You can define a different slot for each day of the week. See [Configure visit slots by day of the week](../planning/configure-visit-slots-by-weekday.md). |

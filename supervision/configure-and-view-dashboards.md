@@ -14,7 +14,7 @@ The **Dashboard > Search criteria** page has four tabs.
 
 | Tab                 | Criteria                                                                                                                                             |
 | ------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Human resources** | **Performing resource** and **Entering resource**: a person, a team with **Entire hierarchy**, a work site, or a region; **Filter by resource type** |
+| **Human resources** | **Performing resource** and **Entering resource**: a person, a team with **Entire hierarchy**, a work site, or an area; **Filter by resource type** |
 | **Period**          | **Week**, **Month**, **Quarter**, **Year**, or **From** / **To** dates                                                                               |
 | **Activities**      | Optional intervention type: **Ignore**, **Activity type**, or **Offer**, with **Status**; optional unavailability: **Type**                          |
 | **Other**           | Display **Travel times** and **Idle times**                                                                                                          |
@@ -32,7 +32,7 @@ The **Activities** and **Other** tabs state that their configuration is not used
 
 **Navigation:** `Supervision > Dashboard > Appointments`
 
-The page recalls the current configuration, including resource, week, dates, region, services, and unavailabilities. It displays one table per team.
+The page recalls the current configuration, including resource, week, dates, Area, services, and unavailabilities. It displays one table per team.
 
 1. In **Display by**, choose the grouping: **Activity type**, **Intervention type**, **Status**, **Resource**, or **Resource type**.
 2. To add a second level, enable **Detail by** and choose the criterion.
@@ -48,9 +48,9 @@ The table displays **Number**, **Time**, **Travel time**, **Travel distance (km)
 | -------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
 | **Schedule summary by day** / **by week**                      | **From** and **To** dates, **Show empty days** and **Show sums / indexes** options, **Search**, **Export csv**, **Configure** buttons |
 | **Availabilities**                                             | Number of scheduled appointments, scheduled hours, and worked time per day and team                                                   |
-| **Appointment scheduling quantity** / **quality**              | Scheduled appointments by number and percentage, with the configuration reminder: **Entered by**, resource, week, region              |
+| **Appointment scheduling quantity** / **quality**              | Scheduled appointments by number and percentage, with the configuration reminder: **Entered by**, resource, week, Area              |
 | **Objectives**                                                 | Configuration reminder: **Resource**, **Week**, **Service or intervention**                                                           |
-| **Customer distance matrix** / **Customer centers of gravity** | **Mode**, **Required resources**, **Region resources**, **Display customer distances**, **Export csv**                                |
+| **Customer distance matrix** / **Customer centers of gravity** | **Mode**, **Required resources**, **Area resources**, **Display customer distances**, **Export csv**                                |
 | **Overall unavailability schedule**                            | **Team**, **From**, **To**, **Export csv**                                                                                            |
 | **Scheduling compliance** / **Overtime**                       | **From**, **To**, **Search**, **Export csv**                                                                                          |
 | **Edit dashboard**                                             | Dashboard list and **New dashboard** button                                                                                           |
@@ -69,7 +69,7 @@ The **Schedule summary by day** and **Schedule summary by week** pages present, 
 
 These tables require prior configuration: without it, an error message appears. For more information, see [Configure criteria](#configure-criteria).
 
-* **Appointment taking Quantity** measures the volume of appointments taken by the selected resource, compared with that of the work site and the region. For appointments placed by optimization, it compares the actual cost of the appointments with the best cost proposed: an average of actual costs close to the average of optimal costs indicates that appointments are taken at the best cost.
+* **Appointment taking Quantity** measures the volume of appointments taken by the selected resource, compared with that of the work site and the area. For appointments placed by optimization, it compares the actual cost of the appointments with the best cost proposed: an average of actual costs close to the average of optimal costs indicates that appointments are taken at the best cost.
 * **Appointment taking Quality** measures the number of appointments taken, cancelled, and modified, and the lead times offered to the customer, for example the average time between taking the appointment and the visit.
 
 ## Track objectives

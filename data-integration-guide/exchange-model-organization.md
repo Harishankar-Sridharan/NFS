@@ -4,21 +4,21 @@ description: "Exchange model reference: entities and fields of the Organization 
 
 # Organization
 
-## Region (Area)
+## Area
 
-Definition of a region: a geographic entity or an activity/trade used to create a pool to optimize.
+Definition of an area: a geographic entity or an activity/trade used to create a pool to optimize.
 
 **Identifier:** AREAID · **Required:** AREAID, AREANAME
 
 | Field | Type | Req. | I/E | Ref. | Description | Example / default |
 | --- | --- | --- | --- | --- | --- | --- |
-| AREAID (synonym: AREA\_ID) | ID | Yes | I/E |  | Region identifier (geographic entity or activity/trade) | REG\_001 or ACTIV\_AUTO or ZONE\_SO or 1 |
-| AREANAME (synonym: AREA\_NAME) | String | Yes | I/E |  | Name of the region as it appears to the user | SUD-OUEST or AUTOMOBILE |
-| DESCRIPTION (synonym: AREA\_DESCRIPTION) | String |  | I/E |  | Comment describing this region | Zone Sud-Ouest or Activité automobile |
+| AREAID (synonym: AREA\_ID) | ID | Yes | I/E |  | Area identifier (geographic entity or activity/trade) | REG\_001 or ACTIV\_AUTO or ZONE\_SO or 1 |
+| AREANAME (synonym: AREA\_NAME) | String | Yes | I/E |  | Name of the area as it appears to the user | SUD-OUEST or AUTOMOBILE |
+| DESCRIPTION (synonym: AREA\_DESCRIPTION) | String |  | I/E |  | Comment describing this area | Zone Sud-Ouest or Activité automobile |
 | ACTIVE | Boolean |  | I/E |  | Activation (1,"O",true) / Deactivation of the site/customer (0,"N",false) | 1 · default: 1 |
-| DOMAIN | String |  | I/E |  | Name of the domain the region is associated with |  |
+| DOMAIN | String |  | I/E |  | Name of the domain the area is associated with |  |
 | ABBREVIATION | String |  | I/E |  | Abbreviation |  |
-| DEPRECATEDID | Ref. |  | I | Area | Used to replace one region reference with another (when a key changes in the external reference data) | R\_001 |
+| DEPRECATEDID | Ref. |  | I | Area | Used to replace one area reference with another (when a key changes in the external reference data) | R\_001 |
 | CONTACTTITLE | String |  | I/E |  | Contact title | M. / MM. |
 | CONTACTFIRSTNAME | String |  | I/E |  | Contact first name |  |
 | CONTACTLASTNAME | String |  | I/E |  | Contact last name |  |
@@ -54,7 +54,7 @@ Definition of the work site type entity.
 | --- | --- | --- | --- | --- | --- | --- |
 | WORKSITETYPEID | ID | Yes | I/E |  | Work site type identifier | WST001 |
 | WORKSITETYPENAME | String | Yes | I/E |  | Name of the work site type |  |
-| AREAID | Ref. |  | I/E | Area | Region this work site type belongs to | REG\_001 |
+| AREAID | Ref. |  | I/E | Area | Area this work site type belongs to | REG\_001 |
 | DESCRIPTION | String |  | I/E |  | Description |  |
 | USAGE | String |  | I/E |  | Use of the work site | A:AGENCY,D:STANDARD |
 | FILLER1 … FILLER5 | Text |  | I/E |  | Free text data field (alphanumeric) (series of 5 fields) |  |
@@ -85,7 +85,7 @@ Definition of an agency (work site): the geographic entity to which resources, c
 | XGEO | Longitude |  | I/E |  | Geographic longitude of the requester (GPS position) | 2.32168 |
 | YGEO | Latitude |  | I/E |  | Geographic latitude of the requester (GPS position) | 48.83928 |
 | DESCRIPTION | String |  | I/E |  | Comment describing this agency | Agence principale de PARIS |
-| AREAID (synonym: WORKSITE\_AREAID) | Ref. |  | I/E | Area | Region the agency belongs to | REG\_001 · default: the default region (id=1) is used if none is given … |
+| AREAID (synonym: WORKSITE\_AREAID) | Ref. |  | I/E | Area | Area the agency belongs to | REG\_001 · default: the default area (id=1) is used if none is given … |
 | XYNMEA | NMEA coord. |  | E |  | Geographic long/lat position of the agency (NMEA sentence used by some GPS devices) |  |
 | GEOCODING\_TYPE | Geocoding |  | E |  | Geocoding type of the address (1: city, 2: street, 3: approximate street number, 4: exact street number, 5: geo-positioned) | 4 |
 | GEOCODING\_SCORE | Geocoding |  | E |  | Geocoding score of the address, between 0.0 and 1.0 | 0.855 |
@@ -131,7 +131,7 @@ Definition of the sector type entity.
 | --- | --- | --- | --- | --- | --- | --- |
 | SECTORTYPEID | ID | Yes | I/E |  | Sector type identifier | ST001 |
 | SECTORTYPENAME | String | Yes | I/E |  | Name of the sector type |  |
-| AREAID | Ref. |  | I/E | Area | Region this sector type belongs to | REG\_001 |
+| AREAID | Ref. |  | I/E | Area | Area this sector type belongs to | REG\_001 |
 | DESCRIPTION | String |  | I/E |  | Description |  |
 | FILLER1 … FILLER5 | Text |  | I/E |  | Free text data field (alphanumeric) (series of 5 fields) |  |
 | QUANTITY1 … QUANTITY5 | Real |  | I/E |  | Free numeric data field (real) (series of 5 fields) | -100.50 |
@@ -154,7 +154,7 @@ Definition of profileSector.
 | DESCRIPTION | String |  | I/E |  | Comment describing this sector |  |
 | ACTIVE | Boolean |  | I/E |  | Activation (1, "O", true) / deactivation of the sector (0, "N", false) | 1 · default: 1 |
 | CITIES (synonym: CITYIDS) | Ref. |  | I/E | City | List of the cities in this sector; | CITY\_001,CITY\_002 |
-| AREAS (synonym: AREAIDS) | Ref. |  | I/E | Area | List of the regions in this sector | REG\_001,REG\_002 |
+| AREAS (synonym: AREAIDS) | Ref. |  | I/E | Area | List of the areas in this sector | REG\_001,REG\_002 |
 | ADDRESS | Address |  | I/E |  | Address of the sector/site (street + street number) | 66 avenue du Maine |
 | CITY | Address |  | I/E |  | City of the sector/site address | PARIS |
 | CODEZONE | Address |  | I/E |  | Postcode of the sector/site address | 75014 |
@@ -224,7 +224,7 @@ Definition of a team (hierarchical grouping of resources).
 | TEAMID (synonym: TEAM\_ID) | ID | Yes | I/E |  | Team identifier | EQU\_002 |
 | TEAMNAME (synonym: TEAM\_NAME) | String | Yes | I/E |  | Name of the team as it appears to the user |  |
 | DESCRIPTION (synonym: TEAM\_DESCRIPTION) | String |  | I/E |  | Comment describing this team |  |
-| AREAID (synonym: AREA\_ID) | Ref. |  | I/E | Area | Region the team belongs to | REG\_001 |
+| AREAID (synonym: AREA\_ID) | Ref. |  | I/E | Area | Area the team belongs to | REG\_001 |
 | LEADERID (synonym: LEADER\_ID) | Ref. |  | I/E | HumanResource | Team leader identifier | TECH\_001 |
 | PARENTID (synonym: PARENT\_ID) | Ref. |  | I/E | Team | Parent team identifier | EQU\_001 |
 | ACTIVE | Boolean |  | I/E |  | Activation (1,"O",true) / Deactivation of the site/customer (0,"N",false) | 1 · default: 1 |
@@ -241,7 +241,7 @@ Definition of the on-call sector type entity.
 | --- | --- | --- | --- | --- | --- | --- |
 | DUTYSECTORTYPEID | ID | Yes | I/E |  | On-call sector type identifier | DST001 |
 | DUTYSECTORTYPENAME | String | Yes | I/E |  | Name of the on-call sector type |  |
-| AREAID | Ref. |  | I/E | Area | Region this on-call sector belongs to | REG\_001 |
+| AREAID | Ref. |  | I/E | Area | Area this on-call sector belongs to | REG\_001 |
 | DESCRIPTION | String |  | I/E |  | Description |  |
 | FILLER1 … FILLER5 | Text |  | I/E |  | Free text data field (alphanumeric) (series of 5 fields) |  |
 | QUANTITY1 … QUANTITY5 | Real |  | I/E |  | Free numeric data field (real) (series of 5 fields) | -100.50 |
@@ -270,7 +270,7 @@ Definition of an emergency work site: the geographic entity holding resources, c
 | XGEO | Longitude |  | I/E |  | Geographic longitude of the requester (GPS position) | 2.32168 |
 | YGEO | Latitude |  | I/E |  | Geographic latitude of the requester (GPS position) | 48.83928 |
 | DESCRIPTION | String |  | I/E |  | Comment describing this work site | Site de travail principal PARIS |
-| AREAID | Ref. |  | I/E | Area | Region the work site belongs to | REG\_001 · default: the default region (id=1) is used if none is given … |
+| AREAID | Ref. |  | I/E | Area | Area the work site belongs to | REG\_001 · default: the default area (id=1) is used if none is given … |
 | XYNMEA | NMEA coord. |  | E |  | Long/lat coordinates of the work site (NMEA sentence used by some GPS devices) |  |
 | GEOCODING\_TYPE | Geocoding |  | E |  | Geocoding type of the address (1: city, 2: street, 3: approximate street number, 4: exact street number, 5: geo-positioned) | 4 |
 | GEOCODING\_SCORE | Geocoding |  | E |  | Geocoding score of the address, between 0.0 and 1.0 | 0,855 |
@@ -408,7 +408,7 @@ Definition of the Restricted Area entity.
 | ABBREVIATION | String |  | I/E |  | Restricted area abbreviation |  |
 | STARTDATE | String |  | I/E |  | Start date |  |
 | ENDDATE | String |  | I/E |  | End date |  |
-| AREAID | Ref. |  | I/E | Area | Region identifier (refers to area.areaid) | REG01 |
+| AREAID | Ref. |  | I/E | Area | Area identifier (refers to area.areaid) | REG01 |
 | ADDRESS | Address |  | I/E |  | Email address of the work site (street + street number) | 66 avenue du Maine |
 | CITY | Address |  | I/E |  | City of the work site address | PARIS |
 | CODEZONE | Address |  | I/E |  | Postcode of the work site address | 75014 |

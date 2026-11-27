@@ -29,7 +29,7 @@ When opened, the workspace displays:
 
 In addition to the elements common to all modules, the **Planning** module banner can display, depending on your rights and the configuration:
 
-* the **Enable favorites** / **Disable favorites** filter icon, which restricts the lists of resources, teams, and worksites to the favorites chosen in the user menu (**Region favorites**);
+* the **Enable favorites** / **Disable favorites** filter icon, which restricts the lists of resources, teams, and worksites to the favorites chosen in the user menu (**Area favorites**);
 * the unread message counter;
 * the counter of customers with alerts.
 

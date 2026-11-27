@@ -11,7 +11,7 @@ The human resource (`HumanResource`) represents both the scheduled field workers
 | `RESOURCEID` | Identifier | Yes |  | Resource identifier | e.g. TECH_001 |
 | `RESOURCELASTNAME` | String | Yes |  | Resource last name | e.g. MARTIN |
 | `RESOURCEFIRSTNAME` | String | No |  | Resource first name | e.g. Pierre |
-| `AREAID` | Ref. | No | Region | Region this resource belongs to | e.g. REG_001 |
+| `AREAID` | Ref. | No | Area | Area this resource belongs to | e.g. REG_001 |
 | `WORKSITEID` | Ref. | No | Work site | Identifier of the main branch this resource is attached to | e.g. WKS_001 |
 | `TEAMID` | Ref. | No | Team | Identifier of the team this resource is attached to |  |
 | `OPTIMIZABLE` | Boolean | No |  | Defines whether the resource is optimizable / goes into the field | e.g. 1 (optimizable), 0 (not optimizable) |

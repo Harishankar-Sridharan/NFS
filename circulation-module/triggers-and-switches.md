@@ -12,12 +12,12 @@ description: "Triggers and switches of Circulation."
 
 ## Switches (interruptors)
 
-A `business-lock-interruptor` stops a listener (and its medium) while the appointments of a region are locked, then restarts it when they are unlocked.
+A `business-lock-interruptor` stops a listener (and its medium) while the appointments of an area are locked, then restarts it when they are unlocked.
 
 | Tag | Value |
 | --- | --- |
 | `resource-type` | `LOCK_APPOINTMENTS_ON_REGION` (the only accepted value). |
-| `selector` | External reference of the region. |
+| `selector` | External reference of the area. |
 | `listener-to-interrupt` | ID of the listener to interrupt. |
 
 ```

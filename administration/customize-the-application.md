@@ -62,7 +62,7 @@ On the **Edit theme** page, the **Delete theme** button deletes the displayed th
 
 The **Reference data colors** page assigns a color to each company data item. Items are grouped into collapsible sections: **Task group**, **Job type**, **Resource type**, **Unavailability type**, **Day template**, **Week template**, **Milestone**, **Sector**, **Customer Types**, and **Customer Categories**.
 
-1. Filter by **Region** if needed.
+1. Filter by **Area** if needed.
 2. Open the relevant section.
 3. Choose the color with the picker, or enter its hexadecimal code, for example `#2944a3`.
 4. Select **Save**.

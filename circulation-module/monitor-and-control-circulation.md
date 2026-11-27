@@ -44,7 +44,7 @@ To publish a URL of this type, see [Receive HTTP messages](receive-http-messages
 
 **Navigation:** `Administration > CSV Files > Predefined Export Links`
 
-The screen offers links that call Circulation URLs, for example "Export appointments from the next four weeks for all regions". A link works only if Circulation declares the matching URL.
+The screen offers links that call Circulation URLs, for example "Export appointments from the next four weeks for all areas". A link works only if Circulation declares the matching URL.
 
 <!-- REVIEW: the Message to post label, the screen titles and the buttons were verified in the application. The example link text is translated from French; check it against the English UI. -->
 

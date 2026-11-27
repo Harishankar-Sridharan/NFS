@@ -8,7 +8,7 @@ description: Data to prepare, external identifiers, and access required before a
 
 | Data | Minimum requirement | Nomadia Field Service entities |
 | --- | --- | --- |
-| Organization | At least one region; one work site (branch) to which resources and customers are attached | `Area`, `Worksite` |
+| Organization | At least one area; one work site (branch) to which resources and customers are attached | `Area`, `Worksite` |
 | Activity reference data | Intervention groups and types with a default duration | `TaskTypeGroup`, `TaskType` |
 | Resources | Unique identifier and name for each resource; start and return address for optimized resources | `HumanResource` |
 | Customers and sites | Unique identifier and name; geocodable address or coordinates | `Customer` |

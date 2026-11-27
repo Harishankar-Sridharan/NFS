@@ -12,12 +12,12 @@ description: Create the skills and authorizations required to perform interventi
 
 **Navigation:** `Administration > Company data > Authorization`
 
-Each list displays **Name**, **Region**, and **Description**. The **Region** filter narrows the list.
+Each list displays **Name**, **Area**, and **Description**. The **Area** filter narrows the list.
 
 ## Create a skill
 
 1. Select **Create a skill**.
-2. Enter **Name** and **Region**, then, if needed, **Abbreviation** and **Description**.
+2. Enter **Name** and **Area**, then, if needed, **Abbreviation** and **Description**.
 3. Set the options:
    * **Required — In all cases, even if forced**;
    * **In a team**: **at least one resource must have it** or **all must have it**.
@@ -35,14 +35,14 @@ Tooltips explain the options:
 
 ## View a skill's resources
 
-The **Resources** tab in the record lists resources with the skill. It includes their **Type**, **Region**, **Worksite**, and period (**Start date**, **End date**).
+The **Resources** tab in the record lists resources with the skill. It includes their **Type**, **Area**, **Worksite**, and period (**Start date**, **End date**).
 
 ![Skill Resources tab](../.gitbook/assets/en_skill_resources.png)
 
 ## Create an authorization
 
 1. Select **Create an authorization**.
-2. Enter **Name** and **Region**, then, if needed, **Abbreviation** and **Description**.
+2. Enter **Name** and **Area**, then, if needed, **Abbreviation** and **Description**.
 3. If needed, select **Required — In all cases, even if forced**. Its tooltip matches the skill tooltip.
 4. Select **Save**.
 

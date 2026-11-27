@@ -21,7 +21,7 @@ Nomadia Field Service selects the resources able to perform an appointment based
 | `QUALIFICATIONID` | Identifier | Yes |  | Skill identifier | e.g. QUA_001 |
 | `QUALIFICATIONNAME` | String | Yes |  | Skill name as it appears to the user |  |
 | `ALWAYSMANDATORY` | Boolean | No |  | The skill is mandatory to be assigned to this appointment. The appointment cannot be forced onto a technician who does not have this skill (for dangerous assignments, for example) |  |
-| `AREAID` | Ref. | No | Region | Region this authorization belongs to | e.g. REG_001 |
+| `AREAID` | Ref. | No | Area | Area this authorization belongs to | e.g. REG_001 |
 | `ACTIVE` | Boolean | No |  | Activation (1,"O",true) / deactivation of the site/customer (0,"N",false) | e.g. 1 · default 1 |
 
 <!-- REVIEW: AREAID and ACTIVE descriptions in the French source refer to "authorization" and "site/customer" although the table describes a skill (Qualification); kept as is -->

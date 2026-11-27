@@ -182,7 +182,7 @@
 * [How do I create a resource type or a job type?](faq/how-do-i-create-a-resource-type-or-a-job-type.md)
 * [How do I create a product and its product family?](faq/how-do-i-create-a-product-and-its-product-family.md)
 * [How do I create a team and view its members?](faq/how-do-i-create-a-team-and-view-its-members.md)
-* [How are domains, regions, work sites, and sectors organized?](faq/how-are-domains-regions-work-sites-and-sectors-organized.md)
+* [How are domains, areas, work sites, and sectors organized?](faq/how-are-domains-regions-work-sites-and-sectors-organized.md)
 * [How do I configure an unavailability type?](faq/how-do-i-configure-an-unavailability-type.md)
 * [How do I create an on-call week template?](faq/how-do-i-create-an-on-call-week-template.md)
 * [How do I create a skill?](faq/how-do-i-create-a-skill.md)

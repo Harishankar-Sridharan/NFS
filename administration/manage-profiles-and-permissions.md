@@ -8,7 +8,7 @@ description: >-
 
 A user's permissions are defined at three levels:
 
-* an **access right** authorizes a specific action, such as creating a region;
+* an **access right** authorizes a specific action, such as creating an area;
 * a **permission collection** groups access rights, module by module;
 * a **profile** combines one or more permission collections. It is assigned on the **User** tab of a human resource record.
 
@@ -27,7 +27,7 @@ These pages change what users can see and do. Test every change with a test acco
 
 ## Manage a profile
 
-The list displays each profile's **Name**, **Region**, and **Description**.
+The list displays each profile's **Name**, **Area**, and **Description**.
 
 ![Profile list](../.gitbook/assets/en_profiles.png)
 

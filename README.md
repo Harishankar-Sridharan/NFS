@@ -138,7 +138,7 @@ The documentation follows the application's module structure:
 | Configure resource types and job types | [Manage resource and job types](administration/manage-resource-and-job-types.md) |
 | Manage subcontractors, equipment, product families and products | [Manage subcontractors, equipment and products](administration/manage-subcontractors-equipment-and-products.md) |
 | Create a team and view its members | [Manage teams](administration/manage-teams.md) |
-| Manage domains, regions, work sites and sectors | [Manage geographic organization](administration/manage-geographic-organization.md) |
+| Manage domains, areas, work sites and sectors | [Manage geographic organization](administration/manage-geographic-organization.md) |
 | Configure unavailability types and exceptional location types | [Configure unavailability and exceptional location types](administration/configure-unavailability-and-exceptional-location-types.md) |
 | Create on-call day and week templates | [Configure on-call duties](administration/configure-on-call-duties.md) |
 | Create the skills and authorizations that interventions require | [Manage skills and authorizations](administration/manage-skills-and-authorizations.md) |
@@ -165,7 +165,7 @@ The documentation follows the application's module structure:
 | Choose how to authenticate to the web services | [Authentication and security](data-integration-guide/authentication-and-security.md) |
 | Understand the entities, data types and relationships of the exchange model | [Concepts and exchange model](data-integration-guide/concepts-and-exchange-model.md) |
 | Find the order in which to load reference data | [Reference data and integration order](data-integration-guide/reference-data-and-integration-order.md) |
-| Import regions, work sites, teams, intervention groups and types | [Integrate the organization and activity](data-integration-guide/integrate-organization-and-activity.md) |
+| Import areas, work sites, teams, intervention groups and types | [Integrate the organization and activity](data-integration-guide/integrate-organization-and-activity.md) |
 | Import resources | [Integrate resources](data-integration-guide/integrate-resources.md) |
 | Import calendars, schedules and unavailabilities | [Integrate calendars, schedules, and unavailabilities](data-integration-guide/integrate-calendars-schedules-and-unavailabilities.md) |
 | Import skills, authorizations and assignment rules | [Integrate skills, authorizations, and assignment rules](data-integration-guide/integrate-skills-authorizations-and-assignment-rules.md) |
@@ -181,7 +181,7 @@ The documentation follows the application's module structure:
 | Prepare, load and tune an integration | [Best practices](data-integration-guide/best-practices.md) |
 | Diagnose a failed import, export or web service call | [Diagnosis and troubleshooting](data-integration-guide/diagnosis-and-troubleshooting.md) |
 | Find all entities and fields of the exchange model, by domain | [Exchange model reference](data-integration-guide/exchange-model-reference.md) |
-| Look up the organization entities and fields: regions, work sites, teams, sectors | [Organization](data-integration-guide/exchange-model-organization.md) |
+| Look up the organization entities and fields: areas, work sites, teams, sectors | [Organization](data-integration-guide/exchange-model-organization.md) |
 | Look up the activity and skills entities and fields | [Activity and skills](data-integration-guide/exchange-model-activity-and-skills.md) |
 | Look up the resource entities and fields | [Resources](data-integration-guide/exchange-model-resources.md) |
 | Look up the calendar, unavailability and on-call entities and fields | [Calendars, unavailabilities, and on-call duties](data-integration-guide/exchange-model-calendars-unavailabilities-and-on-call.md) |

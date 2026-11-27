@@ -8,7 +8,7 @@ The **Optimization** group includes settings for Nomadia Field Service optimizat
 
 * **parameter profiles**, which express the costs and constraints considered;
 * **optimization scheduling**, which defines when and for which scope an optimization runs;
-* **area activation**;
+* **Area activation**;
 * **exporting and importing** a global optimization.
 
 ## Before you begin
@@ -92,7 +92,7 @@ The **Refresh** and **Cut signals** buttons are also available.
 
 The **Global optimization** page contains two tabs.
 
-* **Export**: choose the **Export to** format, area, **Worksite**, **Resources**, **Optimization period**, **Optimization type**, and **Optimization model**, then select **Validate**.
+* **Export**: choose the **Export to** format, Area, **Worksite**, **Resources**, **Optimization period**, **Optimization type**, and **Optimization model**, then select **Validate**.
 * **Import**: select the file using the Folder button, then select **Update**.
 
 {% hint style="warning" %}

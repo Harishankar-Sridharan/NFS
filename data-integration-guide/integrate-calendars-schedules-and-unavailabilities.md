@@ -37,7 +37,7 @@ The `STDWORKDAY` day template is the default template of the instance (according
 | `HOLIDAYID` | Identifier | No |  | Public holiday identifier in the company information system | e.g. FERIE_01012012 |
 | `HOLIDAYDATE` | Date | Yes |  | Date of the public holiday | e.g. 01/01/2012 |
 | `HOLIDAYNAME` | String | Yes |  | Name of the public holiday as it appears to the user | e.g. Jour de l'an 2012 |
-| `AREAID` | Ref. | No | Region | Region this public holiday belongs to | e.g. REG_001 |
+| `AREAID` | Ref. | No | Area | Area this public holiday belongs to | e.g. REG_001 |
 | `WORKSITEID` | Ref. | No | Work site | Work site this day belongs to | e.g. WS001 |
 | `ACTION` | String | No |  | Action verb to delete the record (`DELETE`) |  |
 

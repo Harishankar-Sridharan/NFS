@@ -9,7 +9,7 @@ This page lists the importable entities sorted by dependency level, as the globa
 | # | Entity | Technical name | Level |
 | --- | --- | --- | --- |
 | 1 | Human resource (RESOURCEID, RESOURCELASTNAME) | HumanResource | — |
-| 2 | Region | Area | 000 |
+| 2 | Area | Area | 000 |
 | 3 | Custom configuration | CustomConfiguration | 000 |
 | 4 | Restricted area | RestrictedArea | 000 |
 | 5 | Application log subscription | ApplicationLogSubscription | 010 |

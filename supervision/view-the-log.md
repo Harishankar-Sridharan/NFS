@@ -15,7 +15,7 @@ The log lists actions performed on data, such as creation, status changes, and c
 The **Log configuration** page appears.
 
 1. In **Select a business data type**, choose **All**, **Appointments**, **Unavailabilities**, or **Exceptional locations**.
-2. In **Resource**, choose the **Entering resource** or **Performing resource** if needed. Then choose the scope: **a person**, **a team**, **a work site**, or **By region**.
+2. In **Resource**, choose the **Entering resource** or **Performing resource** if needed. Then choose the scope: **a person**, **a team**, **a work site**, or **By area**.
 3. Complete optional fields if needed:
    * **Enter a customer**: **Customer name**, **Contact name**, **Reference**;
    * **Enter an identifier**: **External**, **Internal**;

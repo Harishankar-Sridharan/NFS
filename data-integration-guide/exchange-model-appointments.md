@@ -36,7 +36,7 @@ Definition of an appointment.
 | TIMEMAXEND | Time |  | I/E |  | End time of the period during which this appointment can be performed (on the last day of the period) | HH:MM |
 | WAYBILLCOMMENTS | Text |  | I/E |  | Comment on this appointment. This comment is published on the route sheet. |  |
 | ENTRYHRID | Ref. |  | E | Human resource | Identifier of the resource that created this appointment | 1 |
-| AREAID | Ref. |  | I/E | Region | Region this appointment belongs to | REG\_001 |
+| AREAID | Ref. |  | I/E | Area | Area this appointment belongs to | REG\_001 |
 | PROJECTID | Ref. |  | I/E | Project | Project this appointment belongs to | PRJ\_001 |
 | WORKSITEID | Ref. |  | I/E | Work site | Agency this appointment belongs to | WKS\_001 |
 | QUALIFICATIONS | Ref. list |  | I/E | Skill | List of the skills required to perform this appointment | QUA\_001;QUA\_002 |

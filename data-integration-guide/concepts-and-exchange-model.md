@@ -14,7 +14,7 @@ The exchange model describes each entity and each of its fields by its name, typ
 
 ## Main entities and relationships
 
-![Main entities of the exchange model and their reference fields: Region, Work site, Sector, Team, Human resource, Skill, Resource skills, Appointment priority, Intervention group, Intervention type, Unavailability, Unavailability type, Requester, Customer / site, Contact, Project, Appointment, Appointment detail, and Completion slot, linked by their technical identifiers](../.gitbook/assets/en_integration_entities.png)
+![Main entities of the exchange model and their reference fields: area, Work site, Sector, Team, Human resource, Skill, Resource skills, Appointment priority, Intervention group, Intervention type, Unavailability, Unavailability type, Requester, Customer / site, Contact, Project, Appointment, Appointment detail, and Completion slot, linked by their technical identifiers](../.gitbook/assets/en_integration_entities.png)
 
 ## Data types
 
