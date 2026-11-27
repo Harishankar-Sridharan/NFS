@@ -63,3 +63,8 @@ According to the **Color** tooltip, color applies correctly only to items with a
    * **Maximum evening overrun to justify an overnight stay**.
 4. Complete the **Address** section. **Postcode** and **City** are required. Then select **Validate address**.
 5. Select **Save**.
+
+![New exceptional location type form with name, area, working hours and address fields (French interface)](../.gitbook/assets/fr_type-localisation-exceptionnelle-creer-01.png)
+
+*Note: This screenshot shows the French interface and will be replaced with an English capture.*
+<!-- SCREENSHOT-TODO: capture in English | fr_type-localisation-exceptionnelle-creer-01.png | New exceptional location type form with name, area, working hours and address fields -->

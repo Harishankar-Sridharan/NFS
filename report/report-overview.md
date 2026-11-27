@@ -17,6 +17,11 @@ The module has two tabs:
 
 Each tab displays its template list, with **Actions**, **Report title**, **Status**, **Creation date**, **Worksite**, **Intervention group**, and **Intervention type** columns. The **Form template** tab also displays the **Required** column. The number of templates appears below the list under **Total**.
 
+![Form template list in the Report module (French interface)](../.gitbook/assets/fr_rapport-modeles-01.png)
+
+*Note: This screenshot shows the French interface and will be replaced with an English capture.*
+<!-- SCREENSHOT-TODO: capture in English | fr_rapport-modeles-01.png | Report module, Form template tab, empty template list -->
+
 ## Create a form template
 
 1. Select the **Form template** tab.
@@ -30,6 +35,11 @@ The form editor appears in English. It includes:
 * an element list on the left for multiple choices, lists, scales, input fields, panels, and more;
 * the build area in the center, with **Add Question**;
 * the form properties panel on the right.
+
+![Form template editor with the Designer tab, element list and properties panel (French interface)](../.gitbook/assets/fr_rapport-editeur-formulaire-01.png)
+
+*Note: This screenshot shows the French interface and will be replaced with an English capture.*
+<!-- SCREENSHOT-TODO: capture in English | fr_rapport-editeur-formulaire-01.png | Form template editor (Designer tab) -->
 
 ## In this section
 

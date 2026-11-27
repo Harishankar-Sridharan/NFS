@@ -50,6 +50,11 @@ Select the **⋮** icon to the right of a resource name. The menu provides **Sch
 3. In the creation window, enter the **Type**, **Duration**, and dates. The resource is prefilled.
 4. Confirm with **OK**. Select **Cancel** to close the window without creating an unavailability.
 
+![Unavailability creation window opened from the Availabilities module (French interface)](../.gitbook/assets/fr_disponibilites-creer-indisponibilite-01.png)
+
+*Note: This screenshot shows the French interface and will be replaced with an English capture.*
+<!-- SCREENSHOT-TODO: capture in English | fr_disponibilites-creer-indisponibilite-01.png | Unavailability creation window with Type, Resource, Duration and date fields -->
+
 The fields in this window are the same as in [unavailability management](../unavailabilities/create-an-unavailability.md).
 
 ## Notes

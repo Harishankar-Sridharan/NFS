@@ -55,11 +55,21 @@ The **Optimization scheduling** page contains the following tabs:
 | **Journal**           | Search the optimization journal by **Result**, **Area**, **Name**, and **Period**                                              |
 | **Viewer**            | Viewer tab                                                                                                                     |
 
+![Service tab of optimization scheduling with service status, manual optimization options and the list of optimizations with Start buttons (French interface)](../.gitbook/assets/fr_planification-optimisation-service-01.png)
+
+*Note: This screenshot shows the French interface and will be replaced with an English capture.*
+<!-- SCREENSHOT-TODO: capture in English | fr_planification-optimisation-service-01.png | Service tab of optimization scheduling with service status, manual optimization options and the list of optimizations with Start buttons -->
+
 In the **Service** tab, the **Possible manual optimizations** area offers **Filter resources**, **Choose a new interval**, **Choose a new duration**, and **Choose the heuristic** before starting an optimization with **Start**.
 
 ### Create a scheduled optimization
 
 The **Optimization** tab lists scheduled optimizations with their **Name** and **Area**.
+
+![Optimization tab of optimization scheduling listing scheduled optimizations with Delete and Create an optimization buttons (French interface)](../.gitbook/assets/fr_planification-optimisation-liste-01.png)
+
+*Note: This screenshot shows the French interface and will be replaced with an English capture.*
+<!-- SCREENSHOT-TODO: capture in English | fr_planification-optimisation-liste-01.png | Optimization tab of optimization scheduling listing scheduled optimizations with Delete and Create an optimization buttons -->
 
 1. In the **Optimization** tab, select **Create an optimization**, or select an optimization from the list.
 2. Enter the **Name**, **Area**, **Worksite**, and **Optimization parameters** profile.
@@ -70,6 +80,11 @@ The **Optimization** tab lists scheduled optimizations with their **Name** and *
 5. Set the options: optimization engine, **Active**, **Optimization type** (**Fast** or **Total**), **Simulation**, **Generate recurring appointments before optimization**, **Generate overnight stays before optimization**, **Move visits as early as possible**, **Use sales periods**.
 6. Add a **Trigger event** and, if needed, an **Activation period**.
 7. Select **Save**.
+
+![Scheduled optimization record with name, area, worksite, parameters profile, optimization period and duration (French interface)](../.gitbook/assets/fr_optimisation-fiche-01.png)
+
+*Note: This screenshot shows the French interface and will be replaced with an English capture.*
+<!-- SCREENSHOT-TODO: capture in English | fr_optimisation-fiche-01.png | Scheduled optimization record with name, area, worksite, parameters profile, optimization period and duration -->
 
 According to the tooltips:
 

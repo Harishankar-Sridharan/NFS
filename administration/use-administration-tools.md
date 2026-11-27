@@ -54,6 +54,11 @@ These actions affect the entire application. Use them only at support's request.
 
 The **Mapping settings** page has **General**, **Geocoding**, **Routing**, and **Mapping** tabs. The **General** tab contains **Plate**, **SRS**, and **Coordinate source**. Select **Save** after changing settings.
 
+![Mapping settings page, General tab, with the Plate, SRS, and Coordinate source fields (French interface)](../.gitbook/assets/fr_services-cartographiques-01.png)
+
+*Note: This screenshot shows the French interface and will be replaced with an English capture.*
+<!-- SCREENSHOT-TODO: capture in English | fr_services-cartographiques-01.png | Mapping settings page, General tab (Plate, SRS, Coordinate source) with the Save button -->
+
 ## Other tools
 
 * **Check server status** displays a test report for the services used by the application.

@@ -48,6 +48,11 @@ Nomadia Field Service can automatically produce an appointment report in PDF for
 3. Select the folder icon (**Select a file**) and choose your Word file.
 4. Select **Add** to upload the file.
 
+![New report template, Template tab with the name field and file selection (French interface)](../.gitbook/assets/fr_modele-rapport-nouveau-01.png)
+
+*Note: This screenshot shows the French interface and will be replaced with an English capture.*
+<!-- SCREENSHOT-TODO: capture in English | fr_modele-rapport-nouveau-01.png | New report template screen, Template tab -->
+
 * **Download** retrieves the template Word file.
 * The trash icon (**Deselect a file**) removes the selected file.
 * **Cancel** leaves the screen without creating the template.

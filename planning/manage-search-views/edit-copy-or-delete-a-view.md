@@ -19,12 +19,22 @@ You can also select **Edit MySearch** from a view’s results list. This require
 | **Delete**    | Not available.                                                                         | **Delete** removes the view **immediately, without confirmation**.         |
 | **Home page** | Select the checkbox, then select **Save changes** at the top of the page.              | Select the checkbox, then select **Save changes** at the top of the page.  |
 
+![User tab with the Edit, Copy, and Delete buttons of a view (French interface)](../../.gitbook/assets/fr_gestionnaire-vues-utilisateur-01.png)
+
+*Note: This screenshot shows the French interface and will be replaced with an English capture.*
+<!-- SCREENSHOT-TODO: capture in English | fr_gestionnaire-vues-utilisateur-01.png | User tab of View managers with the Edit, Copy and Delete buttons of a view -->
+
 ## Edit a view
 
 1. Select the view’s pencil icon, or select **Edit MySearch** from its results list.
 2. The wizard opens with the view name in its title and the saved settings.
 3. Update the required steps. When editing, **Save changes** is available on every step.
 4. Select **Save changes**, then close the window.
+
+![Wizard opened in edit mode on an existing view (French interface)](../../.gitbook/assets/fr_assistant-modification-01.png)
+
+*Note: This screenshot shows the French interface and will be replaced with an English capture.*
+<!-- SCREENSHOT-TODO: capture in English | fr_assistant-modification-01.png | Edit MySearch wizard opened on an existing view -->
 
 For details about each step, see [Configure a view with the wizard](configure-a-view-with-the-wizard.md).
 

@@ -53,6 +53,11 @@ The **View managers** menu appears only with permission `1445` or `1446`. Only u
 3. Scroll to the bottom of the menu and select **View managers**.
 4. Choose the relevant module and entry.
 
+![View managers entry at the bottom of the Planning menu (French interface)](../../.gitbook/assets/fr_gestionnaire-vues-menu-01.png)
+
+*Note: This screenshot shows the French interface and will be replaced with an English capture.*
+<!-- SCREENSHOT-TODO: capture in English | fr_gestionnaire-vues-menu-01.png | Bottom of the Planning menu showing the View managers entry -->
+
 The page opens on the tab that matches your permissions.
 
 ### Available tabs
@@ -64,8 +69,29 @@ The page opens on the tab that matches your permissions.
 | **Unavailabilities** | Unavailability MySearch lists.                       | `1445`     | MySearch 1 to 5  |
 | **Projects**         | Project views.                                       | `1445`     | —                |
 
+![General searches tab of the view manager listing MySearch 1 to 15 with the Home page column (French interface)](../../.gitbook/assets/fr_gestionnaire-vues-01.png)
+
+*Note: This screenshot shows the French interface and will be replaced with an English capture.*
+<!-- SCREENSHOT-TODO: capture in English | fr_gestionnaire-vues-01.png | View manager, General searches tab, with MySearch 1 to 15 and the Home page column -->
+
 The **General searches** tab is the one that opens by default (permission `1445`). Below the 15 MySearch lists, it also lists **Appointment alerts** and the status searches (**Requested appointments**, **Search scheduled appointments**, **Accepted appointments**, and so on). You can edit these searches with the pencil icon, but their **Home page** checkbox cannot be changed.
+
 <!-- REVIEW: labels **Appointment alerts**, **Requested appointments**, **Search scheduled appointments**, **Accepted appointments** translated from FR -->
+
+![Bottom of the General searches tab with the alerts and status searches (French interface)](../../.gitbook/assets/fr_gestionnaire-vues-02.png)
+
+*Note: This screenshot shows the French interface and will be replaced with an English capture.*
+<!-- SCREENSHOT-TODO: capture in English | fr_gestionnaire-vues-02.png | Bottom of the General searches tab with appointment alerts and status searches -->
+
+![Unavailabilities tab with MySearch 1 to 5 for unavailabilities (French interface)](../../.gitbook/assets/fr_gestionnaire-vues-indisponibilites-01.png)
+
+*Note: This screenshot shows the French interface and will be replaced with an English capture.*
+<!-- SCREENSHOT-TODO: capture in English | fr_gestionnaire-vues-indisponibilites-01.png | Unavailabilities tab of the view manager with unavailability MySearch 1 to 5 -->
+
+![Projects tab with the project searches (French interface)](../../.gitbook/assets/fr_gestionnaire-vues-projets-01.png)
+
+*Note: This screenshot shows the French interface and will be replaced with an English capture.*
+<!-- SCREENSHOT-TODO: capture in English | fr_gestionnaire-vues-projets-01.png | Projects tab of the view manager with the project searches -->
 
 ### Edit a view directly from a results list
 
@@ -78,6 +104,11 @@ Each view selected in the **Home page** column appears as a card with a counter 
 1. Select the relevant tab.
 2. Select or clear the **Home page** column for each view.
 3. Select **Save changes**, at the top right of the page.
+
+![Planning home screen with a user view card and the MySearch counters (French interface)](../../.gitbook/assets/fr_accueil-compteur-01.png)
+
+*Note: This screenshot shows the French interface and will be replaced with an English capture.*
+<!-- SCREENSHOT-TODO: capture in English | fr_accueil-compteur-01.png | Planning home screen showing a user view card and the MySearch counter cards -->
 
 ### Related pages
 

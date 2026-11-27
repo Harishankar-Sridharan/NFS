@@ -7,7 +7,7 @@ description: Manage domains, areas, work sites, sectors and on-call sectors.
 Geographic organization structures application data:
 
 * a **domain** groups areas;
-* a **Area** is the assignment area for resources, teams and configuration data;
+* an **Area** is the assignment area for resources, teams and configuration data;
 * a **work site** is a shared workplace for several resources, such as an agency, depot or store;
 * a **sector** and an **on-call sector** divide activity, for example by city.
 
@@ -32,7 +32,7 @@ Select one or more areas. Use **>** and **<** to move the selection, or **>>** a
 
 ![Domain record](../.gitbook/assets/en_domain.png)
 
-## area
+## Area
 
 The list displays each area's **Name**, **Domain** and **Description**. The record contains these tabs:
 
@@ -46,11 +46,11 @@ The list displays each area's **Name**, **Domain** and **Description**. The reco
 | **Work sites**  | Area work sites                                                                                                            |
 | **Resources**   | Area resources                                                                                                             |
 
-![area Information tab](../.gitbook/assets/en_region_info.png)
+![Area Information tab](../.gitbook/assets/en_region_info.png)
 
 In the **Teams** tab, select **Add** to assign a team. Select a team in the **Delete** column to remove it.
 
-![area Teams tab](../.gitbook/assets/en_region_teams.png)
+![Area Teams tab](../.gitbook/assets/en_region_teams.png)
 
 ## Work site
 
@@ -82,9 +82,19 @@ The **Customers** tab lists customers assigned to the work site. The **Stock** t
 3. Optionally complete **Abbreviation**, **Color**, **Parent work site**, **Resource type**, **Week template** and **Description**.
 4. Select **Save**.
 
+![Sector creation form with the Information tab (French interface)](../.gitbook/assets/fr_secteur-creer-01.png)
+
+*Note: This screenshot shows the French interface and will be replaced with an English capture.*
+<!-- SCREENSHOT-TODO: capture in English | fr_secteur-creer-01.png | New sector form, Information tab -->
+
 After saving, the record displays **Information**, **Contact**, **Preferences**, **Address**, **Cities**, **Resources** and **Customers** tabs.
 
 In the **Cities** tab, enter **City**, **Government code**, **Postcode** and **Country**. Select **Validate address**, then **Add**. The **cities belong only to this sector** checkbox appears beneath the list.
+
+![Cities tab of a sector (French interface)](../.gitbook/assets/fr_secteur-villes-01.png)
+
+*Note: This screenshot shows the French interface and will be replaced with an English capture.*
+<!-- SCREENSHOT-TODO: capture in English | fr_secteur-villes-01.png | Sector record, Cities tab -->
 
 ## On-call sector
 
