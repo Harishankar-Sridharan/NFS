@@ -34,7 +34,7 @@ The region determines the scope of the data displayed: field workers, customers,
 2. In the window that opens, select the region in **Choose an area**.
 3. Select **OK**.
 
-<!-- SCREENSHOT: en_change_region.png | the region change window opened from the bottom bar (Choose an area list) -->
+![Change area window opened from the status bar, with the Choose a domain and Choose an area lists](../.gitbook/assets/en_change_region.png)
 
 ### Find the region of a customer, an appointment, or a field worker
 
@@ -48,7 +48,7 @@ The region determines the scope of the data displayed: field workers, customers,
    * **Enter resource reference**.
 3. Select **OK**.
 
-<!-- SCREENSHOT: en_change_region_advanced.png | the region change window with Advanced settings turned on and the five search fields -->
+![Change area window with Advanced settings turned on and the five search fields](../.gitbook/assets/en_change_region_advanced.png)
 
 <!-- REVIEW: the labels Choose an area, Advanced settings and the five Enter ... fields come from the application's English strings. The application names the region "Area" (status bar "Area:", list "Choose an area"), whereas this guide says "region" elsewhere: confirm the terminology. -->
 
