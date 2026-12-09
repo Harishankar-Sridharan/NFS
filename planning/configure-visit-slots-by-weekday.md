@@ -69,11 +69,6 @@ The sources are not combined: as soon as the appointment has its own slots, the 
 
 ![Opening hours by day window in continuous day mode, with Monday from 08:00 to 12:00 and Thursday from 14:00 to 17:00](../.gitbook/assets/en_visit-slots-whole-day.png)
 
-![Copy Monday to bubble with the day markers and the Mon-Fri, All and None shortcuts (French interface)](../.gitbook/assets/fr_creneaux-passage-copier-01.png)
-
-*Note: This screenshot shows the French interface and will be replaced with an English capture.*
-<!-- SCREENSHOT-TODO: capture in English | fr_creneaux-passage-copier-01.png | Copy to other days bubble with day markers and Mon-Fri, All, None shortcuts -->
-
 In **Morning / afternoon** mode, empty break fields display **no break**.
 
 ![Opening hours by day window in morning / afternoon mode, with Monday from 08:00 to 10:00 then from 10:30 to 12:00](../.gitbook/assets/en_visit-slots-morning-afternoon.png)
@@ -89,11 +84,6 @@ A message appears under the day concerned when the entry is incomplete or incons
 | The start time must be before the end time           | The end time is before the start time.               |
 | The morning must end before the afternoon starts     | In **Morning / afternoon** mode, the two ranges overlap. |
 
-![Input check message stating that the start time must be before the end time, displayed under Thursday (French interface)](../.gitbook/assets/fr_creneaux-passage-controle-saisie-01.png)
-
-*Note: This screenshot shows the French interface and will be replaced with an English capture.*
-<!-- SCREENSHOT-TODO: capture in English | fr_creneaux-passage-controle-saisie-01.png | Input check message under Thursday: start time must be before end time -->
-
 ### Other actions in the window
 
 * **Undo** cancels the last change.
@@ -103,11 +93,6 @@ A message appears under the day concerned when the entry is incomplete or incons
 ## View the slots
 
 In the edit form, hover over the summary of the **Customer availability** field to display the day-by-day detail. Days without a slot show **Closed**.
-
-![Tooltip of the Customer availability field with the hours from Monday to Sunday (French interface)](../.gitbook/assets/fr_creneaux-passage-resume-01.png)
-
-*Note: This screenshot shows the French interface and will be replaced with an English capture.*
-<!-- SCREENSHOT-TODO: capture in English | fr_creneaux-passage-resume-01.png | Customer availability tooltip showing the day-by-day hours -->
 
 
 In the appointment record, the **Opening hours by day** section shows the slots of each day. When the section is closed, a summary appears next to its title.
