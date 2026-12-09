@@ -43,9 +43,8 @@ The more target resources and the longer the period, the more likely the engine 
 1. Add the appointments to the selection list from a results list, the map, or the schedule.
 2. Open `Planning > Appointments menu > Selected appointment list`.
 3. Run the **Plan several appointments** action.
-4. In the **Plan several appointments** window, choose the **Type**, the period (**Start**, **End**), and the field workers under **Choose the resources**, by **Team**, **Worksite**, or **Mobile resource**.
-5. If needed, select **Allow planning appointments only on their required resources**.
-6. Select **Schedule**.
+4. In the **Plan several appointments** window, choose the period (**Start**, **End**), and the field workers under **Choose the resources**, by **Team**, **Worksite**, or **Mobile resource**.
+5. Confirm.
 
 The list of selected appointments also lets you reassign resources to the selected appointments (**Required**, **Preferred**, or **Undesirable** resource). This action applies only to appointments with the **Requested** status.
 

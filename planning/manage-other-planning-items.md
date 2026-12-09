@@ -40,8 +40,6 @@ To find existing temporary jobs, filter by **Mobile resource**, **Job**, and per
 
 ![Temporary jobs page with the search filters, Add a job button, and results table](../.gitbook/assets/en_planning_temporary_jobs.png)
 
-To remove temporary jobs, select them in the **Selection** column, then select **Delete**.
-
 ## Assign a sector to a field worker
 
 The **Resource assignment to sectors** page temporarily assigns an additional sector to a field worker, or another sector to replace the field worker's own.
@@ -57,10 +55,8 @@ The **Resource assignment to sectors** page temporarily assigns an additional se
 An agenda marker is a timestamped reference point in the planning, for example a phone call or a promised appointment. It does not need an address and can overlap other items.
 
 1. Open **Agenda marker**, or select **Place a marker** in an appointment record.
-2. Choose the field worker, the **Type** (**Appointment commitment**, **Call**, **Day start**, or **Day end**), the date, and the time.
+2. Choose the field worker, the **Type** (for example **Call**, **Day start**, **Day end**, or **Appointment commitment**), the date, and the time.
 3. Save.
-
-To find markers, filter by **Mobile resource**, **Worksite**, **Type**, and period, then select **Search**.
 
 ![Agenda markers page with the Mobile resource, Worksite, Type, from, and to filters](../.gitbook/assets/en_planning_agenda_markers.png)
 

@@ -22,7 +22,6 @@ The map, at the top right of the Planning module, displays the appointments, wor
 1. Select the **Configuration** button of the map.
 2. Select the items to display:
    * **Display the appointments**: you can filter by **Type** (the intervention type) and by period (**from**, **to**);
-   * **Display the customers**: you can filter by **Type** and **Kind**;
    * **Display the sectors**: the sectors whose municipalities are entered in their record appear on the map.
 <!-- REVIEW: "Display the sectors" translated from "Afficher les secteurs"; the existing REVIEW note says this option is not offered in the test environment -->
 

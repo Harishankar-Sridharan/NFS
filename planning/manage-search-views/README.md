@@ -37,13 +37,13 @@ The following permissions control access to view management. They are in the **C
 | Permission       | Description                                                     | Access                                                                             |
 | ---------------- | --------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
 | `1445`           | Allows editing application view customizations.                 | **General searches**, **Unavailabilities**, and **Projects**. Administrator views. |
-| `1446`           | Allows creating, editing, and viewing user view customizations. | **User** tab. Personal views.                                                      |
+| `1446`           | Allows creating, editing, and viewing user view customizations. | **User** tab. Create your personal views and see them in the menu.                                                      |
 | `1433`           | Allows editing view customizations.                             | Displays **Edit MySearch**.                                                        |
 | `1330` to `1344` | Access to appointment MySearch lists.                           | Appointment MySearch lists. View MySearch N (1 to 15) in the menu. One permission per MySearch. |
 | `1352` to `1356` | Access to unavailability MySearch lists.                        | Unavailability MySearch lists (1 to 5). Same principle, one permission per MySearch. |
 
 {% hint style="info" %}
-The **View managers** menu appears only with permission `1445` or `1446`. Only users with permission `1446` can access the **User** tab. A user who has only permission `1446` sees only the **User** tab.
+The **View managers** menu appears only with permission `1445` or `1446`. A user who has only permission `1446` sees only the **User** tab.
 {% endhint %}
 
 ### Access the view manager
@@ -51,7 +51,6 @@ The **View managers** menu appears only with permission `1445` or `1446`. Only u
 1. Go to **Planning**.
 2. Open the **Planning** menu.
 3. Scroll to the bottom of the menu and select **View managers**.
-4. Choose the relevant module and entry.
 
 ![View managers entry at the bottom of the Planning menu](../../.gitbook/assets/en_view-manager-menu.png)
 

@@ -21,7 +21,7 @@ At the top of the record, the menu offers **Save**, **Search for a customer**, *
 | **Contacts**    | List of contacts and the **New contact (to be saved)** form                                              |
 | **Project**     | Recurring visits to generate for the customer, with the **Add a project** button                         |
 | **Assignments** | The customer's work site and field-worker preferences                                                    |
-| **Schedule**    | Opening hours by day (morning and afternoon) and **Closure periods**                                     |
+| **Schedule**    | Opening hours by day (morning and evening) and **Closure periods**                                     |
 | **Preferences** | Additional fields and linked documents                                                                   |
 
 ### Details tab

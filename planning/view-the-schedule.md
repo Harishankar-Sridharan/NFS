@@ -56,10 +56,8 @@ Select the **⋮** icon to the right of a field worker's name. The menu offers:
 * **Optimize the day**;
 * **Schedule of the week**;
 * **Waybill**;
-* **Resource info**;
-* **Change the color of resource**.
-
-Some entries depend on your rights and configuration, for example **Display locked days**.
+* **Display locked days**;
+* **Resource info**.
 <!-- REVIEW: the menu entries were verified in the application (Planning schedule, Planning module). Display locked days comes from the French topic and was not displayed for the test profile. The entry names differ from the previous version of this page (Add to basket, Reoptimize the week, Weekly schedule, Route sheet, Resource mini-card). -->
 
 ![Field worker menu in the schedule](../.gitbook/assets/en_schedule_worker_menu.png)

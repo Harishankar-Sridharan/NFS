@@ -21,7 +21,7 @@ An exceptional location is a temporary start or end location for a field worker'
 
 1. Select **New**.
 2. Choose the field worker.
-3. Enter the address and validate it. For an overnight stay, you can choose a hotel recorded in **Hotel locations**. For more information, see [Manage other planning items](../planning/manage-other-planning-items.md).
+3. Enter the address and validate it. For an overnight stay, you can choose a hotel recorded in **Hotel locations**.
 4. Enter the period: start date and time of day, end date and time of day.
 5. If needed, enter an unusual start or end of day time.
 6. Create the location with the **Confirmed** or **To be confirmed** status.
@@ -35,7 +35,6 @@ An exceptional location that is **To be confirmed** can be changed by optimizati
 {% endhint %}
 
 * Exceptional locations are displayed in the field workers' schedule. See the legend for their color (**Exceptional location** and **Confirmed exceptional location**).
-* To configure the types of exceptional location, see [Configure unavailability and exceptional location types](../administration/configure-unavailability-and-exceptional-location-types.md).
 
 <!-- REVIEW: the filters and the Confirmed and To be confirmed status values were verified in the application. The New button is not displayed for the test profile, so the creation steps, the Suggest exceptional locations button, and the legend labels are translated from the French topic and were not verified. -->
 

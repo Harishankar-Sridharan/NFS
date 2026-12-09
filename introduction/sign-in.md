@@ -39,8 +39,6 @@ If your administrator asks you to renew your password, the change page appears d
 
 ## Sign in with single sign-on
 
-If your organization uses single sign-on, select **Sign in with SAML**.
-
 With single sign-on (SSO), you sign in with your company account, without a separate Nomadia Field Service password.
 
 1. On the sign-in page, select the button of your identity provider, for example **Sign in with SAML**.

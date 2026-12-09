@@ -16,7 +16,7 @@ Customers, appointments, resources, work sites, unavailabilities, and other loca
 | --------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
 | **Address**                 | Street number and street name.                                                                                            |
 | **Additional address info** | Practical information about the place, such as building, floor, or access code. This field is not used for geocoding.     |
-| **Postcode** and **City**   | Town of the address. Both are required.                                                                                   |
+| **Postcode** and **City**   | Town of the address.                                                                                   |
 | **Country**                 | Country of the address.                                                                                                   |
 | **Initial entry** (or **Initial address**) | Text you entered before validating the address. This field is read-only.                                   |
 | **X, Y coordinates**        | Position calculated on the map.                                                                                           |

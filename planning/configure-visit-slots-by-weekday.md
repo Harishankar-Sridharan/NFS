@@ -147,8 +147,6 @@ Filter on `openingHours` to display the settings concerned.
 
 ![openingHours_isByDefaultOpened and openingHours_whenClosedShowSummaryInfo settings of page.callcenter.appointment.sheet.fieldGroups](../.gitbook/assets/en_visit-slots-accordion-setting.png)
 
-For more information, see [Customize the application](../administration/customize-the-application.md).
-
 ## Notes
 
 * The appointment's daily slot (daily start and end times) still applies in addition to the slots by day: the optimization uses the part common to both.

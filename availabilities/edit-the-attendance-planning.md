@@ -52,6 +52,4 @@ With the corresponding right, the **Customer** view displays the customers' sche
 Changes made in the Availabilities module apply directly to the schedules used by scheduling and optimization.
 {% endhint %}
 
-* To view the schedule and add an unavailability from a hover window, see [Availabilities](availability.md).
-
 <!-- REVIEW: the Repeat selection, Cancel selection, Delete selection, Export schedule, Print schedule, Browse services, and Reports labels were verified in the application (tooltips). This topic has no screenshot of the drag-and-drop or of the creation window, because dragging would change data in the test environment. The Customer view and the "You are not authorized to perform this action." message are translated from the French topic and were not verified. The module is named Attendance in the test environment's application launcher. -->

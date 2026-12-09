@@ -28,7 +28,7 @@ This function searches for items located near an address: work sites, vehicles, 
 
 1. Open `Planning > Location menu > Compute a route`.
 2. Enter and validate the **Departure** address, then the **Arrival** address.
-3. Enter the **Start date and time** or the **Arrival date and time**, and choose the **Vehicle profile** if needed.
+3. Enter the **Date**.
 4. Select **Compute a route**.
 
 Select **Re-init** to clear the form.
@@ -41,14 +41,12 @@ Select **Re-init** to clear the form.
 2. Enter and validate the address.
 3. Select **Convert**. The **Latitude / Longitude** field displays the result.
 
-Select **Re-init** to clear the form.
-
 ## Track geolocated vehicles
 
 The `Planning > Location menu > Vehicles tracking` entry opens the **Positions and status of geolocalized vehicles** page.
 
 * Filter the list by **Worksite**.
-* Select **Automatic refresh (every 100s)** to update the positions regularly.
+* Select **Automatic refresh** to update the positions regularly.
 
 ## Run a predefined export
 
