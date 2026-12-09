@@ -16,7 +16,7 @@ Loading follows the steps below. If an error occurs, Circulation stays stopped a
 A Circulation that is not started runs no exchange at all: no import, no export, no notification. Check the loading report after every restart and every import.
 {% endhint %}
 
-When the file cannot be loaded, the **Update** tab of the **Circulation file** page displays **Importing file error...** followed by the error message, for example "Circulation not started because an XML integrity error was detected".
+When Circulation did not start, a **Circulation file** box listing the errors is displayed on the Administration home page (**About Nomadia Field Service**).
 
 ![Update tab of the Circulation file page showing the "Importing file error..." message and the error "Circulation not started" because of an XML integrity error](../.gitbook/assets/en_circulation-not-started.png)
 
@@ -46,7 +46,6 @@ The import replaces the current configuration with a new file.
 
 The import is a full replacement, not an addition: all flows must be present in the imported file. During the import, the running Circulation is stopped, whatever the result.
 
-<!-- REVIEW: the messages "Update completed" and "Error while importing the files!" are translated from French; check the exact English wording in the application. -->
 
 ## Loading report messages
 
@@ -61,6 +60,5 @@ The import is a full replacement, not an addition: all flows must be present in 
 | Unable to initialize the URLOutputMedium … with the path … | Incorrect output URL, or the remote server is unreachable at loading time. |
 | Unknown field worker type / Unknown selector '…' in the switch '…' | Incorrect `resource-type` or `selector` value (see [Triggers and switches](triggers-and-switches.md)). |
 
-<!-- REVIEW: the loading report messages are translated from the French application messages; check the exact English wording against the application. -->
 
 [Previous: Prerequisites and access](prerequisites-and-access.md) | [Next: Monitor and control Circulation](monitor-and-control-circulation.md)

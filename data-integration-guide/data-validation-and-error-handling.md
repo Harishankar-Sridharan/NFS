@@ -20,7 +20,6 @@ description: Checks performed at import, error codes, and the import report.
 | Appointment status change | Row | Change refused or converted (see [Integrate appointments](integrate-appointments.md)). |
 
 Reminder: a rejected row is recorded and the import continues
-<!-- REVIEW: this sentence is incomplete in the French source (no final period or continuation); translated as is -->
 
 ## Import error codes
 

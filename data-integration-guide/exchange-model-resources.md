@@ -174,7 +174,6 @@ Definition of a resource (field worker, user, etc.)
 | DEPOTBUSINESSLOCATIONID | Ref. |  | I/E | BusinessLocation | *Description not provided in the model.* | DEPOT |
 | DAY1DEPOTBUSINESSLOCATIONID … DAY7DEPOTBUSINESSLOCATIONID | Ref. |  | I/E | BusinessLocation | (series of 7 fields) |  |
 
-<!-- REVIEW: in MAXWORKINGHOURBYDAY1 … MAXWORKINGHOURBYDAY7 the French source reads "par monday" (untranslated English word); translated here as "per monday", probably meant "per day (1 = Monday … 7 = Sunday)". -->
 
 ## Subcontractor (SubContractor)
 
@@ -215,7 +214,6 @@ Definition of the supplier entity
 | CONTACTFAX | String |  | I/E |  | Fax number of the main contact of this supplier |  |
 | FUNCTIONID | Ref. |  | I/E | ResourceFunction | Job type of the supplier |  |
 
-<!-- REVIEW: in SubContractor, the ADDRESS description says "Adresse e-mail du fournisseur (rue + numéro)" (email address) although the field is the street address; CONTACTFIRSTNAME has the same description as CONTACTLASTNAME. Both kept as in the French source. -->
 
 ## Resource type (ResourceType)
 
@@ -421,7 +419,6 @@ Assignment of priorities per intervention type group and per job type group
 | PRIORITYBATCHOPTIM | Integer | Yes | I |  | Value to assign in automatic placement of the appointment (0 to 100. 0 | 100 |
 | ACTION | String |  | I |  | Action verb to delete the record (DELETE) |  |
 
-<!-- REVIEW: in the priority entities above (ResourcetypePriority through FunctionGroupPriority), the PRIORITYBATCHOPTIM description is truncated in the French source ("(0 à 100. 0"); kept as is. The same source has two sections titled "Priorité du type d'intervenant"-style names that differ only slightly (ResourcetypePriority and FunctionPriority); both translated as "Resource type priority". -->
 
 ## Field worker skills (ResourceQualification)
 
@@ -569,7 +566,6 @@ Definition of the skills of resources
 | DATETIME1 … DATETIME5 | Date-time |  | I/E |  | Free data field of type Date/Time (same date as DATE1) (series of 5 fields) | 2012/01/16 08:00 |
 | OPTIONALRESOURCEJOBPROFILEID | String |  | I/E |  | Identifier of the field worker job profile assignment. This identifier is optional. In general, the job profile is unique for a given day. Identifying the assignment can be useful when overlaps are tolerated, for example when mergemode is 1 (best) | TECH\_001\_RESTYPE\_001\_01\_01\_2016 |
 
-<!-- REVIEW: in ResourceJobProfile, the entity description ("Definition of the skills of resources") and the STARTDATE/ENDDATE descriptions ("has this skill") look copied from ResourceQualification; the MERGEMODE description lacks a verb in the French source ("le profil temporaire celui habituel", translated literally as "the temporary profile the usual one"); the French date format placeholder JJ/MM/AAAA is rendered as DD/MM/YYYY. -->
 
 ## Crew (Crew)
 
@@ -594,7 +590,6 @@ Definition of the crew entity
 | ACTIVE | Boolean |  | I/E | HumanResource | Activation (1,"O",true) / Deactivation of the site/customer (0,"N",false) | 1 ; default: 1 |
 | ACTION | String |  | I/E |  | Action verb to delete the record | DELETE |
 
-<!-- REVIEW: in Crew, the STARTDATE example "2012/08/0" is incomplete in the French source and kept as is; the ACTIVE field lists a reference (HumanResource) that looks unintended. -->
 
 ## User perimeter (UserPerimeter)
 

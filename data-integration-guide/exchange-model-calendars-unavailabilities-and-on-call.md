@@ -37,7 +37,6 @@ Definition of day templates. WARNING: the default template "STDWORKDAY" is the t
 | EVENINGBUSINESSLOCATIONID | Ref. |  | I/E | BusinessLocation | *Description not provided in the model.* | ELOC1 |
 | DEPOTBUSINESSLOCATIONID | Ref. |  | I/E | BusinessLocation | *Description not provided in the model.* | DEPOT1 |
 
-<!-- REVIEW: the source gives the same description for WORKDAYTYPEID and WORKDAYTYPENAME (identifier of the day template); WORKDAYTYPENAME is probably the name. -->
 
 ## Workweek type (WorkWeekType)
 
@@ -96,7 +95,6 @@ Application of specific workday templates for a resource (outside the standard w
 | EVENINGBUSINESSLOCATIONID | Ref. |  | E | BusinessLocation | *Description not provided in the model.* | DEPOT1 |
 | DEPOTBUSINESSLOCATIONID | Ref. |  | E | BusinessLocation | *Description not provided in the model.* | DEPOT1 |
 
-<!-- REVIEW: the source writes WORDKDAYTYPEID (typo for WORKDAYTYPEID) in several descriptions; kept as is. -->
 
 ## Field worker workweek (ResourceWorkWeek)
 
@@ -167,7 +165,6 @@ Definition of unavailability types.
 | ISLUNCHBREAKOVERLAPDETECTED | Boolean |  | I/E |  | *Description not provided in the model.* |  |
 | ISIGNOREDBYOPTIMIZATIONBEFOREVALIDATION | Boolean |  | I/E |  | *Description not provided in the model.* |  |
 
-<!-- REVIEW: the source describes MIN_DURATION as "Durée maximale" (maximum duration), the same as MAX_DURATION; kept as is. AREAID is described as "Région d'appartenance de ce véhicule" (area this vehicle belongs to); kept as is. -->
 
 ## Unavailability (Unavailability)
 
@@ -219,7 +216,6 @@ Declaration of a specific unavailability.
 | DEPRECATEDID | Ref. |  | I | Unavailability | Used to replace one unavailability reference with another (when a key changes in the external reference data) | UV\_001 |
 | SECTORID | Ref. |  | I | Sector | Sector identifier (used when the default location of this unavailability type is 4 (4: at the center of the sector) | SEC\_001 |
 
-<!-- REVIEW: the STATUS example in the source is an unclosed brace ("{ 0=INCONNUE ,10 = ANNULÉE,21 = DEMANDÉE, 29=ACCEPTÉE;"); status labels translated, punctuation kept. The SECTORID description has an unclosed parenthesis in the source. -->
 
 ## Express unavailability (ExpressUnavailability)
 
@@ -238,7 +234,6 @@ Express unavailability.
 | ACTION | Boolean |  | I |  | Action verb to delete the record (DELETE) |  |
 | ACTIVE | Boolean |  | I |  | Activation (1,"O",true) / Deactivation of the unavailability (0,"N",false) | 1; default: 1 |
 
-<!-- REVIEW: in the source, DATETIME is described as the end time of the unavailability while TIME is the start time; TIMEEXTENT and ACTION are typed Boolean although they take text values. Kept as is. -->
 
 ## Exceptional location type (ExceptLocationType)
 
@@ -322,7 +317,6 @@ Definition of exceptional locations (exceptional place and/or time). This is a p
 | MAXOVERRUNMORNINGOVERNIGHT | Duration |  | I/E |  | Maximum morning overrun to justify an overnight stay | 00:45 |
 | MAXOVERRUNEVENINGOVERNIGHT | Duration |  | I/E |  | Maximum evening overrun to justify an overnight stay | 00:45 |
 
-<!-- REVIEW: the source describes ENDS_EVENING as "if the exceptional location starts in the evening"; kept as is. -->
 
 ## Locked day (AgendaControlledDate)
 
@@ -539,7 +533,6 @@ Definition of establishments (hotels).
 | AREAID | Ref. |  | I/E | Area | *Description not provided in the model.* | REG\_001 |
 | WORKSITEID | Ref. |  | I/E | Worksite | *Description not provided in the model.* | WS001 |
 
-<!-- REVIEW: the source describes CONTACTFIRSTNAME with the same text as CONTACTLASTNAME ("Nom du contact principal"); kept as is. -->
 
 ## Depot (DepotBusinessLocation)
 

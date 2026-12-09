@@ -24,7 +24,6 @@ Each page has filters, usually **Mobile resource** and a period (**from**, **to*
 | **Equipment assignments**    | Assign equipment to a resource                           |
 | **Sector management**        | Open or close a sector, day by day                       |
 
-<!-- REVIEW: "View customers" is a new UI label translated from "Visualiser les clients" -->
 
 ## Assign a temporary job
 
@@ -77,7 +76,6 @@ A locked day protects a field worker's day against optimization.
 | **Forced** | The day is locked.                                                        |
 
 To unlock days, select them in the list, then use the unlock action (**Unlock selected days**).
-<!-- REVIEW: button label translated from "Déverrouiller les journées sélectionnés" -->
 
 In the schedule, the **⋮** menu of a field worker offers **Display locked days**.
 
@@ -93,6 +91,4 @@ The **Sectors management** page displays, for each sector and each day of the pe
 
 1. Filter the period (**from**, **to**) and, if needed, the **Sector**, then select **Search**.
 2. Select a day's cell to change the sector's status (tooltips **Sector open** / **Click to close this sector**).
-<!-- REVIEW: tooltip labels translated from "Secteur ouvert" / "Cliquez pour fermer ce secteur" -->
 
-<!-- REVIEW: the Assign a sector button and the agenda marker types were verified in the application. The following are translated from the French topic and were not verified: Place a marker (in an appointment record), the Locked day entry and its Closed, Sealed, and Forced states, Lock a day, the unlock action, and the sector cell tooltips. The Locked day entry is not displayed in the test environment's menu, and the Agenda marker page has no creation button for the test profile. -->

@@ -14,7 +14,6 @@ Nomadia Field Service selects the resources able to perform an appointment based
 | Customer preferences | `REQUIREDRESOURCES`, `WISHEDRESOURCES`, `REFUSEDRESOURCES` fields of the customer, the requester, the project, and the appointment | Required, preferred, or refused resources. |
 | Secondary sites and sectors | `ResourceWorksite`, `ResourceDutySector` | A resource can work at sites other than its main site, optionally over a period. |
 
-<!-- REVIEW: the French text says "three mechanisms" but the table lists five rows; kept as is -->
 
 | Field | Type | Required | Reference | Description | Example / default |
 | --- | --- | --- | --- | --- | --- |
@@ -24,7 +23,6 @@ Nomadia Field Service selects the resources able to perform an appointment based
 | `AREAID` | Ref. | No | Area | Area this authorization belongs to | e.g. REG_001 |
 | `ACTIVE` | Boolean | No |  | Activation (1,"O",true) / deactivation of the site/customer (0,"N",false) | e.g. 1 · default 1 |
 
-<!-- REVIEW: AREAID and ACTIVE descriptions in the French source refer to "authorization" and "site/customer" although the table describes a skill (Qualification); kept as is -->
 
 | Field | Type | Required | Reference | Description | Example / default |
 | --- | --- | --- | --- | --- | --- |

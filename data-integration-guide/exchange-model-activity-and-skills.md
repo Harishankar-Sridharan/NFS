@@ -54,7 +54,6 @@ Definition of an intervention type.
 | TASKTYPEDETAILCSVSET | CSV set |  | I/E |  | CSV set of task type details (the CSVSET allows a CSV import of TaskTypeDetail; it must be delimited by a textDelimiter, each value containing a textDelimiter must be enclosed in a double textDelimiter, and each textDelimiter character present in a value must be escaped with 3 textDelimiters) | "TASKTYPEDETAILID;TASKTYPEID;FILLER1\r DETAIL\_001;TT\_001;Filler first detail\… |
 | CONFIRMATIONDELAY | String |  | I/E |  | Confirmation delay |  |
 
-<!-- REVIEW: the source has an unclosed parenthesis in the TASKTYPEDETAILS description, and the TASKTYPEDETAILCSVSET example is truncated ("…"); both are kept as in the French page. -->
 
 ## Intervention type detail (TaskTypeDetail)
 
@@ -91,7 +90,6 @@ Definition of a skill.
 | DEPRECATEDID | Ref. |  | I | Qualification | Used to replace one qualification reference with another (when a key changes in the external reference data) | SK\_001 |
 | QUALIFICATIONTYPE | String |  | I/E |  | Qualification type | 0 or 1 0: Skill [at least one must have it],1: Capability [all must… |
 
-<!-- REVIEW: in the Qualification table, the AREAID description says "this authorization" (copied from Authorization in the source), and the QUALIFICATIONTYPE example is truncated ("…"); both are kept as in the French page. -->
 
 ## Authorization (Authorization)
 
@@ -200,7 +198,6 @@ Definition of the periodicity.
 | ABBREVIATION | String |  | I/E |  | Abbreviation |  |
 | DEPRECATEDID | Ref. |  | I | PeriodicityType | Used to replace one periodicity type reference with another (when a key changes in the external reference data) | WS\_001 |
 
-<!-- REVIEW: in the PeriodicityType table, the LENGTH description is just "1" and the OPENDAYS/CLOSEDAYS Reference and Description columns hold "DAYCODE" and an example text; these look misplaced in the French source and are kept as is. -->
 
 Previous: [Organization](exchange-model-organization.md)
 Next: [Resources](exchange-model-resources.md)

@@ -87,4 +87,3 @@ For more information, see [View an appointment record](../appointments/view-an-a
 
 In the schedule, an appointment's color changes with its status. For example, a confirmed appointment appears in dark green.
 
-<!-- REVIEW: the "What each status allows" table, the status-change rules and the Progress values (Undetermined state, Not performed, Performed, Unsuccessful) are translated from the updated French topic. The status names follow the existing table on this page. Check the Progress labels against the Completion status section of the appointment record. -->

@@ -77,7 +77,6 @@ Definition of the customer kind.
 | ABBREVIATION | String |  | I/E |  | Abbreviation |  |
 | DEPRECATEDID | Ref. |  | I | Customer kind | Used to replace one customer type reference with another (when a key changes in the external reference data) | CKT\_001 |
 
-<!-- REVIEW: DEPRECATEDID of CustomerKind says "customer type reference" in the source (probably copied from CustomerType); kept as is. -->
 
 ## Customer (Customer)
 
@@ -190,10 +189,6 @@ Definition of customers or sites.
 | CUSTOMERFIRSTNAME | String |  | I/E |  | First name of the customer when it is a person (customerName is then used as the last name) |  |
 | CUSTOMERTITLE | String |  | I/E |  | Title of the customer when it is a person |  |
 
-<!-- REVIEW: In the Customer table, CONTACTFIRSTNAME has the same description as CONTACTLASTNAME ("Name of the main contact") in the source; kept as is. -->
-<!-- REVIEW: In the Customer table, the lunch fields (DAY1BEGINLUNCHPERIOD, DAYBEGINLUNCHPERIOD, DAY1ENDLUNCHPERIOD, DAYENDLUNCHPERIOD) describe the begin field as a closing time and the end field as an opening time; kept as in the source. -->
-<!-- REVIEW: In the Customer table, XYNMEA mentions "requester" (copied from Requester); the examples of NEXTVISITEXPECTEDDATE and NEXTVISITDATE show the year 1012, and ACTIVATEENDDATE uses another date format; kept as in the source. -->
-<!-- REVIEW: In the Customer table, FLOOR is typed Integer but its example is "2ème"; DUTYCONTRACT description is already in English in the source ("Is contract duty?"); TURNOVER is typed String with the description "Target value". Kept as in the source. -->
 
 ## Contact (Contact)
 
@@ -259,7 +254,6 @@ Definition of a closing period of a site/customer (closed in August, for example
 | ABBREVIATION | String |  | I/E |  | Abbreviation |  |
 | PROJECTID | Ref. |  | I/E | Project | Identifier of the project for which the closing period is declared. Either the customer or the project ID must be provided | PR\_001 |
 
-<!-- REVIEW: In ClosingPeriod, the TIMEEXTENT cell contains a malformed HTML tag ("<br>/FULLDAY(5)") and a typo "site/clientl" in the source; the tag is kept as is. -->
 
 ## Project (Project)
 
@@ -313,7 +307,6 @@ Project.
 | PROJECTDETAILCSVSET | CSV set |  | I/E |  | CSV set of project details (the CSVSET allows a CSV import of ProjectDetail; it must be delimited by a textDelimiter, each value containing a textDelimiter must be enclosed in a double textDelimiter, and each textDelimiter character present in a value must be escaped with 3 textDelimiters) | "PROJECTDETAILID;PROJECTID;FILLER1\r DETAIL\_001;PROJ\_001;Filler first detail\… |
 | ACTION | String |  | I/E |  | CHANGE\_CUSTOMER = Moves the project to the given CUSTOMERID | CHANGE\_CUSTOMER,... |
 
-<!-- REVIEW: In Project, the PROJECTDETAILS description has an unclosed parenthesis in the source; DAY1 … DAY7 says "series of 28 fields" with no further description; the PROJECTDETAILCSVSET example is truncated in the source. Kept as is. -->
 
 ## Project detail (ProjectDetail)
 
@@ -357,7 +350,6 @@ Set of tour templates.
 | POSITION | Integer |  | I/E |  | Position of the tour template in the set | 1 |
 | ACTION | String |  | I/E |  | Action verb to delete the record (DELETE) |  |
 
-<!-- REVIEW: In ToursPlan, TOURSPLANNAME has the description "Identifier of the tour template set" in the source (probably meant "Name"); kept as is. -->
 
 ## Tour plan customer (TourPlanCustomer)
 

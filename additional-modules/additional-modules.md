@@ -49,4 +49,3 @@ The Report module lets you create form templates and generate intervention repor
 
 Your organization can have custom modules, for example a page of useful links. Their name in the application launcher and their content depend on your environment's setup. For any question, contact your administrator.
 
-<!-- REVIEW: no screenshots. The Sectorization steps, the Change area window, and the module names are translated from the French topic and were not verified in the application; the application launcher of the test environment shows Sectorisation, Fulfilment, and Tracking, but no Report module. Add a screenshot of the Sectorization module after the area choice, and of the application launcher. -->

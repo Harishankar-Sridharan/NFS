@@ -51,7 +51,6 @@ The entity also includes the opening hours by day (DAY1BEGINTIME to DAY7ENDLUNCH
 
 The main contact can be imported directly in the customer file (CONTACT… columns) or separately with the Contact entity, which allows several contacts per customer (ISMAIN designates the main one).
 
-<!-- REVIEW: the source has no titles above the contact and project tables; the bold labels (Contact, Project) were added only to tell the tables apart. -->
 
 ## Customer geolocation
 

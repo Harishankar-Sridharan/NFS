@@ -26,7 +26,6 @@ The appointment (Appointment, "intervention" in the former terminology) describe
 | ASSIGNEDRESOURCES | Ref. list | No | Human resource | List of the field workers assigned to this appointment once scheduling is done | e.g. TECH\_001;TECH\_002 |
 | ACTION | String | No |  | Technical field used to trigger an action after the appointment is imported ("SCHEDULE": triggers an optimized slot search for this appointment after its import, "CLEAR\_NOTIFICATIONS": clears the appointment notifications, "OUTSOURCE": to outsource to a subcontractor, "INSOURCE": to remove the reference to a subcontractor, "SEARCH\_PERIODIC": to search for a periodic appointment with an unknown id, by providing its customer id as well as the date and status, "DELETE": to physically delete an appointment, "CLEAR\_ACHIEVEMENTS": to clear the completions of an appointment, "CLEAR\_ACHIEVEMENTS\_BY\_DAY": to clear and replace the completions of the same day as the start date of the new completion) |  |
 
-<!-- REVIEW: example date formats "JJ/MM/AAAAA" (five A's, DATEMINBEGIN and DATEMAXEND) and "JJ/MM/AAAA" are French placeholders kept as in the source; the five-letter form looks like a typo. -->
 
 The AppointmentCustomer field (an entity of the same name) is a shared identifier that makes it possible to import an appointment and its customer in the same row.
 

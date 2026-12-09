@@ -22,5 +22,3 @@ You can use these codes in status filters (`status-transition-filter`, `include-
 
 For the meaning of the statuses in the application, see [Understand appointment statuses](../introduction/appointment-statuses.md).
 
-<!-- REVIEW: "Logged" (French "Journalisé", code 40) and "Unknown" (code 0) have no equivalent in the English status list; check the labels. -->
-<!-- REVIEW: the English lifecycle diagram (en_integration_appointment_lifecycle.png) also shows code 33 (Moved), 35 (Unplanned), 12 (Unscheduled) and 9 (Ignored), which are not in the French table; they are not added here. All codes in the table match the diagram (21, 6, 2, 28, 30, 31, 3, 10, 32). -->

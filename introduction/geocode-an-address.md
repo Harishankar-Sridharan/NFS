@@ -18,7 +18,7 @@ Customers, appointments, resources, work sites, unavailabilities, and other loca
 | **Additional address info** | Practical information about the place, such as building, floor, or access code. This field is not used for geocoding.     |
 | **Postcode** and **City**   | Town of the address.                                                                                   |
 | **Country**                 | Country of the address.                                                                                                   |
-| **Initial entry** (or **Initial address**) | Text you entered before validating the address. This field is read-only.                                   |
+| **Initial entry** | Text you entered before validating the address. This field is read-only.                                   |
 | **X, Y coordinates**        | Position calculated on the map.                                                                                           |
 
 ![Address block with the Validate address button and the X, Y coordinates](../.gitbook/assets/en_address_block_search_around.png)
@@ -38,7 +38,7 @@ The address, postcode, city, and coordinates are updated. **Initial entry** keep
 
 Below the coordinates, depending on the screen and your rights:
 
-* **Locate** (or **Place**) positions the object by selecting a point on the map;
+* **Locate** positions the object by selecting a point on the map;
 * **Map** displays the access map of the address;
 * **Street View** opens the address in Google Street View. An internet connection is required.
 
@@ -50,5 +50,4 @@ Start the **Address** field with the street number and street name. Mentions suc
 
 * For a complete example, see [Create a customer](../customers/create-a-customer.md).
 
-<!-- REVIEW: the labels differ between screens in the application. The customer record uses Initial entry and Locate (as in Create a customer), while the Search around, Compute a route, and Convert screens use Initial address and Place. The Street View button is not displayed on those screens. This topic names both labels. -->
 

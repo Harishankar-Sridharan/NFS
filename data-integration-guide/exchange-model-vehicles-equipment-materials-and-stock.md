@@ -84,7 +84,6 @@ Position of the equipment monitored by GPS (tracking).
 | GPS\_STATUS | Integer |  | I/E |  | GPS signal status of the mobile equipment (0: no signal, 1: online, 2: offline) |  |
 | BATTERYLEVEL | Integer |  | I/E |  | Battery level of the mobile equipment (in %) |  |
 
-<!-- REVIEW: the XGEO and YGEO descriptions in the source repeat the descriptions of DESCRIPTION and AREAID (probable copy-paste); kept as in the source. -->
 
 ## Hr-Vehicle-Equipment (HrVehicleEquipment)
 
@@ -146,7 +145,6 @@ Assignment of materials to a field worker.
 | ENDDATE | Date (start) |  | I/E |  | End date of this resource's work period for these materials |  |
 | ACTION | String |  | I/E |  | Action verb to delete the record (DELETE) |  |
 
-<!-- REVIEW: in the source, the STARTDATE description says "end date" (like ENDDATE) and both have the type "Date (début)"; kept as in the source. -->
 
 ## Product (Product)
 
@@ -231,7 +229,6 @@ Definition of the stock movement entity.
 | SUPPLIERNAME | String |  | I/E |  | Supplier name | ABC company |
 | CONSUMERKIND | String |  | I/E |  | Consumer type | CUSTOMER,PROJECT,APPOINTMENT |
 
-<!-- REVIEW: the MOVEMENTKIND example list is truncated in the source ("FROM_WS_TO…"); kept as is. -->
 
 ## Supplier (Supplier)
 

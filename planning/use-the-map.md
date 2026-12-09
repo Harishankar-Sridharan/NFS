@@ -23,7 +23,6 @@ The map, at the top right of the Planning module, displays the appointments, wor
 2. Select the items to display:
    * **Display the appointments**: you can filter by **Type** (the intervention type) and by period (**from**, **to**);
    * **Display the sectors**: the sectors whose municipalities are entered in their record appear on the map.
-<!-- REVIEW: "Display the sectors" translated from "Afficher les secteurs"; the existing REVIEW note says this option is not offered in the test environment -->
 
 ## Act on an appointment from the map
 
@@ -38,4 +37,3 @@ Select an appointment on the map to display its tooltip. Depending on your right
 
 For more information about nearby searches, see [Use the location and export tools](use-location-and-export-tools.md).
 
-<!-- REVIEW: the Configuration, Zoom in, and Zoom out labels, and the Display the appointments and Display the customers options, were verified in the application. The French topic also describes displaying sectors, which is not offered in the test environment. The tooltip actions (Display, Add to basket, Select, Search around) were not verified because the map did not load. Add a screenshot of the map configuration and of an appointment tooltip. -->

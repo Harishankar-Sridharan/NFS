@@ -16,7 +16,6 @@ For each view, you can define:
 * Options such as the list name, maximum results, and the home-screen counter.
 
 Once saved, the view appears in the **Appointments** menu and opens in one click, without re-entering the search criteria.
-<!-- REVIEW: menu label **Appointments** translated from FR **Rendez-vous** -->
 
 ### The two view types
 
@@ -27,7 +26,6 @@ Once saved, the view appears in the **Appointments** menu and opens in one click
 | **Creation**            | 15 fixed slots (MySearch 1 to 15) that you configure | Free, with **Add a search** in MySearch     |
 | **Copy or delete**      | No. Reconfigure the slot.             | Yes. Use **Copy** or **Delete**. |
 | **Name**                | Optional (otherwise "Appointment list of MySearch N")                              | Required                         |
-<!-- REVIEW: default name translated from FR "Liste des rendez-vous de MySearch N" -->
 | **Required permission** | `1445`                                | `1446`                           |
 
 ### Prerequisites
@@ -69,7 +67,6 @@ The page opens on the tab that matches your permissions.
 
 The **General searches** tab is the one that opens by default (permission `1445`). Below the 15 MySearch lists, it also lists **Appointment alerts** and the status searches (**Requested appointments**, **Search scheduled appointments**, **Accepted appointments**, and so on). You can edit these searches with the pencil icon, but their **Home page** checkbox cannot be changed.
 
-<!-- REVIEW: labels **Appointment alerts**, **Requested appointments**, **Search scheduled appointments**, **Accepted appointments** translated from FR -->
 
 ![Bottom of the General searches tab with the alerts and status searches](../../.gitbook/assets/en_view-manager-general-02.png)
 

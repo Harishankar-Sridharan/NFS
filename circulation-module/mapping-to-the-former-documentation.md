@@ -18,7 +18,5 @@ This table helps you move from the former Circulation documentation to the curre
 | Manual copy of `circulation_config.xml` after import | No longer needed: the import replaces the file on the server |
 | Plain-text passwords in the file | `${vault:…}` references to the vault |
 
-<!-- REVIEW: first row: French "Rendez-vous" and "Intervention" both translate to "appointment" in the English terminology, so the row loses its meaning; the French labels are kept in parentheses. -->
-<!-- REVIEW: status labels "Unscheduled", "Cancelled", "Historized" are literal translations of the former French labels (Déplanifié, Annulé, Historisé); the current labels follow appointment-statuses.md (Suspended, Abandoned, Logged). -->
 
 Previous: [Appointment statuses in Circulation](appointment-statuses.md)

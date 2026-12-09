@@ -82,7 +82,6 @@ Agenda event. This export-only table describes the slots in the resource schedul
 | DESTINATION\_INITIALINPUT | Address |  | E |  | *Description not provided in the model.* | 66 avenue du Maine 75014 PARIS |
 | DESTINATION\_DISTRICT | Address |  | E |  | *Description not provided in the model.* |  |
 
-<!-- REVIEW: several example/default values are truncated in the source (AGENDAEVENTID, AGENDAEVENTKIND, AGENDAACTIVITYID); kept as is. -->
 
 ## Application event (ApplicationEvent)
 
@@ -190,7 +189,6 @@ Exportable record that summarizes a person's activity over one day.
 | FIRSTTRAVELDISTANCE | Real |  | E |  | Distance of the first trip to the first visit, in meters |  |
 | LASTTRAVELDISTANCE | Real |  | E |  | Distance of the last trip back from the last visit, in meters |  |
 
-<!-- REVIEW: the AgendaWeekSummary description in the source says "over one day", and several week fields still describe "the day" (e.g. SUMMMARYAGENDAWEEK, WEEKREGULARDURATION); kept as in the source. -->
 
 ## Log (Journal)
 
@@ -214,7 +212,6 @@ Definition of the log.
 | NEWUNAVAILABILITYID | Ref. |  | E | Unavailability | New appointment identifier | CUST0057 |
 | NEWCUSTOMERID | Ref. |  | E | Customer | New appointment identifier | APP0057 |
 
-<!-- REVIEW: in the source, the descriptions of NEWUNAVAILABILITYID and NEWCUSTOMERID say "new appointment identifier" (probable copy-paste); kept as in the source. -->
 
 ## Report result (ReportResult)
 

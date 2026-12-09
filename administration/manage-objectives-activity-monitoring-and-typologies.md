@@ -80,4 +80,3 @@ By default, **Area** is `All areas`. The **All**, **None**, and **Invert selecti
 
 ![New typology form with name, entity name, field name, area, parent field and description](../.gitbook/assets/en_typology-create.png)
 
-<!-- REVIEW: the Limit the number of appointments per day section is translated from the updated French topic. The objective type names (Daily number of appointments, Daily number of appointments booked) and the --All-- value were not verified in the application. -->

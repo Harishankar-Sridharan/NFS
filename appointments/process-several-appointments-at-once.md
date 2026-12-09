@@ -54,5 +54,4 @@ The list of selected appointments also lets you reassign resources to the select
 Scheduling a selection does not transfer appointments that are already scheduled: it submits them to the engine again. A **Requested** appointment is searched over the whole period you enter, and a **Planned** appointment only within its possible completion period. Some appointments can therefore stay with their original field worker.
 {% endhint %}
 
-<!-- REVIEW: the Reschedule page (including Apply) and the Plan several appointments window were verified in the application. The Swap entry is not displayed in the test environment's menu (the Planning overview lists it as Swap), so the Swap steps and its Apply button are translated from the French topic and were not verified. The Planning overview and the appointment statuses topic call the Reschedule entry Replan. -->
 

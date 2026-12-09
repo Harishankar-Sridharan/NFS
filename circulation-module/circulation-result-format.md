@@ -26,7 +26,6 @@ The responses to Circulation HTTP calls and the outputs of the diagnostic and re
 | `IMPORT_ERROR` | Error while importing the message. |
 | `LOCK` | Processing impossible: listener interrupted by a lock. |
 
-<!-- REVIEW: the French source table had an empty header row above the "error-code / Signification" row; the latter is used as the header here. -->
 
 ## Example
 

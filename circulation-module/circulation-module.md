@@ -10,7 +10,6 @@ Circulation has no data-entry screen. Its behavior is described in an XML file, 
 
 This documentation describes version 2027.1.1 of Nomadia Field Service. Some screens or objects may be missing from earlier versions.
 
-<!-- REVIEW: the French source says version 2027.1.1, while the test environment runs version 2026.3.3. Confirm the version number. -->
 
 ## Who this documentation is for
 

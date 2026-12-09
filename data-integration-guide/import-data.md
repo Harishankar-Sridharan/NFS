@@ -21,7 +21,6 @@ Several entities share similar required fields. Always include all the required 
 | entities web service (SOAP or REST) | Operations SetEntitiesFromCsv, SetEntityFromProperties, and setEntities (REST). See [Integration APIs and web services](integration-apis-and-web-services.md). |
 | Circulation | Automated import of files, SQL queries, or messages (see the [Circulation module](../circulation-module/circulation-module.md)). |
 
-<!-- REVIEW: menu labels (CSV files, Import a CSV file, Global CSV import/export) are translated from the French menu names; check them against the English UI. -->
 
 ## CSV file format
 

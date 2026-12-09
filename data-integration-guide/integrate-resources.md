@@ -32,4 +32,3 @@ The `ACTION` column of the resource accepts values that copy the settings of its
 ## Field worker types and job types
 
 Depending on the modeling option of the instance (`showFunctionsInJobtypes` or `showJobtypesInFunctions` in the `COMPANY_MODELING_OPTION` configuration), the model offers either the entities `ResourceType`, `ResourcetypePriority`, and `ResourcetypeGroupPriority`, or the entities `ResourceJobType`, `JobTypePriority`, `JobTypeGroupPriority`, `ResourceFunction`, `FunctionPriority`, and `FunctionGroupPriority`. Check the list of entities of the instance in `Administration > CSV files > CSV import/export model` or with the `ListEntities` operation.
-<!-- REVIEW: English UI path "CSV files > CSV import/export model" translated from the French menu names; verify against the English application -->

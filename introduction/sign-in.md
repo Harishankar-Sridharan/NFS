@@ -66,4 +66,3 @@ Signing out or closing the browser does not stop processes that are already runn
 
 You can also sign out from the Portal by using the **Sign out** button. For more information, see [Portal](../portal/portal.md).
 
-<!-- REVIEW: the sign-in screenshot shows the labels "Please log in:" and "Log in" (browser language of the test session), while this topic says "Please identify yourself:" and "Sign in". The forgot-password flow, the SSO buttons, and the "You do not have access to any module" message are translated from the French topic and were not verified, because email codes and SSO are not enabled in the test environment. Add a screenshot of the password reset form. -->

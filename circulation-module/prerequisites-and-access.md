@@ -14,7 +14,6 @@ description: Required rights and Administration screens for Circulation.
 | Right "Allows managing the vault (credentials and access points referenced by the configuration)" | Gives access to **Vault**. |
 | Right "Access to CSV import" or "Access to CSV export" | Gives access, in **CSV Files**, to **Circulation Listeners** and **Predefined Export Links**. |
 
-<!-- REVIEW: the right names are translated from the French labels; check them against the English labels in the profile screen. -->
 
 ## Circulation Administration screens
 

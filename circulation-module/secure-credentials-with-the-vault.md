@@ -32,7 +32,6 @@ The screen displays:
 * the **Vault status**: **Storage**, **Environment**, **File**, and the **Open** or **Closed** state;
 * the list of **Credentials**: **Domain**, **Identifier**, **Properties**, **Updated**.
 
-<!-- REVIEW: screen labels (Vault status, Storage, Environment, File, Open, Closed, Credentials, Domain, Identifier, Properties, Updated) are translated from the French UI; check them against the English UI. -->
 
 ## Reference the vault in Circulation
 

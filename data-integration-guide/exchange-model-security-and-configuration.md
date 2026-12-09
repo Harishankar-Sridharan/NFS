@@ -66,7 +66,6 @@ Subscribe to logging details for a user profile.
 | RIGHTCOLLECTIONNAME | String |  | I/E |  | Name of the right collection (optional field used with the USERPROFILE field, which is mandatory by default) | Accès administrateur |
 | ACTION | String |  | I/E |  | Action verb to delete the record (DELETE) |  |
 
-<!-- REVIEW: the LOGTYPE example is truncated ("import_warn(…") in the French source; kept as is. -->
 
 ## Custom configuration (CustomConfiguration)
 

@@ -37,4 +37,3 @@ The title shows the number of customers found. The table displays the **Company 
 * The **Export**, **Reset**, **Create Customer**, and **Validate address** buttons are available below the criteria.
 * The **View the selected customer list** link appears at the top of the panel.
 
-<!-- REVIEW: the List customers with alerts entry is described in the updated French topic and in the Planning overview, but it is not displayed in the test environment's menu. In the test environment, the customer alert list is reached from a header icon. -->

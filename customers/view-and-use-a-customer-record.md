@@ -28,7 +28,7 @@ At the top of the record, the menu offers **Save**, **Search for a customer**, *
 
 * The **External reference** identifies the customer in your information system. It must be unique.
 * The **Requester** is managed with the icons to the right of the field: **Search** to choose one, **Edit** to open its record or create one, **Remove** to detach it from the customer.
-* The **Priority** influences where the customer's appointments are placed when schedules are full: **Priority not defined; to be placed (0)**, **Not a priority (5)**, **Placement desirable (25)**, **To be placed (50)**, **Priority placement (80)**, **Placement required (100)**. The higher the value, the more likely the appointments are placed. Reserve **Placement required** for the most important appointments.
+* The **Priority** influences where the customer's appointments are placed when schedules are loaded: **Priority not defined; to be placed (0)**, **Not a priority (5)**, **Placement desirable (25)**, **To be placed (50)**, **Priority placement (80)**, **Placement required (100)**. The higher the value, the more likely the appointments are placed. Reserve **Placement required** for the most important appointments.
 
 ### Contacts tab
 
@@ -88,5 +88,4 @@ The appointment list appears below the indicators. Hover over a row to display a
 * After scheduling an appointment, the customer record's **Next visit date** field is updated.
 * The **Linked documents** field on the **Preferences** tab shows the number of documents linked to the customer.
 
-<!-- REVIEW: the tab contents, the Priority values and the Assignments tab labels are translated from the updated French topic and were not verified in the application. The Priority labels in particular need to be checked against the Priority list on the Details tab. -->
 

@@ -72,8 +72,6 @@ Nomadia Field Service manages two levels: the intervention group (TaskTypeGroup)
 
 The duration (DURATION) is required for an intervention type. It is expressed in minutes.
 
-<!-- REVIEW: the ACTIVE description says "site/client" in every table (including area, team, and intervention tables); kept as in the source, probably a copy-paste. -->
-<!-- REVIEW: the source has no titles above the tables; the bold labels (area, Work site, Team, Intervention group, Intervention type) were added only to tell the tables apart. -->
 
 Previous: [Reference data and integration order](reference-data-and-integration-order.md)
 

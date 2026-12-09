@@ -50,4 +50,3 @@ If the unavailability overlaps another unavailability of the same resource, it i
 * The **Address** section provides **Validate address**, **Position**, **Map**, and **Hotel** buttons.
 * If the **Invalid recurring unavailability declaration** message appears, check the dates, times, and **Recurrence** section. Also check unavailabilities already declared for that resource during the period.
 
-<!-- REVIEW: the conflict screen (Force, Force/Manage, Continue) is translated from the updated French topic and was not verified in the application, because creating a conflicting unavailability would change data in the test environment. The French topic itself has no screenshot of this screen yet. -->

@@ -57,5 +57,4 @@ The **Overtime** analysis compares, for each field worker and each day, the limi
 The calculation relies on the field workers' start-of-day and end-of-day markers, declared in particular from the mobile application. Without these markers, no hours are calculated.
 {% endhint %}
 
-<!-- REVIEW: the Customer distance matrix and Scheduling compliance pages were verified in the application. The test environment's Supervisor menu has no customer center of gravity, unavailabilities global planning, or overtime analyses, so those three sections (their names, options, and buttons) are translated from the French topic and were not verified. The module is named Supervisor in the test environment's application launcher. -->
 

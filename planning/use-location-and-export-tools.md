@@ -64,4 +64,3 @@ The **List predefined exports** entry appears only if your administrator has con
 
 The route sheet is also available from the **⋮** menu of a field worker in the schedule.
 
-<!-- REVIEW: the Search around, Compute a route, Convert, Vehicles tracking, and Route sheet labels were verified in the application. The predefined exports page is not displayed in the test environment (no export configured), so its fields (area, work site, resources, team, intervention type) are translated from the French topic and were not verified. The address validation could not be run in the test environment. -->

@@ -191,8 +191,6 @@ Definition of an appointment.
 | REPORTURL\_DOC | Text |  | E |  | URL of the Word report |  |
 | ACHIEVEMENT\_COMINGTRIPDISTANCE | Integer |  | I/E |  | Reported distance of the outbound trip to the appointment. Data collected on site (km) | 45 |
 
-<!-- REVIEW: In the SUBCONTRACTORS row of the Appointment table, the source writes "STAZTUS=EXTERNALIZED" (probable typo for STATUS=EXTERNALIZED); kept as in the source. -->
-<!-- REVIEW: Date format placeholders such as "JJ/MM/AAAAA" (extra A in DATEMINBEGIN and DATEMAXEND) were rendered as DD/MM/YYYY; examples of other formats (2013/01/15, 2014/08/20 11:00) are kept as in the source. -->
 
 ## AppointmentCustomer
 
@@ -353,7 +351,6 @@ Definition of a pair of appointments for pickup and delivery.
 | DELIVERY\_GEOCODING\_TYPE | Geocoding |  | I |  | Geocoding type of the address (1: to the city, 2: to the street, 3: to the approximate street number, 4: to the exact street number, 5: geopositioned) | 4 |
 | PICKUP\_GEOCODING\_SCORE | Geocoding |  | I |  | Geocoding score of the address, between 0.0 and 1.0 | 0,855 |
 
-<!-- REVIEW: In the GroupedPickupDelivery table, the last row is named PICKUP_GEOCODING_SCORE (a duplicate of the earlier row), probably DELIVERY_GEOCODING_SCORE; kept as in the source. -->
 
 ## Milestone (AgendaMarker)
 

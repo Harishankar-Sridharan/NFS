@@ -71,4 +71,3 @@ To create or edit these views, see [Manage search views](../planning/manage-sear
 * Use the panel expand icon to display all result columns.
 * The **View services in the selection list** link appears above the results.
 
-<!-- REVIEW: the names of the status lists under My searches are translated from the updated French topic and were not verified in the application. In the test environment, the menu shows only the MySearch 1 to 3 lists under My searches. -->

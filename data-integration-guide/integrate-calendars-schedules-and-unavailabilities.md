@@ -19,7 +19,6 @@ Standard schedules are described by workday types (`WorkdayType`: start and end 
 | `DAYLUNCHDURATION` | Time | No |  | Duration of the lunch break (in minutes) | e.g. 60 |
 | `DAYISWORKED` | Boolean | No |  | Defines whether this day is considered worked (1: yes, 0: no) | e.g. 1 |
 
-<!-- REVIEW: WORKDAYTYPENAME description is identical to WORKDAYTYPEID in the French source (probably should be the day template name) -->
 
 | Field | Type | Required | Reference | Description | Example / default |
 | --- | --- | --- | --- | --- | --- |
@@ -67,7 +66,6 @@ An unavailability (`Unavailability`) blocks a resource over a period (training, 
 | `STATUS` | Integer | No |  | Status | e.g. { 0=UNKNOWN ,10 = CANCELED,21 = REQUESTED, 29=ACCEPTED; |
 | `ACTION` | String | No |  | Action verb to delete the record (`DELETE`) |  |
 
-<!-- REVIEW: STATUS example in the French source is malformed ("{ 0=INCONNUE ,10 = ANNULÉE,21 = DEMANDÉE, 29=ACCEPTÉE;" with no closing brace); status labels translated, structure kept as is -->
 
 ## Other calendars
 

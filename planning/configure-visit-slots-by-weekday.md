@@ -153,4 +153,3 @@ Filter on `openingHours` to display the settings concerned.
 * The customer's closures and the break entered in a slot are always respected.
 * The slots entered in the window are kept only after you save the appointment.
 
-<!-- REVIEW: this topic has no screenshots. The labels Opening hours by day, Customer availability, Continuous day, Morning / afternoon, Copy to other days, Mon-Fri, All, None, Apply, Undo, Clear all, Cancel, Confirm, the tooltips, and the input-check and confirmation messages are translated from the French topic and were not verified in the application. Capture the Opening hours by day window (continuous day, morning / afternoon, copy bubble, input check, confirmation) and the appointment record section. -->

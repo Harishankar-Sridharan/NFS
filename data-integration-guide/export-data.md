@@ -13,7 +13,6 @@ description: Export entry points, extraction types, linked fields, output format
 | exportEntities web service | Operations GetEntitiesProperties (SOAP/REST), getEntities (REST v2, JSON), and GetAppointmentsByResources. |
 | Circulation | Exports scheduled or triggered by an event (file, SQL, HTTP, webhook). |
 
-<!-- REVIEW: menu labels are translated from the French menu names; check them against the English UI. -->
 
 ## Extraction types
 

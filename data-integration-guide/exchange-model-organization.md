@@ -119,7 +119,6 @@ Definition of an agency (work site): the geographic entity to which resources, c
 | DATETIME1 … DATETIME10 | Datetime |  | I/E |  | Free Date/Time data field (same date as DATE1) (series of 10 fields) | 2012/01/16 08:00 |
 | WORKSITETYPEID | Ref. |  | I/E | WorkSiteType | Agency typology. Code used to distinguish the agency | A or AGENCY or D or STANDARD or S or SECTOR or E or ALTERNATE |
 
-<!-- REVIEW: in the Worksite table, the AREAID default text is truncated in the source ("… ") and the X/Y/XGEO/YGEO descriptions mention the "requester" although they describe the agency; kept as in the source. -->
 
 ## Sector type (SectorType)
 
@@ -189,7 +188,6 @@ Definition of profileSector.
 | DATETIME1 … DATETIME10 | Datetime |  | I/E |  | Free Date/Time data field (same date as DATE1) (series of 10 fields) | 2012/01/16 08:00 |
 | SECTORWORKSITETYPEID | Ref. |  | I/E | SectorType | Work site type of the sector |  |
 
-<!-- REVIEW: in the Sector table, the GEOMETRY_WKT example is truncated in the source; SECTORTYPEID has no entity in the Ref. column; XYNMEA mentions the "requester". Kept as in the source. -->
 
 ## City (City)
 
@@ -211,7 +209,6 @@ Definition of the city.
 | ACTION | String |  | I/E |  | Action verb to delete the record (DELETE) |  |
 | COUNTRY | String |  | I/E |  | Country code used for geocoding | default: <default country code defined in the map configuration for the e… |
 
-<!-- REVIEW: in the City table, the COUNTRY default text is truncated in the source; kept as is. -->
 
 ## Team (Team)
 
@@ -308,7 +305,6 @@ Definition of an emergency work site: the geographic entity holding resources, c
 | DATETIME1 … DATETIME10 | Datetime |  | I/E |  | Free Date/Time data field (same date as DATE1) (series of 10 fields) | 2012/01/16 08:00 |
 | DUTYSECTORTYPEID | Ref. |  | I/E | DutySectorType | On-call sector type identifier | DST\_001 |
 
-<!-- REVIEW: in the DutySector table, the ADDRESS description says "Adresse e-mail" (email address) in the source although it describes a postal address, and the AREAID default text is truncated; kept as in the source. -->
 
 ## Work site on-call day type (WorksiteDutyDayType)
 
@@ -435,7 +431,6 @@ Definition of the Restricted Area entity.
 | DAYEVENINGCLOSINGBEGINTIME | Time |  | I |  | Evening opening time for the restricted area | 16:00 |
 | DAYEVENINGCLOSINGENDTIME | Time |  | I |  | Evening closing time for the restricted area | 22:00 |
 
-<!-- REVIEW: in the RestrictedArea table, the ADDRESS description says "Adresse e-mail" (email address) in the source, the "closing" times are described as opening/closing times of the area, and the GEOMETRY_WKT example is truncated; kept as in the source. In the three closing tables, SECTORWORKSITEID and DUTYSECTORID reference "Sector" in the source. -->
 
 Previous: [Exchange model reference](exchange-model-reference.md)
 Next: [Activity and skills](exchange-model-activity-and-skills.md)

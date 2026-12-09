@@ -37,7 +37,6 @@ Some routers add extra data to this result (import report, generated file, and s
 * Blocks are loaded in file order: an object can reference the objects of its own block or of previous blocks, never those of following blocks.
 * If a reference matches no object, Circulation does not start and the loading report displays "Unable to find the circulation object '…'".
 
-<!-- REVIEW: the loading report messages are translated from French; check the exact English wording of the message against the application. -->
 
 ![Structure of the circulation_config.xml file: the circulation-config root contains one to n circulation-block elements, each of which can contain the optional sections listeners (inside, outside, connection-listeners), routers (filter-routers, processor-routers), mediums (input-mediums, output-mediums), transformers (marshallers, unmarshallers, cursor-factories, dictionaries), connections (jms, mail-session, sql, root-path, http), triggers (directory, url, instant-trigger), and interruptors (business-lock-interruptor).](../.gitbook/assets/en_circulation_file_structure.png)
 

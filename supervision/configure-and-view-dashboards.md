@@ -80,4 +80,3 @@ If no objective matches the configuration, the message "No objective found" appe
 
 For the analyses (distances, centers of gravity, compliance, overtime), see [Use the Supervision analyses](use-supervision-analyses.md).
 
-<!-- REVIEW: the schedule summary, Appointment taking, and Targets sections are translated from the updated French topic. The page titles Schedule summary by day and Appointment taking Quantity / Quality match the Supervisor menu of the test environment (where the objectives entry is named Targets). The Show empty days and Show sums & indexes labels and the "No objective found" message were not verified. The French topic has no screenshot of the schedule summary yet. -->

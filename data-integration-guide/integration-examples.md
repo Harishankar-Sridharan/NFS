@@ -129,7 +129,6 @@ ITV_5001;CLI_1001;3;18/11/2026 09:00;18/11/2026 10:05;TECH_001
 ```
 
 A "Completed" (3) declaration on an appointment that was never scheduled is converted to Unplanned (35); it is refused if no completion date is provided.
-<!-- REVIEW: The status labels "Réalisé" and "Imprévu" are translated as "Completed" (3) and "Unplanned" (35), as in the appointment lifecycle diagram. -->
 
 ## 7. Deletion and deactivation
 

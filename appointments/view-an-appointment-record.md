@@ -67,7 +67,6 @@ The record of a confirmed appointment offers **Unconfirm**, among other buttons.
 
 The appointment is cancelled: it becomes **Abandoned** if it was not scheduled, or **Unscheduled** if it was.
 
-<!-- REVIEW: the Unconfirm label and the deletion window options are translated from the French topic and were not verified in the application. -->
 
 ## Points to note
 
