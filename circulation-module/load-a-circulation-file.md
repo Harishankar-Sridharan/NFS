@@ -18,10 +18,7 @@ A Circulation that is not started runs no exchange at all: no import, no export,
 
 When Circulation did not start, a **Circulation file** box listing the errors is displayed on the Administration home page (**About Nomadia Field Service**).
 
-![Circulation file box on the Administration home page showing the error banner "Circulation not started" because of an XML integrity error (French interface)](../.gitbook/assets/fr_accueil-administration-circulation-non-demarree-01.png)
-
-*Note: This screenshot shows the French interface and will be replaced with an English capture.*
-<!-- SCREENSHOT-TODO: capture in English | fr_accueil-administration-circulation-non-demarree-01.png | Circulation file box on the Administration home page (About Nomadia Field Service) with the "Circulation not started" error banner -->
+![Circulation file box on the Administration home page showing the error banner "Circulation not started" because of an XML integrity error](../.gitbook/assets/en_circulation-not-started.png)
 
 
 ## Import a new Circulation file

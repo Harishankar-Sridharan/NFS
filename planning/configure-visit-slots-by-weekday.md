@@ -67,10 +67,7 @@ The sources are not combined: as soon as the appointment has its own slots, the 
 7. Select **Apply**. The summary of the **Customer availability** field is updated.
 8. Select **Save** to keep the slots on the appointment.
 
-![Opening hours by day window in continuous day mode, with Monday from 08:00 to 12:00 and Thursday from 14:00 to 17:00 (French interface)](../.gitbook/assets/fr_creneaux-passage-saisie-journee-01.png)
-
-*Note: This screenshot shows the French interface and will be replaced with an English capture.*
-<!-- SCREENSHOT-TODO: capture in English | fr_creneaux-passage-saisie-journee-01.png | Opening hours by day window, continuous day mode, Monday 08:00-12:00 and Thursday 14:00-17:00 -->
+![Opening hours by day window in continuous day mode, with Monday from 08:00 to 12:00 and Thursday from 14:00 to 17:00](../.gitbook/assets/en_visit-slots-whole-day.png)
 
 ![Copy Monday to bubble with the day markers and the Mon-Fri, All and None shortcuts (French interface)](../.gitbook/assets/fr_creneaux-passage-copier-01.png)
 
@@ -79,10 +76,7 @@ The sources are not combined: as soon as the appointment has its own slots, the 
 
 In **Morning / afternoon** mode, empty break fields display **no break**.
 
-![Opening hours by day window in morning / afternoon mode, with Monday from 08:00 to 10:00 then from 10:30 to 12:00 (French interface)](../.gitbook/assets/fr_creneaux-passage-matin-apres-midi-01.png)
-
-*Note: This screenshot shows the French interface and will be replaced with an English capture.*
-<!-- SCREENSHOT-TODO: capture in English | fr_creneaux-passage-matin-apres-midi-01.png | Opening hours by day window, morning / afternoon mode, Monday 08:00-10:00 then 10:30-12:00 -->
+![Opening hours by day window in morning / afternoon mode, with Monday from 08:00 to 10:00 then from 10:30 to 12:00](../.gitbook/assets/en_visit-slots-morning-afternoon.png)
 
 
 ### Input checks
@@ -137,10 +131,7 @@ When the appointment has no slots of its own, the summary shows the inherited ho
 | No own hours: the customer's hours will apply.         | The appointment takes the customer's hours.         |
 | No hours: the appointment will have none.              | Neither the project nor the customer has hours.     |
 
-![Confirmation message stating that the appointment will have no hours, with the Back and Confirm buttons (French interface)](../.gitbook/assets/fr_creneaux-passage-confirmation-01.png)
-
-*Note: This screenshot shows the French interface and will be replaced with an English capture.*
-<!-- SCREENSHOT-TODO: capture in English | fr_creneaux-passage-confirmation-01.png | Confirmation message "No hours: the appointment will have none" with Back and Confirm buttons -->
+![Confirmation message stating that the appointment will have no hours, with the Back and Confirm buttons](../.gitbook/assets/en_visit-slots-no-hours-confirmation.png)
 
 {% hint style="info" %}
 If you validate the window without changing the inherited hours, no slot of its own is created: the appointment keeps following the project or the customer, including if they are modified later.
