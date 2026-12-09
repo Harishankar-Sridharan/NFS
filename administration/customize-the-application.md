@@ -43,10 +43,7 @@ The **Label Files** page has two tabs.
 * **Download**: each label file (`.properties`) is listed with the **Download label file** button.
 * **Update**: select the changed file with the Folder button (**Choose a file…**), then select **Update**.
 
-![Download tab of the label files page listing each properties file with a Download label file button (French interface)](../.gitbook/assets/fr_labels-telecharger-01.png)
-
-*Note: This screenshot shows the French interface and will be replaced with an English capture.*
-<!-- SCREENSHOT-TODO: capture in English | fr_labels-telecharger-01.png | Download tab of the label files page listing each properties file with a Download label file button -->
+![Download tab of the label files page listing each properties file with a Download label file button](../.gitbook/assets/en_labels-download.png)
 
 ## Manage themes
 
