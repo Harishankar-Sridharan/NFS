@@ -91,7 +91,7 @@ Definition of an appointment.
 | ACHIEVEMENT\_RESOURCES | Ref. list |  | I/E | Human resource | List of the resources reported as having performed the appointment. Information reported from the field | TECH\_001;TECH\_002 |
 | COMPLETIONID | Ref. |  | I/E | CompletionType | Identifier of the predefined item indicating which action was taken when this appointment was completed |  |
 | DATEENTRY | Date |  | E |  | Date the appointment was created in Nomadia Field Service (or import date) | 01/01/2012 |
-| TIMEENTRY | Time |  | E |  | Time the appointment was created in Nomadia Field Service (or import time) | 09:00 |
+| TIMEENTRY | Time |  | E |  | Time the appointment was created in Nomadia Field Service (or import date) | 09:00 |
 | VALIDATIONDATE | Date |  | I/E |  | Date the appointment was confirmed | DD/MM/YYYY |
 | EXTRAFILLER1 … EXTRAFILLER50 | Text |  | I/E |  | Free data field of type text (alphanumeric) (series of 50 fields) |  |
 | EXTRAQUANTITY1 … EXTRAQUANTITY15 | Real |  | I/E |  | Free data field of type number (real) (series of 15 fields) | -100.50 |
