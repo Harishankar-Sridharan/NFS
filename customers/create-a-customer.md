@@ -44,7 +44,7 @@ The address, postcode, city, and **X, Y coordinates** are then filled in. **Init
 | **Contacts**    | Create a contact: primary contact, title, description, abbreviation, work email, first name, last name, work phone, mobile phone, field-worker type, and home fax. |
 | **Project**     | Customer projects and **Add a project**.                                                                                                                           |
 | **Assignments** | Customer **Work site** and **Required**, **Preferred**, or **Undesirable** field workers.                                                                          |
-| **Schedule**    | **Opening hours** switch, morning and afternoon hours by day, and **Closure periods**.                                                                             |
+| **Schedule**    | **Opening hours** switch, morning and evening hours by day, and **Closure periods**.                                                                             |
 | **Preferences** | **Miscellaneous 1** through **Miscellaneous 3**, **Logic 1**, and **Logic 2**.                                                                                     |
 
 ## Save the customer
