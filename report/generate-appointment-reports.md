@@ -8,7 +8,7 @@ Nomadia Field Service can automatically produce an appointment report in PDF for
 
 ## General process
 
-1. Prepare a Word report template with merge fields. See Prepare a report Word template.
+1. Prepare a Word report template with merge fields. See [Prepare a report Word template](prepare-a-report-word-template.md).
 2. Upload the template to the **Report** module.
 3. Assign the required permissions to relevant profiles.
 4. Enable automatic generation.

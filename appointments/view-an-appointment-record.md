@@ -72,3 +72,4 @@ The appointment is cancelled: it becomes **Abandoned** if it was not scheduled, 
 ## Points to note
 
 * Available buttons vary by appointment status. For example, a completed appointment record provides **Save**, **Unschedule**, **Cancel completion**, and **Copy**.
+* Depending on the configuration, a window may ask you for a reason before a reschedule or a suspension.

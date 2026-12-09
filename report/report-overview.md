@@ -38,4 +38,4 @@ The form editor appears in English. It includes:
 ## In this section
 
 * [Generate appointment reports](generate-appointment-reports.md)
-* Prepare a report Word template
+* [Prepare a report Word template](prepare-a-report-word-template.md)

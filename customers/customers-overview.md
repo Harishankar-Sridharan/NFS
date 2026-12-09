@@ -12,4 +12,4 @@ Manage customers from the **Planning** module.
 
 * [Create a customer](create-a-customer.md)
 * [Search for a customer](search-for-a-customer.md)
-* View and use a customer record
+* [View and use a customer record](view-and-use-a-customer-record.md)

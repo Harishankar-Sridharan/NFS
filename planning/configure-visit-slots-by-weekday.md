@@ -8,9 +8,6 @@ Visit slots by day of the week let you define, on an appointment, the hours when
 
 These slots form the appointment's own week. They replace the project's and the customer's opening hours, and both real-time optimization and batch optimization take them into account.
 
-+
-+If you validate
-
 {% hint style="info" %}
 A day without a slot is a closed day: the appointment is not scheduled on that day. An appointment without its own slots keeps using the project's hours, then the customer's hours.
 {% endhint %}

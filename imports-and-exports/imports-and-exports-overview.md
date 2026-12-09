@@ -10,7 +10,7 @@ CSV files enable data exchange between Nomadia Field Service and other tools.
 
 **Navigation:** `Administration > CSV Files`
 
-The **CSV Files** group provides the following entries: **Import a CSV file**, **Export a CSV file**, **Semi-automatic import**, **Global CSV import/export**, **CSV import/export template**, **Traffic listeners**, **Predefined export links**, **Specific files**, and **XML files**.
+The **CSV Files** group provides the following entries: **Import a CSV file**, **Export a CSV file**, **Semi-automatic import**, **Global CSV import/export**, **CSV import/export template**, **Circulation listeners**, **Predefined export links**, **Specific files**, and **XML files**.
 
 ## In this section
 

@@ -16,7 +16,7 @@ All Nomadia Field Service modules share a top bar and a bottom status bar.
 | Funnel                           | Right                | **Enable favorites**                                                  |
 | Envelope                         | Right                | **List unread messages**                                              |
 | Triangle with counter            | Right                | Accesses customers with alerts                                        |
-| Question mark                    | Right                | Opens the online documentation in a new tab                           |
+| Question mark                    | Right                | Opens the online documentation in a new tab, if your profile gives access to it |
 | User icon                        | Right                | Opens the user menu                                                   |
 
 ## Status bar

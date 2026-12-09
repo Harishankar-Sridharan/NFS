@@ -57,4 +57,4 @@ The **Saved successfully...** message appears. The screen title shows the custom
 
 ![Customer record after saving, with action buttons](../.gitbook/assets/en_customer_after_save.png)
 
-For the next steps, see View and use a customer record.
+For the next steps, see [View and use a customer record](view-and-use-a-customer-record.md).
