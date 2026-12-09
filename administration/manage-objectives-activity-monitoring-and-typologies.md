@@ -78,9 +78,6 @@ By default, **Area** is `All areas`. The **All**, **None**, and **Invert selecti
 4. If needed, choose a **Parent field** and enter a **Description**.
 5. Select **Save**.
 
-![New typology form with name, entity name, field name, area, parent field and description (French interface)](../.gitbook/assets/fr_typologie-creer-01.png)
-
-*Note: This screenshot shows the French interface and will be replaced with an English capture.*
-<!-- SCREENSHOT-TODO: capture in English | fr_typologie-creer-01.png | New typology form with name, entity name, field name, area, parent field and description -->
+![New typology form with name, entity name, field name, area, parent field and description](../.gitbook/assets/en_typology-create.png)
 
 <!-- REVIEW: the Limit the number of appointments per day section is translated from the updated French topic. The objective type names (Daily number of appointments, Daily number of appointments booked) and the --All-- value were not verified in the application. -->

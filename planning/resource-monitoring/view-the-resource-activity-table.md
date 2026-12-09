@@ -15,10 +15,7 @@ Two permissions control this feature. They are in the permissions collection und
 | `CALLCENTER_PLANNING_ACTIVITY_BOARD`               | Allows displaying the activity table in schedules. |
 | `CALLCENTER_PLANNING_ACTIVITY_BOARD_CONFIGURATION` | Allows configuring activity-table columns.         |
 
-![Activity table permissions in a permissions collection, Planning tab (French interface)](../../.gitbook/assets/fr_tableau-activite-droits-01.png)
-
-*Note: This screenshot shows the French interface and will be replaced with an English capture.*
-<!-- SCREENSHOT-TODO: capture in English | fr_tableau-activite-droits-01.png | Permissions collection, Planning tab, Calendar section with the two activity table permissions -->
+![Activity table permissions in a permissions collection, Planning tab](../../.gitbook/assets/en_activity-table-rights.png)
 
 **Navigation:** `Administration > Users > Permissions collection`
 
@@ -33,10 +30,7 @@ Two permissions control this feature. They are in the permissions collection und
 1. Display the required schedule. Choose the period, **Day** or **Week**, and level, such as **Team**, **Field worker**, or **Multi-resources**.
 2. In the schedule toolbar, select the chart icon, **Activity table**. If the icon is hidden, select the arrow to the left of the icons to show hidden buttons.The **Activity table** window opens. Its header shows the displayed item, team or field worker, and the period.
 
-![Activity table icon in the schedule toolbar (French interface)](../../.gitbook/assets/fr_tableau-activite-bouton-01.png)
-
-*Note: This screenshot shows the French interface and will be replaced with an English capture.*
-<!-- SCREENSHOT-TODO: capture in English | fr_tableau-activite-bouton-01.png | Schedule toolbar showing the Activity table chart icon -->
+![Activity table icon in the schedule toolbar](../../.gitbook/assets/en_activity-table-button.png)
 
 ## Read the table
 
@@ -44,19 +38,13 @@ Two permissions control this feature. They are in the permissions collection und
 
 Each row represents a field worker displayed in the schedule. The **Total** row adds the team’s counts, durations, and distances.
 
-![Activity table for a team with one row per field worker (French interface)](../../.gitbook/assets/fr_tableau-activite-equipe-01.png)
-
-*Note: This screenshot shows the French interface and will be replaced with an English capture.*
-<!-- SCREENSHOT-TODO: capture in English | fr_tableau-activite-equipe-01.png | Activity table for a team schedule with one row per field worker and a Total row -->
+![Activity table for a team with one row per field worker](../../.gitbook/assets/en_activity-table-team.png)
 
 ### Field-worker schedule
 
 Each row represents a day in the displayed period, shown in the **Date** column. This lets you track the field worker’s daily activity.
 
-![Activity table for a field worker with one row per day of the week (French interface)](../../.gitbook/assets/fr_tableau-activite-intervenant-01.png)
-
-*Note: This screenshot shows the French interface and will be replaced with an English capture.*
-<!-- SCREENSHOT-TODO: capture in English | fr_tableau-activite-intervenant-01.png | Activity table for a field-worker schedule with one row per day -->
+![Activity table for a field worker with one row per day of the week](../../.gitbook/assets/en_activity-table-worker.png)
 
 ### Available columns
 
@@ -85,10 +73,7 @@ This configuration requires the `CALLCENTER_PLANNING_ACTIVITY_BOARD_CONFIGURATIO
 3. To change column order, drag a row by the handle on its left.
 4. Select **Save**, or **Cancel** to close without changing anything.
 
-![Column configuration window with checkboxes and drag handles (French interface)](../../.gitbook/assets/fr_tableau-activite-colonnes-01.png)
-
-*Note: This screenshot shows the French interface and will be replaced with an English capture.*
-<!-- SCREENSHOT-TODO: capture in English | fr_tableau-activite-colonnes-01.png | Column configuration window with checkboxes and drag handles -->
+![Column configuration window with checkboxes and drag handles](../../.gitbook/assets/en_activity-table-columns.png)
 
 The table immediately reflects your selection and order. The configuration is retained the next time you open it.
 

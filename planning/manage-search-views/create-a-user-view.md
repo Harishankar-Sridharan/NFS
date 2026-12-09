@@ -23,28 +23,19 @@ A user view is a personal list, such as “My scheduled appointments today”. I
 5. Select **Save changes**, then close the window.
 6. The view appears in the **User** tab list. Optional: select or clear **Home page**, then select **Save changes** at the top of the page.
 
-![User tab with a personal view and its Edit, Copy, and Delete buttons (French interface)](../../.gitbook/assets/fr_gestionnaire-vues-utilisateur-01.png)
-
-*Note: This screenshot shows the French interface and will be replaced with an English capture.*
-<!-- SCREENSHOT-TODO: capture in English | fr_gestionnaire-vues-utilisateur-01.png | User tab of View managers with one personal view and its Edit, Copy and Delete buttons -->
+![User tab with a personal view and its Edit, Copy, and Delete buttons](../../.gitbook/assets/en_view-manager-user.png)
 
 ## Find the view
 
 The view appears at the end of the **Appointments** section in the module menu. It uses the name you chose and appears after status searches. If it does not appear immediately, refresh the page.
 
-![Personal view displayed at the end of the Appointments section of the menu (French interface)](../../.gitbook/assets/fr_menu-vue-utilisateur-01.png)
-
-*Note: This screenshot shows the French interface and will be replaced with an English capture.*
-<!-- SCREENSHOT-TODO: capture in English | fr_menu-vue-utilisateur-01.png | Module menu with the personal view at the end of the Appointments section -->
+![Personal view displayed at the end of the Appointments section of the menu](../../.gitbook/assets/en_user-view-menu.png)
 
 When the counter is enabled, the view also appears as a card on the home screen. It uses your selected counter icon and name.
 
 The results list shows the view criteria at the top of the page. You can adjust them temporarily and select **Search** without changing the view. **Export** and **Edit MySearch** are also available.
 
-![Results list of a personal view with criteria, selected columns, and bulk actions (French interface)](../../.gitbook/assets/fr_liste-resultats-01.png)
-
-*Note: This screenshot shows the French interface and will be replaced with an English capture.*
-<!-- SCREENSHOT-TODO: capture in English | fr_liste-resultats-01.png | Results list of a personal view showing criteria, columns and bulk actions -->
+![Results list of a personal view with criteria, selected columns, and bulk actions](../../.gitbook/assets/en_results-list.png)
 
 {% hint style="info" %}
 A user view is strictly personal. Other users cannot see or share it. To create a shared view, create an [administrator view](create-an-administrator-view.md).

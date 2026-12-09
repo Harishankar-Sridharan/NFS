@@ -82,10 +82,7 @@ The **Customers** tab lists customers assigned to the work site. The **Stock** t
 3. Optionally complete **Abbreviation**, **Color**, **Parent work site**, **Resource type**, **Week template** and **Description**.
 4. Select **Save**.
 
-![Sector creation form with the Information tab (French interface)](../.gitbook/assets/fr_secteur-creer-01.png)
-
-*Note: This screenshot shows the French interface and will be replaced with an English capture.*
-<!-- SCREENSHOT-TODO: capture in English | fr_secteur-creer-01.png | New sector form, Information tab -->
+![Sector creation form with the Information tab](../.gitbook/assets/en_sector-create.png)
 
 After saving, the record displays **Information**, **Contact**, **Preferences**, **Address**, **Cities**, **Resources** and **Customers** tabs.
 

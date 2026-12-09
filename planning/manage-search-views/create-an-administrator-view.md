@@ -25,10 +25,7 @@ An administrator view provides a shared appointment list for a group of users. F
 7. Optional: show the view as a card on the home screen. Select the row’s **Home page** checkbox, then select **Save changes** at the top of the page.
 8. Give the users who need the view the **Access to MySearch N appointment list** permission. Use the same number, N.
 
-![General searches tab listing the MySearch slots with the pencil edit icon (French interface)](../../.gitbook/assets/fr_gestionnaire-vues-01.png)
-
-*Note: This screenshot shows the French interface and will be replaced with an English capture.*
-<!-- SCREENSHOT-TODO: capture in English | fr_gestionnaire-vues-01.png | General searches tab of View managers with MySearch 1 to 15 and the Edit pencil -->
+![General searches tab listing the MySearch slots with the pencil edit icon](../../.gitbook/assets/en_view-manager-general-01.png)
 
 The view replaces “MySearch N appointment list” in the **Appointments** menu for users with access.
 
