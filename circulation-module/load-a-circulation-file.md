@@ -16,9 +16,9 @@ Loading follows the steps below. If an error occurs, Circulation stays stopped a
 A Circulation that is not started runs no exchange at all: no import, no export, no notification. Check the loading report after every restart and every import.
 {% endhint %}
 
-When Circulation did not start, a **Circulation file** box listing the errors is displayed on the Administration home page (**About Nomadia Field Service**).
+When the file cannot be loaded, the **Update** tab of the **Circulation file** page displays **Importing file error...** followed by the error message, for example "Circulation not started because an XML integrity error was detected".
 
-![Circulation file box on the Administration home page showing the error banner "Circulation not started" because of an XML integrity error](../.gitbook/assets/en_circulation-not-started.png)
+![Update tab of the Circulation file page showing the "Importing file error..." message and the error "Circulation not started" because of an XML integrity error](../.gitbook/assets/en_circulation-not-started.png)
 
 
 ## Import a new Circulation file
