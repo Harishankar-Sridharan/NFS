@@ -48,8 +48,6 @@ The area determines the scope of the data displayed: field workers, customers, a
    * **Enter resource reference**.
 3. Select **OK**.
 
-![Change area window with Advanced settings turned on and the five search fields](../.gitbook/assets/en_change_region_advanced.png)
-
 ## Change modules
 
 1. Select the application launcher at the top left.

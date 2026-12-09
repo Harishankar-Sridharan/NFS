@@ -12,8 +12,6 @@ In addition to appointments and unavailabilities, a field worker's planning can 
 
 Each page has filters, usually **Mobile resource** and a period (**from**, **to**), a **Search** button, and a creation button. The entries displayed depend on your rights.
 
-![Planning section of the module menu](../.gitbook/assets/en_planning_menu_planning_section.png)
-
 | Entry                        | Use it to                                                |
 | ---------------------------- | -------------------------------------------------------- |
 | **Temporary jobs**           | Temporarily replace a field worker's main job            |
@@ -38,8 +36,6 @@ A field worker's main job defines the intervention types the field worker can pe
 
 To find existing temporary jobs, filter by **Mobile resource**, **Job**, and period, then select **Search**.
 
-![Temporary jobs page with the search filters, Add a job button, and results table](../.gitbook/assets/en_planning_temporary_jobs.png)
-
 ## Assign a sector to a field worker
 
 The **Resource assignment to sectors** page temporarily assigns an additional sector to a field worker, or another sector to replace the field worker's own.
@@ -47,8 +43,6 @@ The **Resource assignment to sectors** page temporarily assigns an additional se
 1. Open **Assignment of worksites**.
 2. Select **Assign a sector**.
 3. Choose the sector and the period, then save.
-
-![Resource assignment to sectors page with the Mobile resource, Sector, from, and to filters](../.gitbook/assets/en_planning_sector_assignment.png)
 
 ## Place an agenda marker
 
@@ -58,8 +52,6 @@ An agenda marker is a timestamped reference point in the planning, for example a
 2. Choose the field worker, the **Type** (for example **Call**, **Day start**, **Day end**, or **Appointment commitment**), the date, and the time.
 3. Save.
 
-![Agenda markers page with the Mobile resource, Worksite, Type, from, and to filters](../.gitbook/assets/en_planning_agenda_markers.png)
-
 ## Record a hotel location
 
 Hotel locations let you quickly position an overnight stay when you enter an exceptional location.
@@ -67,8 +59,6 @@ Hotel locations let you quickly position an overnight stay when you enter an exc
 1. Open **Hotel locations**.
 2. Select **New**.
 3. Enter the name, the address, and the availability period, then save.
-
-![Hotel locations page with the list of recorded hotels](../.gitbook/assets/en_planning_hotel_locations.png)
 
 For exceptional locations, see [Manage exceptional locations](../unavailabilities/manage-exceptional-locations.md).
 
@@ -97,8 +87,6 @@ In the schedule, the **⋮** menu of a field worker offers **Display locked days
 2. Select **Add an assignment**.
 3. Choose the equipment, the resource, and the period, then save.
 
-![Equipment assignments page with the list of assignments](../.gitbook/assets/en_planning_equipment_assignments.png)
-
 ## Open or close a sector
 
 The **Sectors management** page displays, for each sector and each day of the period, the sector's status and the number of appointments.
@@ -106,7 +94,5 @@ The **Sectors management** page displays, for each sector and each day of the pe
 1. Filter the period (**from**, **to**) and, if needed, the **Sector**, then select **Search**.
 2. Select a day's cell to change the sector's status (tooltips **Sector open** / **Click to close this sector**).
 <!-- REVIEW: tooltip labels translated from "Secteur ouvert" / "Cliquez pour fermer ce secteur" -->
-
-![Sectors management page with the sector grid and the number of appointments by status](../.gitbook/assets/en_planning_sector_management.png)
 
 <!-- REVIEW: the Assign a sector button and the agenda marker types were verified in the application. The following are translated from the French topic and were not verified: Place a marker (in an appointment record), the Locked day entry and its Closed, Sealed, and Forced states, Lock a day, the unlock action, and the sector cell tooltips. The Locked day entry is not displayed in the test environment's menu, and the Agenda marker page has no creation button for the test profile. -->

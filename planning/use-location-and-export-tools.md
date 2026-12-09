@@ -33,8 +33,6 @@ This function searches for items located near an address: work sites, vehicles, 
 
 Select **Re-init** to clear the form.
 
-![Compute a route page with the Departure and Arrival address blocks](../.gitbook/assets/en_compute_route.png)
-
 ## Get the latitude and longitude of an address
 
 1. Open `Planning > Location menu > Convert coordinates into Lat/Lon`.
@@ -63,8 +61,6 @@ The **List predefined exports** entry appears only if your administrator has con
 2. In **Configure route sheet**, choose the **Mobile resource** or the **Team**. Select **Include downward hierarchy** to include the attached teams.
 3. Choose the period: **Day** or **Week**.
 4. Select **Continue** to display the route sheet, or **Send** to send it.
-
-![Configure route sheet page with the Mobile resource, Team, Day, and Week options](../.gitbook/assets/en_route_sheet_configure.png)
 
 The route sheet is also available from the **⋮** menu of a field worker in the schedule.
 

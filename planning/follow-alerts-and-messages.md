@@ -16,8 +16,6 @@ Appointment alerts list the appointments that meet criteria defined by your admi
 
 The page displays the number of appointments found. Select a row to open the appointment record.
 
-![Appointment Alerts page with the search criteria and the Find and Export buttons](../.gitbook/assets/en_appointment_alerts.png)
-
 From the list, depending on your rights:
 
 * **Export** produces a CSV file of the result;

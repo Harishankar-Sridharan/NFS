@@ -15,8 +15,6 @@ An exceptional location is a temporary start or end location for a field worker'
 1. Filter by **Mobile resource**, **Status** (**All**, **Confirmed**, or **To be confirmed**), and period (**from**, **to**).
 2. Select **Search**.
 
-![Exceptional locations page with the Mobile resource, Status, from, and to filters](../.gitbook/assets/en_exceptional_locations_search.png)
-
 ## Create an exceptional location
 
 1. Select **New**.

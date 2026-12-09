@@ -6,8 +6,6 @@ description: Edit field workers' attendance planning by drag and drop, manage a 
 
 The Availabilities module lets you edit the field workers' attendance planning directly: place an unavailability, apply a week or day template, place an agenda marker, then repeat or delete these items.
 
-![Availabilities module weekly view with the left panel and the schedule](../.gitbook/assets/en_attendance_week_view.png)
-
 ## Before you begin
 
 * The items offered in the left panel depend on the templates and types created in Administration: unavailability types, day and week templates, marker types. For more information, see [Manage calendars](../administration/manage-calendars.md).

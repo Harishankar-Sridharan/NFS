@@ -21,8 +21,6 @@ The **Customer distance matrix** analysis displays, for each field worker, the d
 3. Select **Display the customer distances**.
 4. Select **Export as csv** to export the table.
 
-![Customer distance matrix page with the Mode options and the Display the customer distances and Export as csv buttons](../.gitbook/assets/en_customer_distance_matrix.png)
-
 ## Locate the customers' centers of gravity
 
 The **Customer center of gravity matrix** analysis displays, for each field worker, the center of gravity of the customers attached to the field worker, and the distance to that center. It helps you check that a field worker is well placed in relation to their customers.
