@@ -88,10 +88,7 @@ After saving, the record displays **Information**, **Contact**, **Preferences**,
 
 In the **Cities** tab, enter **City**, **Government code**, **Postcode** and **Country**. Select **Validate address**, then **Add**. The **cities belong only to this sector** checkbox appears beneath the list.
 
-![Cities tab of a sector (French interface)](../.gitbook/assets/fr_secteur-villes-01.png)
-
-*Note: This screenshot shows the French interface and will be replaced with an English capture.*
-<!-- SCREENSHOT-TODO: capture in English | fr_secteur-villes-01.png | Sector record, Cities tab -->
+![Cities tab of a sector](../.gitbook/assets/en_sector-cities.png)
 
 ## On-call sector
 

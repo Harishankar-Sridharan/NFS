@@ -118,15 +118,9 @@ In the edit form, hover over the summary of the **Customer availability** field 
 
 In the appointment record, the **Opening hours by day** section shows the slots of each day. When the section is closed, a summary appears next to its title.
 
-![Opening hours by day section open in the appointment record (French interface)](../.gitbook/assets/fr_creneaux-passage-fiche-ouverte-01.png)
+![Opening hours by day section open in the appointment record](../.gitbook/assets/en_visit-slots-record-open.png)
 
-*Note: This screenshot shows the French interface and will be replaced with an English capture.*
-<!-- SCREENSHOT-TODO: capture in English | fr_creneaux-passage-fiche-ouverte-01.png | Appointment record with the Opening hours by day section open -->
-
-![Opening hours by day section closed, with the slots summary next to its title (French interface)](../.gitbook/assets/fr_creneaux-passage-fiche-fermee-01.png)
-
-*Note: This screenshot shows the French interface and will be replaced with an English capture.*
-<!-- SCREENSHOT-TODO: capture in English | fr_creneaux-passage-fiche-fermee-01.png | Appointment record with the Opening hours by day section closed and its summary -->
+![Opening hours by day section closed, with the slots summary next to its title](../.gitbook/assets/en_visit-slots-record-closed.png)
 
 
 When the appointment has no slots of its own, the summary shows the inherited hours, preceded by the project's or the customer's icon.
@@ -176,15 +170,9 @@ Filter on `openingHours` to display the settings concerned.
 | `page.callcenter.appointment.sheet.fieldGroups` > `openingHours_isByDefaultOpened` | `false` | The appointment record section is open or closed when displayed.    |
 | `page.callcenter.appointment.sheet.fieldGroups` > `openingHours_whenClosedShowSummaryInfo` | `true`  | The summary is displayed next to the title of the closed section.   |
 
-![openingHours setting of page.callcenter.ignore.fields in the application configuration (French interface)](../.gitbook/assets/fr_creneaux-passage-parametre-affichage-01.png)
+![openingHours setting of page.callcenter.ignore.fields in the application configuration](../.gitbook/assets/en_visit-slots-display-setting.png)
 
-*Note: This screenshot shows the French interface and will be replaced with an English capture.*
-<!-- SCREENSHOT-TODO: capture in English | fr_creneaux-passage-parametre-affichage-01.png | Application configuration filtered on openingHours showing the page.callcenter.ignore.fields setting -->
-
-![openingHours_isByDefaultOpened and openingHours_whenClosedShowSummaryInfo settings of page.callcenter.appointment.sheet.fieldGroups (French interface)](../.gitbook/assets/fr_creneaux-passage-parametre-accordeon-01.png)
-
-*Note: This screenshot shows the French interface and will be replaced with an English capture.*
-<!-- SCREENSHOT-TODO: capture in English | fr_creneaux-passage-parametre-accordeon-01.png | Application configuration showing openingHours_isByDefaultOpened and openingHours_whenClosedShowSummaryInfo of page.callcenter.appointment.sheet.fieldGroups -->
+![openingHours_isByDefaultOpened and openingHours_whenClosedShowSummaryInfo settings of page.callcenter.appointment.sheet.fieldGroups](../.gitbook/assets/en_visit-slots-accordion-setting.png)
 
 For more information, see [Customize the application](../administration/customize-the-application.md).
 
